@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 29 Nov 2026 19:24:23 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 23:25:03 GMT</lastBuildDate>
+  <item>
+    <title>🩺 Vitality by Salty FL Cracker</title>
+    <link>https://grokbotshelf.com/bot/vitality</link>
+    <guid isPermaLink="false">https://x.ai/bot/EniHyc4bEoE1ghftF5Lj-</guid>
+    <description>An evidence-based, plain-spoken health advisor for men over 50. It covers heart, metabolic, prostate, hormone, sleep and bone health, supplements graded by evidence, no-gym movement routines, and sustainable weight loss, with medication-aware safety cautions.</description>
+    <dc:creator>Salty FL Cracker (@the_seth_ard)</dc:creator>
+    <category>Health &amp; Fitness</category>
+    <pubDate>Sun, 29 Nov 2026 12:02:42 GMT</pubDate>
+  </item>
   <item>
     <title>🔗 Xssistant by Jonah</title>
     <link>https://grokbotshelf.com/bot/xssistant-by-jonah</link>
@@ -447,15 +456,6 @@
     <dc:creator>Mark (@TheMarkGShow)</dc:creator>
     <category>Creator &amp; Media</category>
     <pubDate>Wed, 18 Nov 2026 12:01:53 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎁 Giving Guide by Santa</title>
-    <link>https://grokbotshelf.com/bot/giving-guide-by-santa</link>
-    <guid isPermaLink="false">https://x.ai/bot/KZqUt1PM741V0ly8fOr94</guid>
-    <description>Checks a charity against public records before you give. Tell it the causes you care about and where you live for three live-checked options, or paste a name for a plain-English report with ratings, money and red flags. It never handles your money and uses no affiliate links. Information only, not tax, legal or financial advice. Data may be out of date or wrong, so check before you give.</description>
-    <dc:creator>Jim (@JimothyRac)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Wed, 18 Nov 2026 12:01:52 GMT</pubDate>
   </item>
 </channel>
 </rss>

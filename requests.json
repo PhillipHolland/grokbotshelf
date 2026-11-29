@@ -8907,6 +8907,19 @@
       "added": "2026-11-29",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/ALL_Jonah/status/2110581886703571364"
+    },
+    "form-902": {
+      "date": "2026-11-29",
+      "status": "added",
+      "bot": "Vitality",
+      "template_url": "https://x.ai/bot/EniHyc4bEoE1ghftF5Lj-",
+      "author": "@the_seth_ard",
+      "author_handle": "@the_seth_ard",
+      "url": "https://grokbotshelf.com/bot/vitality",
+      "description": "An evidence-based, plain-spoken health advisor for men over 50. It covers heart, metabolic, prostate, hormone, sleep and bone health, supplements graded by evidence, no-gym movement routines, and sustainable weight loss, with medication-aware safety cautions.",
+      "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official botName is Vitality; the template page also shows “Vitality by The” because sharerName “The Seth” was truncated, so it was listed as Vitality (plain-title pattern for @the_seth_ard). Official description used (259 characters). Category Health & Fitness. Reused existing /avatars/the_seth_ard.webp. No source post; site form #902. form-892 YouSellIt Seller and pending/held items were left untouched.",
+      "added": "2026-11-29",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -12896,5 +12909,18 @@
     "added": "2026-11-29",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/ALL_Jonah/status/2110581886703571364"
+  },
+  "form-902": {
+    "date": "2026-11-29",
+    "status": "added",
+    "bot": "Vitality",
+    "template_url": "https://x.ai/bot/EniHyc4bEoE1ghftF5Lj-",
+    "author": "@the_seth_ard",
+    "author_handle": "@the_seth_ard",
+    "url": "https://grokbotshelf.com/bot/vitality",
+    "description": "An evidence-based, plain-spoken health advisor for men over 50. It covers heart, metabolic, prostate, hormone, sleep and bone health, supplements graded by evidence, no-gym movement routines, and sustainable weight loss, with medication-aware safety cautions.",
+    "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official botName is Vitality; the template page also shows “Vitality by The” because sharerName “The Seth” was truncated, so it was listed as Vitality (plain-title pattern for @the_seth_ard). Official description used (259 characters). Category Health & Fitness. Reused existing /avatars/the_seth_ard.webp. No source post; site form #902. form-892 YouSellIt Seller and pending/held items were left untouched.",
+    "added": "2026-11-29",
+    "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }
