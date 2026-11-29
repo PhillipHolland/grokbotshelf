@@ -8893,6 +8893,20 @@
       "note": "Added to shelf 2026-11-28; approved by Phillip Holland in chat (t1632s7003: Add Goji with no handle). Official template title is Goji. Official description used (172 characters). Category Shopping. No creator name, handle, url, avatar, or source post; template sharerName was null. Site form #900. form-892 YouSellIt Seller and pending/held items were left untouched.",
       "added": "2026-11-28",
       "approved_by": "Phillip Holland (approved in chat, 2026-11-28)"
+    },
+    "form-901": {
+      "date": "2026-11-29",
+      "status": "added",
+      "bot": "Xssistant by Jonah",
+      "template_url": "https://x.ai/bot/fObiyZbdETsAwYyS0nTup",
+      "author": "@ALL_Jonah",
+      "author_handle": "@ALL_Jonah",
+      "url": "https://grokbotshelf.com/bot/xssistant-by-jonah",
+      "description": "Your personal link library. Send it any X post, YouTube video or website and it saves, transcribes, tags and files it in a searchable library you can pull from whenever you start a new project.",
+      "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official template title is Xssistant by Jonah; listed under that title (same “by Jonah” pattern as Headhunter, 504ward, and LeaseLord). Official description used (193 characters). Category Productivity. Reused existing /avatars/all_jonah.webp. Source post from site form #901: https://x.com/ALL_Jonah/status/2110581886703571364 (verified, shares the template). form-892 YouSellIt Seller and pending/held items were left untouched.",
+      "added": "2026-11-29",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/ALL_Jonah/status/2110581886703571364"
     }
   },
   "x-2114766675119886755": {
@@ -12868,5 +12882,19 @@
     "note": "Added to shelf 2026-11-28; approved by Phillip Holland in chat (t1632s7003: Add Goji with no handle). Official template title is Goji. Official description used (172 characters). Category Shopping. No creator name, handle, url, avatar, or source post; template sharerName was null. Site form #900. form-892 YouSellIt Seller and pending/held items were left untouched.",
     "added": "2026-11-28",
     "approved_by": "Phillip Holland (approved in chat, 2026-11-28)"
+  },
+  "form-901": {
+    "date": "2026-11-29",
+    "status": "added",
+    "bot": "Xssistant by Jonah",
+    "template_url": "https://x.ai/bot/fObiyZbdETsAwYyS0nTup",
+    "author": "@ALL_Jonah",
+    "author_handle": "@ALL_Jonah",
+    "url": "https://grokbotshelf.com/bot/xssistant-by-jonah",
+    "description": "Your personal link library. Send it any X post, YouTube video or website and it saves, transcribes, tags and files it in a searchable library you can pull from whenever you start a new project.",
+    "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official template title is Xssistant by Jonah; listed under that title (same “by Jonah” pattern as Headhunter, 504ward, and LeaseLord). Official description used (193 characters). Category Productivity. Reused existing /avatars/all_jonah.webp. Source post from site form #901: https://x.com/ALL_Jonah/status/2110581886703571364 (verified, shares the template). form-892 YouSellIt Seller and pending/held items were left untouched.",
+    "added": "2026-11-29",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/ALL_Jonah/status/2110581886703571364"
   }
 }

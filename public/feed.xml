@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 28 Nov 2026 15:44:57 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 19:24:23 GMT</lastBuildDate>
+  <item>
+    <title>🔗 Xssistant by Jonah</title>
+    <link>https://grokbotshelf.com/bot/xssistant-by-jonah</link>
+    <guid isPermaLink="false">https://x.ai/bot/fObiyZbdETsAwYyS0nTup</guid>
+    <description>Your personal link library. Send it any X post, YouTube video or website and it saves, transcribes, tags and files it in a searchable library you can pull from whenever you start a new project.</description>
+    <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Sun, 29 Nov 2026 12:02:41 GMT</pubDate>
+  </item>
   <item>
     <title>📦 Goji</title>
     <link>https://grokbotshelf.com/bot/goji</link>
@@ -447,15 +456,6 @@
     <dc:creator>Jim (@JimothyRac)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Wed, 18 Nov 2026 12:01:52 GMT</pubDate>
-  </item>
-  <item>
-    <title>📦 Jimothy&apos;s Inventory Helper by Santa</title>
-    <link>https://grokbotshelf.com/bot/jimothy-s-inventory-helper-by-santa</link>
-    <guid isPermaLink="false">https://x.ai/bot/qcxArHDrA0e3H_rGQwn0w</guid>
-    <description>Jimothy the raccoon helps owner-run shops keep a simple stock list, update counts in chat, and flag items below the par level you set. He can draft supplier reorder lists and email drafts for you to check and send; he never sends or pays on his own. Cost figures are facts and arithmetic, not financial, tax, or pricing advice.</description>
-    <dc:creator>Jim (@JimothyRac)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 18 Nov 2026 12:01:51 GMT</pubDate>
   </item>
 </channel>
 </rss>
