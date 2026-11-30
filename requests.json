@@ -8920,6 +8920,19 @@
       "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official botName is Vitality; the template page also shows “Vitality by The” because sharerName “The Seth” was truncated, so it was listed as Vitality (plain-title pattern for @the_seth_ard). Official description used (259 characters). Category Health & Fitness. Reused existing /avatars/the_seth_ard.webp. No source post; site form #902. form-892 YouSellIt Seller and pending/held items were left untouched.",
       "added": "2026-11-29",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-904": {
+      "date": "2026-11-29",
+      "status": "added",
+      "bot": "Luxury Concierge by Enigma",
+      "template_url": "https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt",
+      "author": "Enigma",
+      "author_handle": "",
+      "url": "https://grokbotshelf.com/bot/luxury-concierge-by-enigma",
+      "description": "A private concierge for designer and pre-loved pieces, whether you're buying for yourself or for someone else.",
+      "note": "Added to shelf 2026-11-29; approved by Phillip Holland in chat (t1635s7035: Add Luxury Concierge with no handle). Official template title is Luxury Concierge by Enigma; listed under that title (same no-handle “X by Enigma” pattern as Personalized Gift Finder by Enigma and Business Gift Finder by Enigma). Official description used (110 characters). Category Shopping. No creator handle, url, avatar, or source post. Site form #904. form-903 Atlas X was left unshelved/held and was not added to requests.json. form-892 YouSellIt Seller and other pending/held items were left untouched.",
+      "added": "2026-11-29",
+      "approved_by": "Phillip Holland (approved in chat, 2026-11-29)"
     }
   },
   "x-2114766675119886755": {
@@ -12922,5 +12935,18 @@
     "note": "Added to shelf 2026-11-29 by routine under standing SFW rule. Official botName is Vitality; the template page also shows “Vitality by The” because sharerName “The Seth” was truncated, so it was listed as Vitality (plain-title pattern for @the_seth_ard). Official description used (259 characters). Category Health & Fitness. Reused existing /avatars/the_seth_ard.webp. No source post; site form #902. form-892 YouSellIt Seller and pending/held items were left untouched.",
     "added": "2026-11-29",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-904": {
+    "date": "2026-11-29",
+    "status": "added",
+    "bot": "Luxury Concierge by Enigma",
+    "template_url": "https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt",
+    "author": "Enigma",
+    "author_handle": "",
+    "url": "https://grokbotshelf.com/bot/luxury-concierge-by-enigma",
+    "description": "A private concierge for designer and pre-loved pieces, whether you're buying for yourself or for someone else.",
+    "note": "Added to shelf 2026-11-29; approved by Phillip Holland in chat (t1635s7035: Add Luxury Concierge with no handle). Official template title is Luxury Concierge by Enigma; listed under that title (same no-handle “X by Enigma” pattern as Personalized Gift Finder by Enigma and Business Gift Finder by Enigma). Official description used (110 characters). Category Shopping. No creator handle, url, avatar, or source post. Site form #904. form-903 Atlas X was left unshelved/held and was not added to requests.json. form-892 YouSellIt Seller and other pending/held items were left untouched.",
+    "added": "2026-11-29",
+    "approved_by": "Phillip Holland (approved in chat, 2026-11-29)"
   }
 }

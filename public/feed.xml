@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 29 Nov 2026 23:25:03 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 03:24:58 GMT</lastBuildDate>
+  <item>
+    <title>🛍️ Luxury Concierge by Enigma</title>
+    <link>https://grokbotshelf.com/bot/luxury-concierge-by-enigma</link>
+    <guid isPermaLink="false">https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt</guid>
+    <description>A private concierge for designer and pre-loved pieces, whether you&apos;re buying for yourself or for someone else.</description>
+    <dc:creator>Enigma</dc:creator>
+    <category>Shopping</category>
+    <pubDate>Sun, 29 Nov 2026 12:02:43 GMT</pubDate>
+  </item>
   <item>
     <title>🩺 Vitality by Salty FL Cracker</title>
     <link>https://grokbotshelf.com/bot/vitality</link>
@@ -447,15 +456,6 @@
     <dc:creator>Enigma</dc:creator>
     <category>Shopping</category>
     <pubDate>Wed, 18 Nov 2026 12:01:54 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛡️ Claim Fight Desk by Mark</title>
-    <link>https://grokbotshelf.com/bot/claim-fight-desk</link>
-    <guid isPermaLink="false">https://x.ai/bot/wU5m9FJglR9nw0EHewRLO</guid>
-    <description>Helps creators, streamers, YouTubers, podcasters, and comedy creators fight false Content ID claims, copyright strikes, and Twitch VOD audio mutes. It watches claim emails, logs cases with deadlines, and drafts dispute language for the owner to review and submit.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Wed, 18 Nov 2026 12:01:53 GMT</pubDate>
   </item>
 </channel>
 </rss>
