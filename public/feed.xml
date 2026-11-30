@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 03:24:58 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 15:23:01 GMT</lastBuildDate>
+  <item>
+    <title>🔋 Usage Bot by Testlabor</title>
+    <link>https://grokbotshelf.com/bot/usage-bot-by-testlabor</link>
+    <guid isPermaLink="false">https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS</guid>
+    <description>Monitors your Grok Bot subscription usage across all bots, routines, and days using live numbers, and suggests high-impact ways to reduce or regulate usage when needed. Built for anyone running multiple bots or routines who wants clear visibility into what drives their weekly limit.</description>
+    <dc:creator>Testlabor (@testerlabor)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Mon, 30 Nov 2026 12:02:44 GMT</pubDate>
+  </item>
   <item>
     <title>🛍️ Luxury Concierge by Enigma</title>
     <link>https://grokbotshelf.com/bot/luxury-concierge-by-enigma</link>
@@ -447,15 +456,6 @@
     <dc:creator>Ryan (@RyDawg42)</dc:creator>
     <category>Design</category>
     <pubDate>Wed, 18 Nov 2026 12:01:55 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎁 Personalized Gift Finder by Enigma</title>
-    <link>https://grokbotshelf.com/bot/personalized-gift-finder-by-enigma</link>
-    <guid isPermaLink="false">https://x.ai/bot/DPZTcAoW-NKyHtpsjGF4c</guid>
-    <description>Tell it who you&apos;re shopping for, the occasion and your budget, and get personalized gift picks with links, today&apos;s prices, matching gift sets, card wording and order-by dates. It remembers your people and reminds you before birthdays and holidays.</description>
-    <dc:creator>Enigma</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Wed, 18 Nov 2026 12:01:54 GMT</pubDate>
   </item>
 </channel>
 </rss>

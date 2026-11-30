@@ -15123,5 +15123,18 @@
     "creator_avatar": "",
     "source_post": "",
     "added": "2026-11-29"
+  },
+  {
+    "name": "Usage Bot by Testlabor",
+    "emoji": "🔋",
+    "description": "Monitors your Grok Bot subscription usage across all bots, routines, and days using live numbers, and suggests high-impact ways to reduce or regulate usage when needed. Built for anyone running multiple bots or routines who wants clear visibility into what drives their weekly limit.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS",
+    "creator_name": "Testlabor",
+    "creator_handle": "@testerlabor",
+    "creator_url": "https://x.com/testerlabor",
+    "creator_avatar": "/avatars/testerlabor.webp",
+    "source_post": "",
+    "added": "2026-11-30"
   }
 ]
