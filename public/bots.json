@@ -15214,5 +15214,18 @@
     "creator_avatar": "/avatars/kcmcdonald.webp",
     "source_post": "",
     "added": "2026-12-01"
+  },
+  {
+    "name": "Price Watch Desk",
+    "emoji": "🏷️",
+    "description": "Watches the products you pick, checks the real price on each store's own page, and pings you only when a deal is real. It never buys anything.",
+    "category": "Shopping",
+    "url": "https://x.ai/bot/6B4Be1KEoXVgIeUeKW87Z",
+    "creator_name": "Jonah Anthony",
+    "creator_handle": "@ALL_Jonah",
+    "creator_url": "https://x.com/ALL_Jonah",
+    "creator_avatar": "/avatars/all_jonah.webp",
+    "source_post": "",
+    "added": "2026-12-01"
   }
 ]

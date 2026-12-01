@@ -9024,6 +9024,19 @@
       "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Bot Ambassador: Join Me on Grok Bot by Kevin; listed under that title (Kevin house style). Official description used (292 characters). Category Bot Tools. Reused existing /avatars/kcmcdonald.webp. No source post; site form #914. form-908 CFO · Chief Financial Officer, form-913 Breach Alert Blast, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
       "added": "2026-12-01",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-917": {
+      "date": "2026-12-01",
+      "status": "added",
+      "bot": "Price Watch Desk",
+      "template_url": "https://x.ai/bot/6B4Be1KEoXVgIeUeKW87Z",
+      "author": "@ALL_Jonah",
+      "author_handle": "@ALL_Jonah",
+      "url": "https://grokbotshelf.com/bot/price-watch-desk",
+      "description": "Watches the products you pick, checks the real price on each store's own page, and pings you only when a deal is real. It never buys anything.",
+      "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Price Watch Desk by Jonah; listed as Price Watch Desk (Jonah “by Jonah” suffix only when a name clashes; no clash). Official description used (142 characters). Category Shopping. Reused existing /avatars/all_jonah.webp. No source post; site form #917. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
+      "added": "2026-12-01",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -13128,6 +13141,19 @@
     "url": "https://grokbotshelf.com/bot/bot-ambassador-join-me-on-grok-bot-by-kevin",
     "description": "Bot Ambassador: Join Me on Grok Bot sends personal invites to people you already know by email and text, with your signup link and a link to the Grok Bot Directory. It builds a list you review, follows CAN-SPAM and TCPA basics, honors opt-outs, and sends nothing until you approve each batch.",
     "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Bot Ambassador: Join Me on Grok Bot by Kevin; listed under that title (Kevin house style). Official description used (292 characters). Category Bot Tools. Reused existing /avatars/kcmcdonald.webp. No source post; site form #914. form-908 CFO · Chief Financial Officer, form-913 Breach Alert Blast, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
+    "added": "2026-12-01",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-917": {
+    "date": "2026-12-01",
+    "status": "added",
+    "bot": "Price Watch Desk",
+    "template_url": "https://x.ai/bot/6B4Be1KEoXVgIeUeKW87Z",
+    "author": "@ALL_Jonah",
+    "author_handle": "@ALL_Jonah",
+    "url": "https://grokbotshelf.com/bot/price-watch-desk",
+    "description": "Watches the products you pick, checks the real price on each store's own page, and pings you only when a deal is real. It never buys anything.",
+    "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Price Watch Desk by Jonah; listed as Price Watch Desk (Jonah “by Jonah” suffix only when a name clashes; no clash). Official description used (142 characters). Category Shopping. Reused existing /avatars/all_jonah.webp. No source post; site form #917. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
     "added": "2026-12-01",
     "approved_by": "Phillip Holland (standing SFW rule)"
   }

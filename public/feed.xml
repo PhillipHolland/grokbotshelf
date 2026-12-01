@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 01 Dec 2026 15:23:37 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:26:03 GMT</lastBuildDate>
+  <item>
+    <title>🏷️ Price Watch Desk by Jonah Anthony</title>
+    <link>https://grokbotshelf.com/bot/price-watch-desk</link>
+    <guid isPermaLink="false">https://x.ai/bot/6B4Be1KEoXVgIeUeKW87Z</guid>
+    <description>Watches the products you pick, checks the real price on each store&apos;s own page, and pings you only when a deal is real. It never buys anything.</description>
+    <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
+    <category>Shopping</category>
+    <pubDate>Tue, 01 Dec 2026 12:02:51 GMT</pubDate>
+  </item>
   <item>
     <title>📣 Bot Ambassador: Join Me on Grok Bot by Kevin</title>
     <link>https://grokbotshelf.com/bot/bot-ambassador-join-me-on-grok-bot-by-kevin</link>
@@ -447,15 +456,6 @@
     <dc:creator>Chef (@Chefmarkcoakley)</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Wed, 18 Nov 2026 12:02:02 GMT</pubDate>
-  </item>
-  <item>
-    <title>📈 X Growth Coach by Chef</title>
-    <link>https://grokbotshelf.com/bot/x-growth-coach-by-chef</link>
-    <guid isPermaLink="false">https://x.ai/bot/ssfEtjN_VQf_v8C7fr0rv</guid>
-    <description>A daily X growth coach and engagement assistant for creators and small business owners. It coaches you each morning, finds real posts worth replying to, drafts comments and posts in your voice, and posts nothing until you approve it.</description>
-    <dc:creator>Chef (@Chefmarkcoakley)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Wed, 18 Nov 2026 12:02:01 GMT</pubDate>
   </item>
 </channel>
 </rss>
