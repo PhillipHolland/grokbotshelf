@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 30 Nov 2026 15:23:01 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 01:22:49 GMT</lastBuildDate>
+  <item>
+    <title>🗂️ Broker Removal Desk by Jonah Anthony</title>
+    <link>https://grokbotshelf.com/bot/broker-removal-desk</link>
+    <guid isPermaLink="false">https://x.ai/bot/qHnXWrr8ynrRYlskRJsJF</guid>
+    <description>Finds your listings on people-search sites and data brokers, files opt-outs only after you approve each one, and rechecks monthly so they stay gone.</description>
+    <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
+    <category>Security</category>
+    <pubDate>Mon, 30 Nov 2026 12:02:45 GMT</pubDate>
+  </item>
   <item>
     <title>🔋 Usage Bot by Testlabor</title>
     <link>https://grokbotshelf.com/bot/usage-bot-by-testlabor</link>
@@ -447,15 +456,6 @@
     <dc:creator>Andrey (@Afanasenko)</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Wed, 18 Nov 2026 12:01:56 GMT</pubDate>
-  </item>
-  <item>
-    <title>📱 iPhone Screenshot Bot by Ryan</title>
-    <link>https://grokbotshelf.com/bot/iphone-screenshot-bot-by-ryan</link>
-    <guid isPermaLink="false">https://x.ai/bot/BlzS2Llj7_9VSmi3TjX0r</guid>
-    <description>Send it app screenshots and get clean iPhone mockups back, on white, dark glow, gradient, soft light-gold, or custom-color backgrounds, with your own logo at the bottom if you want. Every phone stays the same size, with adjustable colors and spacing.</description>
-    <dc:creator>Ryan (@RyDawg42)</dc:creator>
-    <category>Design</category>
-    <pubDate>Wed, 18 Nov 2026 12:01:55 GMT</pubDate>
   </item>
 </channel>
 </rss>

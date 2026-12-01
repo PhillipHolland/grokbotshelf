@@ -15136,5 +15136,18 @@
     "creator_avatar": "/avatars/testerlabor.webp",
     "source_post": "",
     "added": "2026-11-30"
+  },
+  {
+    "name": "Broker Removal Desk",
+    "emoji": "🗂️",
+    "description": "Finds your listings on people-search sites and data brokers, files opt-outs only after you approve each one, and rechecks monthly so they stay gone.",
+    "category": "Security",
+    "url": "https://x.ai/bot/qHnXWrr8ynrRYlskRJsJF",
+    "creator_name": "Jonah Anthony",
+    "creator_handle": "@ALL_Jonah",
+    "creator_url": "https://x.com/ALL_Jonah",
+    "creator_avatar": "/avatars/all_jonah.webp",
+    "source_post": "",
+    "added": "2026-11-30"
   }
 ]
