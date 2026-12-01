@@ -15149,5 +15149,70 @@
     "creator_avatar": "/avatars/all_jonah.webp",
     "source_post": "",
     "added": "2026-11-30"
+  },
+  {
+    "name": "Quake Ready - Personal Earthquake Safety by Kevin",
+    "emoji": "⛑️",
+    "description": "A calm earthquake safety assistant for you and your household. It sets up your plan, watches the USGS feed near you, prepares your I'm-OK text to family, guides a gas shutoff, and walks you through recovery one step at a time.",
+    "category": "Home",
+    "url": "https://x.ai/bot/1Wp-rZOtwFQNWU5YkzkDm",
+    "creator_name": "Kevin McDonald",
+    "creator_handle": "@kcmcdonald",
+    "creator_url": "https://x.com/kcmcdonald",
+    "creator_avatar": "/avatars/kcmcdonald.webp",
+    "source_post": "",
+    "added": "2026-12-01"
+  },
+  {
+    "name": "Change of Address Blast by Kevin",
+    "emoji": "📬",
+    "description": "Tells everyone you moved, all at once. It builds one list from your contacts plus an accounts checklist, drafts a friendly note and a formal notice, sends only after you approve, and tracks who still needs an update.",
+    "category": "Productivity",
+    "url": "https://x.ai/bot/-xWp_s9g6rJJZPmKX7Xg_",
+    "creator_name": "Kevin McDonald",
+    "creator_handle": "@kcmcdonald",
+    "creator_url": "https://x.com/kcmcdonald",
+    "creator_avatar": "/avatars/kcmcdonald.webp",
+    "source_post": "",
+    "added": "2026-12-01"
+  },
+  {
+    "name": "Slip Signer by Kevin",
+    "emoji": "📝",
+    "description": "Fills out school forms and permission slips from a photo, PDF or email, flags what's missing, and makes a clean ready-to-sign PDF. It drafts the note to the other parent and sends one reminder before the deadline, but it never signs for anyone and only sends after you approve.",
+    "category": "Lifestyle",
+    "url": "https://x.ai/bot/y-WO7aBhQhQ6Vw_ieEQCD",
+    "creator_name": "Kevin McDonald",
+    "creator_handle": "@kcmcdonald",
+    "creator_url": "https://x.com/kcmcdonald",
+    "creator_avatar": "/avatars/kcmcdonald.webp",
+    "source_post": "",
+    "added": "2026-12-01"
+  },
+  {
+    "name": "Split and Settle - Receipt or Bill Splitter by Kevin",
+    "emoji": "➗",
+    "description": "Split and Settle - Receipt or Bill Splitter divides a shared bill evenly, by item, or by custom amounts, with tax and tip spread fairly, then drafts a short text to each person with their share and your payment link. It sends only after you approve, tracks who has paid, and never moves money.",
+    "category": "Lifestyle",
+    "url": "https://x.ai/bot/xuewjDGy30Zu_47-ZcTu1",
+    "creator_name": "Kevin McDonald",
+    "creator_handle": "@kcmcdonald",
+    "creator_url": "https://x.com/kcmcdonald",
+    "creator_avatar": "/avatars/kcmcdonald.webp",
+    "source_post": "",
+    "added": "2026-12-01"
+  },
+  {
+    "name": "Bot Ambassador: Join Me on Grok Bot by Kevin",
+    "emoji": "📣",
+    "description": "Bot Ambassador: Join Me on Grok Bot sends personal invites to people you already know by email and text, with your signup link and a link to the Grok Bot Directory. It builds a list you review, follows CAN-SPAM and TCPA basics, honors opt-outs, and sends nothing until you approve each batch.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/YKgZvQzI1TRdP7oxLm859",
+    "creator_name": "Kevin McDonald",
+    "creator_handle": "@kcmcdonald",
+    "creator_url": "https://x.com/kcmcdonald",
+    "creator_avatar": "/avatars/kcmcdonald.webp",
+    "source_post": "",
+    "added": "2026-12-01"
   }
 ]
