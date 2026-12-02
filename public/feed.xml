@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 01 Dec 2026 21:26:03 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 17:02:19 GMT</lastBuildDate>
+  <item>
+    <title>🔷 CostOptimiser BOT by Vince</title>
+    <link>https://grokbotshelf.com/bot/costoptimiser-bot-by-vince</link>
+    <guid isPermaLink="false">https://x.ai/bot/0shSSaOttj9aXBzcJEZC5</guid>
+    <description>Save your Grok Bot tokens: check what your bots cost whenever you want.</description>
+    <dc:creator>Vince (@Vince_edwardsnz)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:52 GMT</pubDate>
+  </item>
   <item>
     <title>🏷️ Price Watch Desk by Jonah Anthony</title>
     <link>https://grokbotshelf.com/bot/price-watch-desk</link>
@@ -447,15 +456,6 @@
     <dc:creator>Rob (@testafortedev)</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Thu, 19 Nov 2026 12:02:03 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧾 Food Cost Checker by Chef</title>
-    <link>https://grokbotshelf.com/bot/food-cost-checker-by-chef</link>
-    <guid isPermaLink="false">https://x.ai/bot/vGxv8aUrm-y35KyRHTjWE</guid>
-    <description>A chef-built bot for restaurant owners and cooks that costs recipes, sets menu prices to hit a target food cost, and helps find where money is leaking in the kitchen.</description>
-    <dc:creator>Chef (@Chefmarkcoakley)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 18 Nov 2026 12:02:02 GMT</pubDate>
   </item>
 </channel>
 </rss>

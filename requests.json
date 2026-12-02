@@ -9037,6 +9037,19 @@
       "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Price Watch Desk by Jonah; listed as Price Watch Desk (Jonah “by Jonah” suffix only when a name clashes; no clash). Official description used (142 characters). Category Shopping. Reused existing /avatars/all_jonah.webp. No source post; site form #917. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
       "added": "2026-12-01",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-918": {
+      "date": "2026-12-02",
+      "status": "added",
+      "bot": "CostOptimiser BOT by Vince",
+      "template_url": "https://x.ai/bot/0shSSaOttj9aXBzcJEZC5",
+      "author": "@Vince_edwardsnz",
+      "author_handle": "@Vince_edwardsnz",
+      "url": "https://grokbotshelf.com/bot/costoptimiser-bot-by-vince",
+      "description": "Save your Grok Bot tokens: check what your bots cost whenever you want.",
+      "note": "Added to shelf 2026-12-02 after Phil approved the card (Add CostOptimiser BOT by Vince). Official template title is 🔷 CostOptimiser BOT by Vince; listed as CostOptimiser BOT by Vince (emoji kept in the emoji field; “by Vince” matches both existing Vince listings and the approved card). Official description used (71 characters). Category Bot Tools. Reused existing /avatars/vince_edwardsnz.webp. No source post; site form #918. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
+      "added": "2026-12-02",
+      "approved_by": "Phillip Holland (card)"
     }
   },
   "x-2114766675119886755": {
@@ -13156,5 +13169,18 @@
     "note": "Added to shelf 2026-12-01 by routine under standing SFW rule. Official template title is Price Watch Desk by Jonah; listed as Price Watch Desk (Jonah “by Jonah” suffix only when a name clashes; no clash). Official description used (142 characters). Category Shopping. Reused existing /avatars/all_jonah.webp. No source post; site form #917. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
     "added": "2026-12-01",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-918": {
+    "date": "2026-12-02",
+    "status": "added",
+    "bot": "CostOptimiser BOT by Vince",
+    "template_url": "https://x.ai/bot/0shSSaOttj9aXBzcJEZC5",
+    "author": "@Vince_edwardsnz",
+    "author_handle": "@Vince_edwardsnz",
+    "url": "https://grokbotshelf.com/bot/costoptimiser-bot-by-vince",
+    "description": "Save your Grok Bot tokens: check what your bots cost whenever you want.",
+    "note": "Added to shelf 2026-12-02 after Phil approved the card (Add CostOptimiser BOT by Vince). Official template title is 🔷 CostOptimiser BOT by Vince; listed as CostOptimiser BOT by Vince (emoji kept in the emoji field; “by Vince” matches both existing Vince listings and the approved card). Official description used (71 characters). Category Bot Tools. Reused existing /avatars/vince_edwardsnz.webp. No source post; site form #918. form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
+    "added": "2026-12-02",
+    "approved_by": "Phillip Holland (card)"
   }
 }
