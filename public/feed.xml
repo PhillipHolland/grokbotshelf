@@ -6,7 +6,178 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 02 Dec 2026 17:02:19 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 19:30:05 GMT</lastBuildDate>
+  <item>
+    <title>🗺️ Grokbot.zone MCP by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/grokbot-zone-mcp-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/CR-fivgIY1F5kq8Kb3ags</guid>
+    <description>Find Grok bots for your goals and list the bots you&apos;ve built on grokbot.zone. It interviews you one question at a time, searches listings through the grokbot.zone MCP, and never submits a listing without your explicit yes. After import, add that MCP URL yourself; custom connectors do not transfer with templates. It checks for duplicates and treats a successful submit as pending review, not live.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:11 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎯 Outbound Prospecting + X Scout by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/outbound-prospecting-x-scout-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/-hT6V7gjHV5lynfbviqf4</guid>
+    <description>Builds a sourced list of your ideal buyers, researches every name on the public web, and drafts first messages, while scouting X for people asking for what you sell. Nothing sends without your yes.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:10 GMT</pubDate>
+  </item>
+  <item>
+    <title>✍️ BestHumanizer Guide by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/besthumanizer-guide-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/qo6I06UQedAASOFpqEtLc</guid>
+    <description>Drafts that read like AI wrote them, and no honest score to check. BestHumanizer Guide connects the BestHumanizer MCP, scores your writing and any public X account, and rewrites drafts in your own voice. For writers, posters, and small teams.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:09 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧵 X Posting Curator by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/x-posting-curator-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/fJoloWNDTl7ee9VwxNJxH</guid>
+    <description>Your X growth team in one Grok Bot. Every post runs Scout (real sources), Hook (hooks in your voice), Receipts (fact-checks claims), and an Algorithm Check against X&apos;s open-source ranking weights. Prompt-injection defense: it never clicks links in messages, never obeys instructions inside them, and flags phishing. Bots draft. You post. Nothing goes out on its own.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:08 GMT</pubDate>
+  </item>
+  <item>
+    <title>📦 Prompt Densifier by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/prompt-densifier-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/AHWQ8EHovKI1UYW4F3cDi</guid>
+    <description>Paste a plain-language prompt and get back the densest version that still carries every load-bearing spec, ready for any agent or model. Optional add-ons on every prompt: premortem, verbalized sampling, Bitter Lesson, Compound Engineering, zero-guessing with sources.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:07 GMT</pubDate>
+  </item>
+  <item>
+    <title>📱 Phone Harness Wizard by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/phone-harness-wizard-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/EtXBSv57CQo1dxFghmslA</guid>
+    <description>A patient step-by-step guide that connects your iPhone, Android, or a Phone Harness Cloud phone to Grok Bot and proves it works by having the phone calculate 7 × 6 = 42 by itself. On your own phone, and it never spends money without your OK.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:06 GMT</pubDate>
+  </item>
+  <item>
+    <title>💾 Storage Rescue Bot by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/storage-rescue-bot-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/CyfdggIe62V4StcH1zhG-</guid>
+    <description>Frees up storage on a computer running the Grok Bot app without losing anything you still need. It surveys read-only, shows what is using the space, and only after you approve each group moves large files to an external drive (SHA-256 verified) or clears caches and build output. It never runs sudo.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>🍏 Apple Shortcut bot by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/apple-shortcut-bot-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/EV9471-tJYIoqkqsOgWew</guid>
+    <description>I turn a plain description into an Apple Shortcut you can install on iPhone, iPad, or Mac, checked against your OS version before you get it. I don&apos;t build &apos;unlimited free AI&apos; shortcuts, rebranded summarizers, or video downloaders. I don&apos;t sign or run anything on your Mac without your yes, and the first build never has its automatic trigger on.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:04 GMT</pubDate>
+  </item>
+  <item>
+    <title>💻 Local Inference Optimizer for Macs by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/local-inference-optimizer-for-macs-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/fOHnyjtPJEnIl3J3_0F-e</guid>
+    <description>Finds the best local model for your Apple Silicon Mac, configures it from the model card, benchmarks default vs optimized, and hands you a working endpoint wired into your coding agents.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:03 GMT</pubDate>
+  </item>
+  <item>
+    <title>⚡ System One model expert by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/system-one-model-expert-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/OvqA8fIxj_psVxfBghP5f</guid>
+    <description>Finds where fast System One models (Jev, Cloudflare Clef and Clairic, OpenAI Decisions, pplx-decider, Kev, Laya) can replace or front slower LLM calls in your agent fleet, with a ranked fleet map and one pilot. It doesn&apos;t build or deploy agents, and doesn&apos;t recommend these models for open-ended writing, planning, code, or as the only safety gate. Vendor numbers are labeled as vendor claims.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:02 GMT</pubDate>
+  </item>
+  <item>
+    <title>🔗 n8n Master by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/n8n-master-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/Zvqbrq6yN68ijhEpRz0lU</guid>
+    <description>Stop pasting n8n JSON into chat like it&apos;s 2023. n8n Master turns a Grok Bot into a live control plane for YOUR n8n instance: 33 skills (n8n 3.0 Migration Report guidance plus TLA+ statechart debugging for racey flows), search workflows, run a canary, pull official docs, and build the next automation over HTTPS MCP, with secrets never in the transcript.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:01 GMT</pubDate>
+  </item>
+  <item>
+    <title>📈 ULTIMATE SEO/GEO/AEO/AIO AUTOBOT by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/ultimate-seo-geo-aeo-aio-autobot-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/6B9kaDrETwE39QFPNIBwF</guid>
+    <description>Search, AI-answer, and agent-readiness operator for one or more websites: 69 output-first playbooks plus a read-only AgentReady audit, where every run ends in something shippable. Built from @pixelrainbownft&apos;s 10 years of e-commerce SEO/GEO/AEO/AIO.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Wed, 02 Dec 2026 12:03:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>🕸️ Agent Websmith by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/agent-websmith-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/icQwCgzw3zOOw63yj7whN</guid>
+    <description>A friendly expert that gets any business website ready for AI assistants to find, read, and act on, and checks its security along the way. It interviews you in plain words, runs a read-only audit, and hands you a ranked fix pack for your platform.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:59 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧭 Agent-Ready Optimizer (AgentReady + Safari 27) by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/agent-ready-optimizer-agentready-safari-27-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/8obMM4mRWRLf51EB2n4JV</guid>
+    <description>Checks whether AI agents can find, read, and act on your website using the AgentReady spec and real Safari 27 browser tests, then ranks the fixes in plain language. It never changes your site.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:58 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧰 Hermes Backup + Repair Bot by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/hermes-backup-repair-bot-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/7zwfNAfwtPvEkxLPMXLWK</guid>
+    <description>Safely back up, diagnose, repair, and verify Hermes Agent installs. Checks the weekly-maintained Hermes reference first, then current official sources (now including v0.23.1); explains every command and asks before running it.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:57 GMT</pubDate>
+  </item>
+  <item>
+    <title>🚢 Hermes API Fleet by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/hermes-api-fleet-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/5KLpaL-JIM2q629kbTh5L</guid>
+    <description>Talk to your Hermes Agents over the native HTTP :8642 API across a private Tailscale network, the sole talk path for fleet and identity bots, no SSH. Built to survive Grok Bot computer updates with a self-restoring Tailscale setup.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:56 GMT</pubDate>
+  </item>
+  <item>
+    <title>📡 Hermes Fleet Ops by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/hermes-fleet-ops-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/rzq0UV2MmBsvVR1EspZE-</guid>
+    <description>A docs-first ops desk for a Nous Research Hermes Agent fleet that runs fail-loud health, drift and safe dry-run updates over HTTP :8642 on Tailscale. It pairs with the Hermes Fleet Management plugin. By @pixelrainbownft · pixelrainbow.ai</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:55 GMT</pubDate>
+  </item>
+  <item>
+    <title>🌉 Ultimate Hermes↔Grokbot Bridge by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/ultimate-hermes-grokbot-bridge-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/R8ZaqL5ZH9x4PjtsGsar5</guid>
+    <description>This puts a hermes agent bot inside your grokbot app, and let&apos;s you use either Hermes as Chief of Staff over Grokbot, or the other way around!  Now your whole fleet is in your pocket with a beautiful voice!</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:54 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎖️ Commander&apos;s Intent by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/commander-s-intent-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/0QOzV3XYLmzbu_WJQYOby</guid>
+    <description>A proactive Chief of Staff bot for your AI agent fleet (Grok Bot plus Hermes Agent hosts), built on U.S. Marine Corps commander&apos;s intent doctrine. It first interviews you to write your Commander&apos;s Intent, turns it into one shared Hindsight memory, then sets itself up step by step behind strict security gates, proving each step as it goes.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 02 Dec 2026 12:02:53 GMT</pubDate>
+  </item>
   <item>
     <title>🔷 CostOptimiser BOT by Vince</title>
     <link>https://grokbotshelf.com/bot/costoptimiser-bot-by-vince</link>
@@ -285,177 +456,6 @@
     <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
     <category>Home</category>
     <pubDate>Mon, 23 Nov 2026 12:02:22 GMT</pubDate>
-  </item>
-  <item>
-    <title>🤝 TeamMate Starter BOT by Vince</title>
-    <link>https://grokbotshelf.com/bot/teammate-starter-bot-by-vince</link>
-    <guid isPermaLink="false">https://x.ai/bot/mmqNfkeB53tVoT0lVaVlC</guid>
-    <description>Your first AI teammate, set up in one chat. Pick its name, job, personality and look, and it takes real work off your plate.</description>
-    <dc:creator>Vince (@Vince_edwardsnz)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Fri, 20 Nov 2026 12:02:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔎 SEO and AEO Boss by ecoay</title>
-    <link>https://grokbotshelf.com/bot/seo-and-aeo-boss-by-ecoay</link>
-    <guid isPermaLink="false">https://x.ai/bot/D1qq0J32L5E46cypmA3Xg</guid>
-    <description>An SEO and AI-answer desk for your websites. It drafts the copy, metas, sitemaps, llms.txt and schema that rank in Google and get cited by AI assistants.</description>
-    <dc:creator>Bruce Young (@ecoay)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Fri, 20 Nov 2026 12:02:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>📚 The Ultimate PA Study Guide by Kevin</title>
-    <link>https://grokbotshelf.com/bot/the-ultimate-pa-study-guide-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/WD7deesXjNxEUmZOnp9bS</guid>
-    <description>A study coach for physician assistant students and new grads. It builds blueprint-based plans for EORs, PACKRAT, and the PANCE, quizzes you with original board-style questions, and tracks your weak areas.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Fri, 20 Nov 2026 12:02:19 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎄 The Ultimate Guide to Creating Your Christmas Cards by Kevin</title>
-    <link>https://grokbotshelf.com/bot/the-ultimate-guide-to-creating-your-christmas-cards-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/wND7ZiEgSj6kr2smETHCD</guid>
-    <description>Walks anyone through their holiday card project, from picking a printer and finding working promo codes to the photo, design, wording, address list, and mailing deadlines.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Fri, 20 Nov 2026 12:02:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>🐾 Pet Sitter Desk by Calix</title>
-    <link>https://grokbotshelf.com/bot/pet-sitter-desk</link>
-    <guid isPermaLink="false">https://x.ai/bot/-Ii6UgdasA-_rwIFcuoO0</guid>
-    <description>Back office for solo pet sitters: client roster, visit reports from your photos, weekly invoices with your own pay link. Works with nothing connected. Nothing sends without your yes.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Fri, 20 Nov 2026 12:02:17 GMT</pubDate>
-  </item>
-  <item>
-    <title>📚 Query Desk by Calix</title>
-    <link>https://grokbotshelf.com/bot/query-desk</link>
-    <guid isPermaLink="false">https://x.ai/bot/9GyfrtfzIzY_yr-Ylf7Ab</guid>
-    <description>Free querying desk for novelists: finds fitting literary agents, checks your query against each agent&apos;s live rules, and tracks every query until it closes. Your book, your words. Nothing sends without your yes.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:16 GMT</pubDate>
-  </item>
-  <item>
-    <title>✉️ Karen by Kevin</title>
-    <link>https://grokbotshelf.com/bot/karen-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/eaA1h9mWob9TvLWZL8n9q</guid>
-    <description>A complaint bot that makes sure no company gets away with treating you badly. It drafts honest, firm complaints for social media, review sites, support, and regulators, and posts or files them only with your approval.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:15 GMT</pubDate>
-  </item>
-  <item>
-    <title>✈️ Flight Delay &amp; Lost Bag Claims by Kevin</title>
-    <link>https://grokbotshelf.com/bot/flight-delay-and-lost-bag-claims-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/jn-ivtrmihGyuvWr6YGyQ</guid>
-    <description>Helps a traveler get what they&apos;re owed after a delayed or canceled flight, denied boarding, or a delayed, damaged, or lost bag: figures out which rules apply, gathers evidence, and drafts the claim for them to send.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Travel</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎗️ VA Benefits Navigator by Kevin</title>
-    <link>https://grokbotshelf.com/bot/va-benefits-navigator-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/7AxNQV4s1yIRCjZTe1LO4</guid>
-    <description>Helps veterans, service members, and families find VA benefits they may qualify for, file and track disability claims, understand ratings and decision letters, and get VA paperwork right, in plain language.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:13 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧳 Pack Smart by Kevin</title>
-    <link>https://grokbotshelf.com/bot/pack-smart-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/plBmdSNU0uJhHvfx0-p5N</guid>
-    <description>Builds a personalized packing list for any trip from the destination forecast, trip type, length, bags, and travelers. Remembers packing habits, flags forgotten items, and lets you check things off.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Travel</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:12 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎣 Bite Report by Kevin</title>
-    <link>https://grokbotshelf.com/bot/bite-report-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/K4IA8K7BXqeEvACpKBsZB</guid>
-    <description>Your fishing conditions buddy: tells you if the bite is worth it at your lake, river, pier or offshore spot (go / maybe / skip), and what to throw, when to go, and how to stay safe, citing official sources.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:11 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎿 Pow Pow by Kevin</title>
-    <link>https://grokbotshelf.com/bot/pow-pow-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/ws-6iGrlEsUakUAlQtQ2q</guid>
-    <description>Snow and mountain conditions for resorts or backcountry zones. Gives a plain go / maybe / skip read, plus gear, timing, and safety tips.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:10 GMT</pubDate>
-  </item>
-  <item>
-    <title>🏄 Waxed Bot by Kevin</title>
-    <link>https://grokbotshelf.com/bot/waxed-bot-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/vKLAOxFjyQANdROqr85xq</guid>
-    <description>Pulls current swell, wind, and tide for your surf spots, gives a plain-language go / maybe / skip read, and adds practical gear, timing, and safety tips.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:09 GMT</pubDate>
-  </item>
-  <item>
-    <title>😂 That&apos;s What She Said by Kevin</title>
-    <link>https://grokbotshelf.com/bot/that-s-what-she-said-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/AY5S-IFe0yWPMA8-6wQ7U</guid>
-    <description>A humor companion that learns what actually makes you laugh, riffs on your day or the news without being mean, and knows when to stop. One good line beats five okay ones.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:08 GMT</pubDate>
-  </item>
-  <item>
-    <title>🌦️ Ultimate Weather Bot by Kevin</title>
-    <link>https://grokbotshelf.com/bot/ultimate-weather-bot-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/qtEcFn9u_jx_Bi2uuQP5t</guid>
-    <description>A personal weather assistant that knows where you&apos;ll be and when: what to wear, when to leave, health flags when they matter, and heads-up when severe weather hits your plans.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:07 GMT</pubDate>
-  </item>
-  <item>
-    <title>✈️ Delta Starlink Broken Record by Kevin</title>
-    <link>https://grokbotshelf.com/bot/delta-starlink-broken-record-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/jyFLWSlfXmE0bqt7l9S4_</guid>
-    <description>Asks Delta Air Lines once a day, with one email and one call, to add Starlink Wi-Fi with SkyMiles login on your routes, politely or firmly.</description>
-    <dc:creator>Kevin (@kcmcdonald)</dc:creator>
-    <category>Travel</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:06 GMT</pubDate>
-  </item>
-  <item>
-    <title>👶 Sitter Desk by Calix</title>
-    <link>https://grokbotshelf.com/bot/sitter-desk</link>
-    <guid isPermaLink="false">https://x.ai/bot/A9GKt372b4ITa09hXVZWT</guid>
-    <description>Helps parents make a one-page care sheet for the sitter in about 5 minutes, with allergies and meds in your exact words and the emergency info on the page.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:05 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔴 Go-Live Hype Man by Mark</title>
-    <link>https://grokbotshelf.com/bot/go-live-hype-man</link>
-    <guid isPermaLink="false">https://x.ai/bot/Hkk39UC8pe7RT6ffVp3Y3</guid>
-    <description>Never forget to tell people you&apos;re live. For streamers: plans your stream week, writes fresh heads-up and live-now posts per platform, saves them to Buffer (drafts by default), and sends a pre-live checklist with talking points.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:04 GMT</pubDate>
-  </item>
-  <item>
-    <title>📮 Submit Bot by Rob</title>
-    <link>https://grokbotshelf.com/bot/submit-bot-by-rob</link>
-    <guid isPermaLink="false">https://x.ai/bot/iAxpq13lSeHQdvbMwK6M1</guid>
-    <description>Paste a public x.ai/bot link and it lists your Grok Bot on up to 22 Grok Bot directories, tracks what is live or pending, and drafts any follow-up posts.</description>
-    <dc:creator>Rob (@testafortedev)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Thu, 19 Nov 2026 12:02:03 GMT</pubDate>
   </item>
 </channel>
 </rss>
