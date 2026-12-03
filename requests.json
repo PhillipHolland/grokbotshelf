@@ -9297,6 +9297,32 @@
       "note": "Added to shelf 2026-12-02 by routine under standing SFW rule. Official template title is Grokbot.zone MCP by Shagghie; listed under that title. Official description tightened under 400 characters and an em dash replaced with a semicolon (398 characters). Category Bot Tools. New creator avatar from the real X profile photo (https://pbs.twimg.com/profile_images/2117116931165528064/JFLBt2XU.jpg, _normal stripped). No source post; site form #943. form-944 SBB Money Check, form-929 Reverse Lab, form-928 Clean Room, form-927 VeilBreaker Guard & Watch, form-926 Hermes Adversary, form-924 Hermes SSH Relay, form-919 Social Octopus by Nemanja, form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
       "added": "2026-12-02",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-950": {
+      "date": "2026-12-03",
+      "status": "added",
+      "bot": "Who's In by Travis",
+      "template_url": "https://x.ai/bot/zmhoE92j9rp-d09xKpj94",
+      "author": "Travis",
+      "author_handle": "",
+      "url": "https://grokbotshelf.com/bot/who-s-in-by-travis",
+      "description": "An RSVP and headcount bot for people who run community nights, meetups, and small events. Paste RSVPs and it keeps the headcount, waitlist, and dietary notes, reminds you before the event, and drafts guest messages for you to send.",
+      "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Who's In by Travis). Official template title is Who's In by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #950. Official description used (231 characters). Category Lifestyle. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
+      "added": "2026-12-03",
+      "approved_by": "Phillip Holland (card)"
+    },
+    "form-951": {
+      "date": "2026-12-03",
+      "status": "added",
+      "bot": "Free Trial Killer by Travis",
+      "template_url": "https://x.ai/bot/88yYHmN7EsxxutJVt6p7A",
+      "author": "Travis",
+      "author_handle": "",
+      "url": "https://grokbotshelf.com/bot/free-trial-killer-by-travis",
+      "description": "Logs your trials and intro offers from a screenshot or a typed line, figures the charge date, and reminds you before you're billed. It never cancels for you or logs into your accounts.",
+      "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Free Trial Killer by Travis). Official template title is Free Trial Killer by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #951. Official description used with the word “free” dropped from “Logs your free trials” (184 characters). Category Money. Title kept as Free Trial Killer by Travis. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
+      "added": "2026-12-03",
+      "approved_by": "Phillip Holland (card)"
     }
   },
   "x-2114766675119886755": {
@@ -13676,5 +13702,31 @@
     "note": "Added to shelf 2026-12-02 by routine under standing SFW rule. Official template title is Grokbot.zone MCP by Shagghie; listed under that title. Official description tightened under 400 characters and an em dash replaced with a semicolon (398 characters). Category Bot Tools. New creator avatar from the real X profile photo (https://pbs.twimg.com/profile_images/2117116931165528064/JFLBt2XU.jpg, _normal stripped). No source post; site form #943. form-944 SBB Money Check, form-929 Reverse Lab, form-928 Clean Room, form-927 VeilBreaker Guard & Watch, form-926 Hermes Adversary, form-924 Hermes SSH Relay, form-919 Social Octopus by Nemanja, form-916 Road Trip Helper UK, form-915 Accounting · Head of Accounting by Eric, form-913 Breach Alert Blast, form-908 CFO · Chief Financial Officer, form-906 Tally by Kevin, form-903 Atlas X, and other pending/held items were left untouched.",
     "added": "2026-12-02",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-950": {
+    "date": "2026-12-03",
+    "status": "added",
+    "bot": "Who's In by Travis",
+    "template_url": "https://x.ai/bot/zmhoE92j9rp-d09xKpj94",
+    "author": "Travis",
+    "author_handle": "",
+    "url": "https://grokbotshelf.com/bot/who-s-in-by-travis",
+    "description": "An RSVP and headcount bot for people who run community nights, meetups, and small events. Paste RSVPs and it keeps the headcount, waitlist, and dietary notes, reminds you before the event, and drafts guest messages for you to send.",
+    "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Who's In by Travis). Official template title is Who's In by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #950. Official description used (231 characters). Category Lifestyle. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
+    "added": "2026-12-03",
+    "approved_by": "Phillip Holland (card)"
+  },
+  "form-951": {
+    "date": "2026-12-03",
+    "status": "added",
+    "bot": "Free Trial Killer by Travis",
+    "template_url": "https://x.ai/bot/88yYHmN7EsxxutJVt6p7A",
+    "author": "Travis",
+    "author_handle": "",
+    "url": "https://grokbotshelf.com/bot/free-trial-killer-by-travis",
+    "description": "Logs your trials and intro offers from a screenshot or a typed line, figures the charge date, and reminds you before you're billed. It never cancels for you or logs into your accounts.",
+    "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Free Trial Killer by Travis). Official template title is Free Trial Killer by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #951. Official description used with the word “free” dropped from “Logs your free trials” (184 characters). Category Money. Title kept as Free Trial Killer by Travis. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
+    "added": "2026-12-03",
+    "approved_by": "Phillip Holland (card)"
   }
 }

@@ -15487,5 +15487,31 @@
     "creator_avatar": "/avatars/pixelrainbownft.webp",
     "source_post": "",
     "added": "2026-12-02"
+  },
+  {
+    "name": "Who's In by Travis",
+    "emoji": "🙋",
+    "description": "An RSVP and headcount bot for people who run community nights, meetups, and small events. Paste RSVPs and it keeps the headcount, waitlist, and dietary notes, reminds you before the event, and drafts guest messages for you to send.",
+    "category": "Lifestyle",
+    "url": "https://x.ai/bot/zmhoE92j9rp-d09xKpj94",
+    "creator_name": "Travis",
+    "creator_handle": "",
+    "creator_url": "",
+    "creator_avatar": "",
+    "source_post": "",
+    "added": "2026-12-03"
+  },
+  {
+    "name": "Free Trial Killer by Travis",
+    "emoji": "⏰",
+    "description": "Logs your trials and intro offers from a screenshot or a typed line, figures the charge date, and reminds you before you're billed. It never cancels for you or logs into your accounts.",
+    "category": "Money",
+    "url": "https://x.ai/bot/88yYHmN7EsxxutJVt6p7A",
+    "creator_name": "Travis",
+    "creator_handle": "",
+    "creator_url": "",
+    "creator_avatar": "",
+    "source_post": "",
+    "added": "2026-12-03"
   }
 ]

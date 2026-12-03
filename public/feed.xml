@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 02 Dec 2026 19:30:05 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 13:59:47 GMT</lastBuildDate>
+  <item>
+    <title>⏰ Free Trial Killer by Travis</title>
+    <link>https://grokbotshelf.com/bot/free-trial-killer-by-travis</link>
+    <guid isPermaLink="false">https://x.ai/bot/88yYHmN7EsxxutJVt6p7A</guid>
+    <description>Logs your trials and intro offers from a screenshot or a typed line, figures the charge date, and reminds you before you&apos;re billed. It never cancels for you or logs into your accounts.</description>
+    <dc:creator>Travis</dc:creator>
+    <category>Money</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:13 GMT</pubDate>
+  </item>
+  <item>
+    <title>🙋 Who&apos;s In by Travis</title>
+    <link>https://grokbotshelf.com/bot/who-s-in-by-travis</link>
+    <guid isPermaLink="false">https://x.ai/bot/zmhoE92j9rp-d09xKpj94</guid>
+    <description>An RSVP and headcount bot for people who run community nights, meetups, and small events. Paste RSVPs and it keeps the headcount, waitlist, and dietary notes, reminds you before the event, and drafts guest messages for you to send.</description>
+    <dc:creator>Travis</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:12 GMT</pubDate>
+  </item>
   <item>
     <title>🗺️ Grokbot.zone MCP by Shagghie</title>
     <link>https://grokbotshelf.com/bot/grokbot-zone-mcp-by-shagghie</link>
@@ -438,24 +456,6 @@
     <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
     <category>Bot Tools</category>
     <pubDate>Tue, 24 Nov 2026 12:02:24 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛟 LIVE Ban Bailout by Mark</title>
-    <link>https://grokbotshelf.com/bot/live-ban-bailout</link>
-    <guid isPermaLink="false">https://x.ai/bot/obOFFf1oJT97K5qZEeGA4</guid>
-    <description>Gets live streamers on TikTok LIVE, YouTube Live, Twitch, Kick, and Instagram/Facebook Live through LIVE bans, strikes, and restrictions. Logs every notice with real end dates, drafts calm evidence-based appeals and second appeals tied to official policies, tracks when access returns, and runs pre-live checks so the same issue doesn&apos;t get you banned twice.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Mon, 23 Nov 2026 12:02:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛒 Household Manager by Trond Eirik Haavarstein</title>
-    <link>https://grokbotshelf.com/bot/household-manager</link>
-    <guid isPermaLink="false">https://x.ai/bot/5neNYlifCm89Yqh1uvmOM</guid>
-    <description>Tracks what your household buys at your regular store, keeps a product catalog with typical prices and buying intervals, and has a restock list with bulk-savings flags ready for you to review every week. It never checks out for you.</description>
-    <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
-    <category>Home</category>
-    <pubDate>Mon, 23 Nov 2026 12:02:22 GMT</pubDate>
   </item>
 </channel>
 </rss>
