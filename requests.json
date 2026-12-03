@@ -9323,6 +9323,19 @@
       "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Free Trial Killer by Travis). Official template title is Free Trial Killer by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #951. Official description used with the word “free” dropped from “Logs your free trials” (184 characters). Category Money. Title kept as Free Trial Killer by Travis. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
       "added": "2026-12-03",
       "approved_by": "Phillip Holland (card)"
+    },
+    "form-952": {
+      "date": "2026-12-03",
+      "status": "added",
+      "bot": "Book Build and Launch",
+      "template_url": "https://x.ai/bot/7De-sdusMzirkj4BkpE_i",
+      "author": "@testafortedev",
+      "author_handle": "@testafortedev",
+      "url": "https://grokbotshelf.com/bot/book-build-and-launch",
+      "description": "From manuscript to KDP to promo. A helper for indie authors from 37-time author Nicky Testaforte of Testaforte Entertainment that helps you build, publish on Amazon KDP, and promote your book based on your genre.",
+      "note": "Added to shelf 2026-12-03 by routine under standing SFW rule. Official template title is Book Build and Launch by Rob; listed as Book Build and Launch (no name clash; “by Rob” only when a name clashes). Official description used (212 characters). Category Creator & Media. Reused existing /avatars/testafortedev.webp. No source post; site form #952. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+      "added": "2026-12-03",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -13728,5 +13741,18 @@
     "note": "Added to shelf 2026-12-03 after Phil approved the card (Add Free Trial Killer by Travis). Official template title is Free Trial Killer by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Enigma/Leonard listings). No source post; site form #951. Official description used with the word “free” dropped from “Logs your free trials” (184 characters). Category Money. Title kept as Free Trial Killer by Travis. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items (including forms 903, 906, 908, 913, 915, 916, 919 and the held Shagghie set) were left untouched.",
     "added": "2026-12-03",
     "approved_by": "Phillip Holland (card)"
+  },
+  "form-952": {
+    "date": "2026-12-03",
+    "status": "added",
+    "bot": "Book Build and Launch",
+    "template_url": "https://x.ai/bot/7De-sdusMzirkj4BkpE_i",
+    "author": "@testafortedev",
+    "author_handle": "@testafortedev",
+    "url": "https://grokbotshelf.com/bot/book-build-and-launch",
+    "description": "From manuscript to KDP to promo. A helper for indie authors from 37-time author Nicky Testaforte of Testaforte Entertainment that helps you build, publish on Amazon KDP, and promote your book based on your genre.",
+    "note": "Added to shelf 2026-12-03 by routine under standing SFW rule. Official template title is Book Build and Launch by Rob; listed as Book Build and Launch (no name clash; “by Rob” only when a name clashes). Official description used (212 characters). Category Creator & Media. Reused existing /avatars/testafortedev.webp. No source post; site form #952. form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+    "added": "2026-12-03",
+    "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }

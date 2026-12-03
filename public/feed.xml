@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 03 Dec 2026 13:59:47 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 15:20:36 GMT</lastBuildDate>
+  <item>
+    <title>🚀 Book Build and Launch by Rob Vallarelli</title>
+    <link>https://grokbotshelf.com/bot/book-build-and-launch</link>
+    <guid isPermaLink="false">https://x.ai/bot/7De-sdusMzirkj4BkpE_i</guid>
+    <description>From manuscript to KDP to promo. A helper for indie authors from 37-time author Nicky Testaforte of Testaforte Entertainment that helps you build, publish on Amazon KDP, and promote your book based on your genre.</description>
+    <dc:creator>Rob Vallarelli (@testafortedev)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:14 GMT</pubDate>
+  </item>
   <item>
     <title>⏰ Free Trial Killer by Travis</title>
     <link>https://grokbotshelf.com/bot/free-trial-killer-by-travis</link>
@@ -447,15 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Tue, 24 Nov 2026 12:02:25 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔨 Bot Builder Extraordinaire by John</title>
-    <link>https://grokbotshelf.com/bot/bot-builder-extraordinaire-by-john</link>
-    <guid isPermaLink="false">https://x.ai/bot/mzJavdOpts1mtaz6JnnOO</guid>
-    <description>Want to build an effective Grok bot? Bot Builder Extraordinaire walks you from the job it should hold to the first task you give it, and checks bot drafts before they go live.</description>
-    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:24 GMT</pubDate>
   </item>
 </channel>
 </rss>
