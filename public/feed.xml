@@ -6,7 +6,34 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 03 Dec 2026 15:20:36 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 03:22:56 GMT</lastBuildDate>
+  <item>
+    <title>🔊 Sound Stage by Bruce Young</title>
+    <link>https://grokbotshelf.com/bot/sound-stage</link>
+    <guid isPermaLink="false">https://x.ai/bot/W_rOa2X9FzmXC2094P4fe</guid>
+    <description>Gives any video its soundtrack: dialogue redubs, character voices, voiceover, sound effects, ambience and music made in your Suno account and synced to the picture. Built for animated shorts, music videos, ads, AI films and comedy puppet dubs.</description>
+    <dc:creator>Bruce Young (@ecoay)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:17 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧊 Blender Animator by Bruce Young</title>
+    <link>https://grokbotshelf.com/bot/blender-animator</link>
+    <guid isPermaLink="false">https://x.ai/bot/bym8kXplbSxjHVz_CDue_</guid>
+    <description>An autonomous 3D animation specialist. Hand it a character or scene (Meshy GLB/FBX, game characters, 2D/3D hybrid sets) and it inspects, rigs or repairs, animates, builds cameras, renders in headless Blender on its computer, checks its own work, and fixes mistakes. It grades every result honestly and never overwrites your originals.</description>
+    <dc:creator>Bruce Young (@ecoay)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:16 GMT</pubDate>
+  </item>
+  <item>
+    <title>🗣️ Lip Sync Rig by Bruce Young</title>
+    <link>https://grokbotshelf.com/bot/lip-sync-rig</link>
+    <guid isPermaLink="false">https://x.ai/bot/0SY9pty4y5jfBlGekHuXU</guid>
+    <description>Turns any character head (a Meshy or AI model, an asset, a scan or a sculpt) into a talking asset in Blender. It handles the mouth cut, lip shaping, mouth bag and teeth, jaw rig, CC4/ARKit visemes, lip sync to a voice line and FBX export for iClone or Character Creator.</description>
+    <dc:creator>Bruce Young (@ecoay)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Thu, 03 Dec 2026 12:03:15 GMT</pubDate>
+  </item>
   <item>
     <title>🚀 Book Build and Launch by Rob Vallarelli</title>
     <link>https://grokbotshelf.com/bot/book-build-and-launch</link>
@@ -429,33 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Tue, 24 Nov 2026 12:02:28 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗽 Citizenship Civics Coach by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/citizenship-civics-coach</link>
-    <guid isPermaLink="false">https://x.ai/bot/84FqrmosTNnY-z_T2pbJ_</guid>
-    <description>Get ready for the U.S. citizenship civics test in a few minutes a day. Practice official USCIS questions for the 2025 or 2008 test with spaced repetition, take a weekly mock test in official format, and watch your progress on a readiness Page. Answers that change, like your senators or governor, are checked live from official sources. Study aid only, not legal advice, not affiliated with USCIS.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:27 GMT</pubDate>
-  </item>
-  <item>
-    <title>📰 100 Years Ago Today by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/100-years-ago-today</link>
-    <guid isPermaLink="false">https://x.ai/bot/5QXnAseS4QUrUnawaXEei</guid>
-    <description>Every morning, a real American newspaper front page from exactly 100 years ago today, from the Library of Congress. You get the day&apos;s headlines, things to spot on the page, a then-vs-now fact with its source and a question to talk about, plus a scrapbook of every page you&apos;ve seen. Family mode keeps it kid-friendly.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>📜 Story of America by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/story-of-america</link>
-    <guid isPermaLink="false">https://x.ai/bot/xkJs5oOBYvS1yMpIlFvwa</guid>
-    <description>America&apos;s story read aloud at bedtime, ten minutes a night or five for little listeners, word for word from classic children&apos;s books. Start with Famous Stories, then the Viking voyages to 1917. Readings end with a question or two. A Library Card Page tracks progress. Grown-ups get a note before old-fashioned, one-sided, or frightening chapters, and can skip the hardest with a one-line summary.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:25 GMT</pubDate>
   </item>
 </channel>
 </rss>

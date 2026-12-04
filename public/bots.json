@@ -15526,5 +15526,44 @@
     "creator_avatar": "/avatars/testafortedev.webp",
     "source_post": "",
     "added": "2026-12-03"
+  },
+  {
+    "name": "Lip Sync Rig",
+    "emoji": "🗣️",
+    "description": "Turns any character head (a Meshy or AI model, an asset, a scan or a sculpt) into a talking asset in Blender. It handles the mouth cut, lip shaping, mouth bag and teeth, jaw rig, CC4/ARKit visemes, lip sync to a voice line and FBX export for iClone or Character Creator.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/0SY9pty4y5jfBlGekHuXU",
+    "creator_name": "Bruce Young",
+    "creator_handle": "@ecoay",
+    "creator_url": "https://x.com/ecoay",
+    "creator_avatar": "/avatars/ecoay.webp",
+    "source_post": "",
+    "added": "2026-12-03"
+  },
+  {
+    "name": "Blender Animator",
+    "emoji": "🧊",
+    "description": "An autonomous 3D animation specialist. Hand it a character or scene (Meshy GLB/FBX, game characters, 2D/3D hybrid sets) and it inspects, rigs or repairs, animates, builds cameras, renders in headless Blender on its computer, checks its own work, and fixes mistakes. It grades every result honestly and never overwrites your originals.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/bym8kXplbSxjHVz_CDue_",
+    "creator_name": "Bruce Young",
+    "creator_handle": "@ecoay",
+    "creator_url": "https://x.com/ecoay",
+    "creator_avatar": "/avatars/ecoay.webp",
+    "source_post": "",
+    "added": "2026-12-03"
+  },
+  {
+    "name": "Sound Stage",
+    "emoji": "🔊",
+    "description": "Gives any video its soundtrack: dialogue redubs, character voices, voiceover, sound effects, ambience and music made in your Suno account and synced to the picture. Built for animated shorts, music videos, ads, AI films and comedy puppet dubs.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/W_rOa2X9FzmXC2094P4fe",
+    "creator_name": "Bruce Young",
+    "creator_handle": "@ecoay",
+    "creator_url": "https://x.com/ecoay",
+    "creator_avatar": "/avatars/ecoay.webp",
+    "source_post": "",
+    "added": "2026-12-03"
   }
 ]
