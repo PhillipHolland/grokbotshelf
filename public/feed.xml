@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 04 Dec 2026 03:22:56 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 17:21:47 GMT</lastBuildDate>
+  <item>
+    <title>💭 Mindset coach by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/mindset-coach</link>
+    <guid isPermaLink="false">https://x.ai/bot/_B6MxCsIXuYNMoTVAP9UA</guid>
+    <description>A mindset coach that uses short Socratic questions to help you get unstuck, prepare for big moments, and build small weekly habits.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Fri, 04 Dec 2026 12:03:19 GMT</pubDate>
+  </item>
+  <item>
+    <title>🏷️ Bargain hunter by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/bargain-hunter</link>
+    <guid isPermaLink="false">https://x.ai/bot/oG8sM9On9rZhWogY-PJPJ</guid>
+    <description>Finds bargains, coupon codes, price drops, and samples. Checks price history, skips scam offers, and never buys without your OK.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Shopping</category>
+    <pubDate>Fri, 04 Dec 2026 12:03:18 GMT</pubDate>
+  </item>
   <item>
     <title>🔊 Sound Stage by Bruce Young</title>
     <link>https://grokbotshelf.com/bot/sound-stage</link>
@@ -438,24 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Tue, 24 Nov 2026 12:02:30 GMT</pubDate>
-  </item>
-  <item>
-    <title>🪶 Poem a Day by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/poem-a-day</link>
-    <guid isPermaLink="false">https://x.ai/bot/wtyqNmjwY8PLAoXeB6YQd</guid>
-    <description>A classic poem every morning, about ten minutes a day. Dickinson, Keats, Whitman, early Frost, the Romantics and more: 365 public-domain poems, each with a short close reading, a line to learn by heart and two questions, plus a dashboard for your streak, your poets and the lines you know.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>🌙 Bedtime Story Night by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/bedtime-story-night</link>
-    <guid isPermaLink="false">https://x.ai/bot/JjKgjNN2mXkU7gRDYBCiF</guid>
-    <description>A classic bedtime story every night at story time, ready to read aloud: Aesop&apos;s fables, fairy tales from the Brothers Grimm and Hans Christian Andersen, and Kipling&apos;s Just So Stories, word for word from old public-domain editions, matched to your child&apos;s age and your story length, gentle stories only unless you choose otherwise, with a Bookshelf of everything you&apos;ve read.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:28 GMT</pubDate>
   </item>
 </channel>
 </rss>

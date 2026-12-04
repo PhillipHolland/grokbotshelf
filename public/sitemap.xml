@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://grokbotshelf.com/</loc><lastmod>2026-12-03</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://grokbotshelf.com/</loc><lastmod>2026-12-04</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://grokbotshelf.com/bot/archivist</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/ibot-player</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/security-audit-bot</loc><lastmod>2026-10-24</lastmod></url>
@@ -1199,10 +1199,12 @@
   <url><loc>https://grokbotshelf.com/bot/lip-sync-rig</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/blender-animator</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/sound-stage</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://grokbotshelf.com/add</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://grokbotshelf.com/collections</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://grokbotshelf.com/stacks</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://grokbotshelf.com/category</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://grokbotshelf.com/bot/bargain-hunter</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://grokbotshelf.com/bot/mindset-coach</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://grokbotshelf.com/add</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://grokbotshelf.com/collections</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://grokbotshelf.com/stacks</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://grokbotshelf.com/category</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/bot-tools</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/business-and-marketing</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/creator-and-media</loc><lastmod>2026-12-03</lastmod></url>
@@ -1212,11 +1214,11 @@
   <url><loc>https://grokbotshelf.com/category/food</loc><lastmod>2026-11-18</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/health-and-fitness</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/home</loc><lastmod>2026-12-01</lastmod></url>
-  <url><loc>https://grokbotshelf.com/category/lifestyle</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://grokbotshelf.com/category/lifestyle</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/money</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/productivity</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/security</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://grokbotshelf.com/category/shopping</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://grokbotshelf.com/category/shopping</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/travel</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://grokbotshelf.com/collection/deal-hunting</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://grokbotshelf.com/collection/scam-check</loc><lastmod>2026-11-01</lastmod></url>
@@ -1425,7 +1427,7 @@
   <url><loc>https://grokbotshelf.com/@vinman</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://grokbotshelf.com/@kcmcdonald</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://grokbotshelf.com/@andrew51786</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://grokbotshelf.com/@rachelvt42</loc><lastmod>2026-10-31</lastmod></url>
+  <url><loc>https://grokbotshelf.com/@rachelvt42</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://grokbotshelf.com/@serenejaysew</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://grokbotshelf.com/@chevonphillip</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://grokbotshelf.com/@holt_igor</loc><lastmod>2026-11-12</lastmod></url>
