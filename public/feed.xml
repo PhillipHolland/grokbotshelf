@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 04 Dec 2026 17:21:47 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 15:46:58 GMT</lastBuildDate>
+  <item>
+    <title>🔏 Site Security Checkup by Leonard</title>
+    <link>https://grokbotshelf.com/bot/site-security-checkup-by-leonard</link>
+    <guid isPermaLink="false">https://x.ai/bot/s3Zw9ApXbXs_sOeT1k7Bt</guid>
+    <description>Runs a read-only security checkup on your website, covering post-quantum encryption, TLS versions, HTTPS redirects, security headers and certificates, with plain-language fixes. It can also check your email security (SPF, DKIM, DMARC) if you want, and it changes nothing without your OK.</description>
+    <dc:creator>Leonard</dc:creator>
+    <category>Security</category>
+    <pubDate>Sat, 05 Dec 2026 12:03:20 GMT</pubDate>
+  </item>
   <item>
     <title>💭 Mindset coach by Rachel V</title>
     <link>https://grokbotshelf.com/bot/mindset-coach</link>
@@ -447,15 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Tue, 24 Nov 2026 12:02:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>🏛️ Founders&apos; Reading Plan by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/founders-reading-plan</link>
-    <guid isPermaLink="false">https://x.ai/bot/OiJ2yft0AxrfrCdRAgFYu</guid>
-    <description>America&apos;s founding texts, about fifteen minutes a day. Read the Declaration, the Constitution, all 85 Federalist Papers with the Anti-Federalists who answered them, Tocqueville&apos;s Democracy in America and Lincoln&apos;s great speeches across one year, each day with an excerpt, full-text link, short reflection and a non-partisan civics question, plus a dashboard for your streak and progress.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:30 GMT</pubDate>
   </item>
 </channel>
 </rss>

@@ -9401,6 +9401,19 @@
       "note": "Added to shelf 2026-12-04 by routine under standing SFW rule. Official template title is Mindset coach by Rachel; listed as Mindset coach (no name clash; “by Rachel” only when a name clashes). Official description used (131 characters). Category Lifestyle. Reused existing /avatars/rachelvt42.webp. No source post; site form #957. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
       "added": "2026-12-04",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-959": {
+      "date": "2026-12-05",
+      "status": "added",
+      "bot": "Site Security Checkup by Leonard",
+      "template_url": "https://x.ai/bot/s3Zw9ApXbXs_sOeT1k7Bt",
+      "author": "",
+      "author_handle": "",
+      "url": "https://grokbotshelf.com/bot/site-security-checkup-by-leonard",
+      "description": "Runs a read-only security checkup on your website, covering post-quantum encryption, TLS versions, HTTPS redirects, security headers and certificates, with plain-language fixes. It can also check your email security (SPF, DKIM, DMARC) if you want, and it changes nothing without your OK.",
+      "note": "Added to shelf 2026-12-05 after Phil approved the card. Official template title is Site Security Checkup by Leonard; listed under that title to match existing Leonard listings (Daily Brief Command Center by Leonard, Audible Author Watch by Leonard). Official description used (287 characters). Category Security. No creator handle, url, or avatar (same no-handle convention as other Leonard listings). No source post; site form #959. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+      "added": "2026-12-05",
+      "approved_by": "Phillip Holland (card)"
     }
   },
   "x-2114766675119886755": {
@@ -13884,5 +13897,18 @@
     "note": "Added to shelf 2026-12-04 by routine under standing SFW rule. Official template title is Mindset coach by Rachel; listed as Mindset coach (no name clash; “by Rachel” only when a name clashes). Official description used (131 characters). Category Lifestyle. Reused existing /avatars/rachelvt42.webp. No source post; site form #957. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
     "added": "2026-12-04",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-959": {
+    "date": "2026-12-05",
+    "status": "added",
+    "bot": "Site Security Checkup by Leonard",
+    "template_url": "https://x.ai/bot/s3Zw9ApXbXs_sOeT1k7Bt",
+    "author": "",
+    "author_handle": "",
+    "url": "https://grokbotshelf.com/bot/site-security-checkup-by-leonard",
+    "description": "Runs a read-only security checkup on your website, covering post-quantum encryption, TLS versions, HTTPS redirects, security headers and certificates, with plain-language fixes. It can also check your email security (SPF, DKIM, DMARC) if you want, and it changes nothing without your OK.",
+    "note": "Added to shelf 2026-12-05 after Phil approved the card. Official template title is Site Security Checkup by Leonard; listed under that title to match existing Leonard listings (Daily Brief Command Center by Leonard, Audible Author Watch by Leonard). Official description used (287 characters). Category Security. No creator handle, url, or avatar (same no-handle convention as other Leonard listings). No source post; site form #959. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+    "added": "2026-12-05",
+    "approved_by": "Phillip Holland (card)"
   }
 }

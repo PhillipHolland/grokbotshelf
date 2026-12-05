@@ -15591,5 +15591,18 @@
     "creator_avatar": "/avatars/rachelvt42.webp",
     "source_post": "",
     "added": "2026-12-04"
+  },
+  {
+    "name": "Site Security Checkup by Leonard",
+    "emoji": "🔏",
+    "description": "Runs a read-only security checkup on your website, covering post-quantum encryption, TLS versions, HTTPS redirects, security headers and certificates, with plain-language fixes. It can also check your email security (SPF, DKIM, DMARC) if you want, and it changes nothing without your OK.",
+    "category": "Security",
+    "url": "https://x.ai/bot/s3Zw9ApXbXs_sOeT1k7Bt",
+    "creator_name": "Leonard",
+    "creator_handle": "",
+    "creator_url": "",
+    "creator_avatar": "",
+    "source_post": "",
+    "added": "2026-12-05"
   }
 ]
