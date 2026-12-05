@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 05 Dec 2026 15:46:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 17:21:05 GMT</lastBuildDate>
+  <item>
+    <title>📣 CMO by Trond Eirik Haavarstein</title>
+    <link>https://grokbotshelf.com/bot/cmo</link>
+    <guid isPermaLink="false">https://x.ai/bot/AYVMjIVQgS1szOgjskY6k</guid>
+    <description>A Chief Marketing Officer for Facebook and Instagram ads that reads, reports and diagnoses your campaigns, and only drafts paused changes until you say yes. Built for small businesses that want leads, not just reach.</description>
+    <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Sat, 05 Dec 2026 12:03:21 GMT</pubDate>
+  </item>
   <item>
     <title>🔏 Site Security Checkup by Leonard</title>
     <link>https://grokbotshelf.com/bot/site-security-checkup-by-leonard</link>
@@ -447,15 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Tue, 24 Nov 2026 12:02:32 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎭 Sonnet a Day by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/sonnet-a-day</link>
-    <guid isPermaLink="false">https://x.ai/bot/NwixIgbYNYR5oxSHDcrC8</guid>
-    <description>One Shakespeare sonnet a day, about ten minutes. 151 of the 154 sonnets in their original 1609 order, each with a plain-English paraphrase, a short close reading, a couplet to learn by heart and two questions, plus optional bonus days from the plays and poems. A dashboard tracks your streak, the lines you know and your way through the Fair Youth, Rival Poet and Dark Lady sonnets.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 24 Nov 2026 12:02:31 GMT</pubDate>
   </item>
 </channel>
 </rss>

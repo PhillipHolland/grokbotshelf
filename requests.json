@@ -9414,6 +9414,19 @@
       "note": "Added to shelf 2026-12-05 after Phil approved the card. Official template title is Site Security Checkup by Leonard; listed under that title to match existing Leonard listings (Daily Brief Command Center by Leonard, Audible Author Watch by Leonard). Official description used (287 characters). Category Security. No creator handle, url, or avatar (same no-handle convention as other Leonard listings). No source post; site form #959. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
       "added": "2026-12-05",
       "approved_by": "Phillip Holland (card)"
+    },
+    "form-960": {
+      "date": "2026-12-05",
+      "status": "added",
+      "bot": "CMO",
+      "template_url": "https://x.ai/bot/AYVMjIVQgS1szOgjskY6k",
+      "author": "@xenappblog",
+      "author_handle": "@xenappblog",
+      "url": "https://grokbotshelf.com/bot/cmo",
+      "description": "A Chief Marketing Officer for Facebook and Instagram ads that reads, reports and diagnoses your campaigns, and only drafts paused changes until you say yes. Built for small businesses that want leads, not just reach.",
+      "note": "Added to shelf 2026-12-05 by routine under standing SFW rule. Official template title is CMO · Chief Marketing Officer by Eric; listed as CMO to match existing @xenappblog short role names (CTO, CSO). Official description used (216 characters). Category Business & Marketing. Reused existing /avatars/xenappblog.webp and creator fields for Trond Eirik Haavarstein. No source post; site form #960. form-908 CFO · Chief Financial Officer and form-915 Accounting · Head of Accounting were left unadded (money flags). form-958 Family money coach, form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+      "added": "2026-12-05",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -13910,5 +13923,18 @@
     "note": "Added to shelf 2026-12-05 after Phil approved the card. Official template title is Site Security Checkup by Leonard; listed under that title to match existing Leonard listings (Daily Brief Command Center by Leonard, Audible Author Watch by Leonard). Official description used (287 characters). Category Security. No creator handle, url, or avatar (same no-handle convention as other Leonard listings). No source post; site form #959. form-958 Family money coach was left unadded (money flag and name clash with Family Money Coach by Kevin). form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
     "added": "2026-12-05",
     "approved_by": "Phillip Holland (card)"
+  },
+  "form-960": {
+    "date": "2026-12-05",
+    "status": "added",
+    "bot": "CMO",
+    "template_url": "https://x.ai/bot/AYVMjIVQgS1szOgjskY6k",
+    "author": "@xenappblog",
+    "author_handle": "@xenappblog",
+    "url": "https://grokbotshelf.com/bot/cmo",
+    "description": "A Chief Marketing Officer for Facebook and Instagram ads that reads, reports and diagnoses your campaigns, and only drafts paused changes until you say yes. Built for small businesses that want leads, not just reach.",
+    "note": "Added to shelf 2026-12-05 by routine under standing SFW rule. Official template title is CMO · Chief Marketing Officer by Eric; listed as CMO to match existing @xenappblog short role names (CTO, CSO). Official description used (216 characters). Category Business & Marketing. Reused existing /avatars/xenappblog.webp and creator fields for Trond Eirik Haavarstein. No source post; site form #960. form-908 CFO · Chief Financial Officer and form-915 Accounting · Head of Accounting were left unadded (money flags). form-958 Family money coach, form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
+    "added": "2026-12-05",
+    "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }
