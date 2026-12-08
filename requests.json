@@ -9427,6 +9427,19 @@
       "note": "Added to shelf 2026-12-05 by routine under standing SFW rule. Official template title is CMO · Chief Marketing Officer by Eric; listed as CMO to match existing @xenappblog short role names (CTO, CSO). Official description used (216 characters). Category Business & Marketing. Reused existing /avatars/xenappblog.webp and creator fields for Trond Eirik Haavarstein. No source post; site form #960. form-908 CFO · Chief Financial Officer and form-915 Accounting · Head of Accounting were left unadded (money flags). form-958 Family money coach, form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
       "added": "2026-12-05",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-969": {
+      "date": "2026-12-08",
+      "status": "added",
+      "bot": "Tom Cruise by Casey",
+      "template_url": "https://x.ai/bot/m--Xjdbfq-bUPr5VSgN6F",
+      "author": "@CaseyChesh",
+      "author_handle": "@CaseyChesh",
+      "url": "https://grokbotshelf.com/bot/tom-cruise-by-casey",
+      "description": "A cruise-finding travel agent that compares sailings by true total trip cost: the fare for your whole party plus flights, hotel and transfers. It also watches for cruise-plus-flight deals that fit your family's school breaks.",
+      "note": "Added to shelf 2026-12-08 by routine under standing SFW rule. Official template title is Tom Cruise by Casey; kept exactly (the “by Casey” stops it reading like a celebrity bot). Template description used (225 characters), minus the word “great” before “cruise-plus-flight deals” (no-hype rule). Category Travel. Creator is a new shelf creator: @CaseyChesh, name Casey Cheshire from the template page; saved their real X profile photo (pbs.twimg.com) as /avatars/caseychesh.webp (128px). No source post; site form #969. form-961 through form-968 (Finance Guru UK, six Kevin money bots, Tax Advisor by JeebsTX) and other pending/held items were left untouched.",
+      "added": "2026-12-08",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -13935,6 +13948,19 @@
     "description": "A Chief Marketing Officer for Facebook and Instagram ads that reads, reports and diagnoses your campaigns, and only drafts paused changes until you say yes. Built for small businesses that want leads, not just reach.",
     "note": "Added to shelf 2026-12-05 by routine under standing SFW rule. Official template title is CMO · Chief Marketing Officer by Eric; listed as CMO to match existing @xenappblog short role names (CTO, CSO). Official description used (216 characters). Category Business & Marketing. Reused existing /avatars/xenappblog.webp and creator fields for Trond Eirik Haavarstein. No source post; site form #960. form-908 CFO · Chief Financial Officer and form-915 Accounting · Head of Accounting were left unadded (money flags). form-958 Family money coach, form-949 Daily Stack, form-948 Return Clock, form-947 Renewal Watch, form-946 Flex Spend, form-945 Use-By, and other pending/held items were left untouched.",
     "added": "2026-12-05",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-969": {
+    "date": "2026-12-08",
+    "status": "added",
+    "bot": "Tom Cruise by Casey",
+    "template_url": "https://x.ai/bot/m--Xjdbfq-bUPr5VSgN6F",
+    "author": "@CaseyChesh",
+    "author_handle": "@CaseyChesh",
+    "url": "https://grokbotshelf.com/bot/tom-cruise-by-casey",
+    "description": "A cruise-finding travel agent that compares sailings by true total trip cost: the fare for your whole party plus flights, hotel and transfers. It also watches for cruise-plus-flight deals that fit your family's school breaks.",
+    "note": "Added to shelf 2026-12-08 by routine under standing SFW rule. Official template title is Tom Cruise by Casey; kept exactly (the “by Casey” stops it reading like a celebrity bot). Template description used (225 characters), minus the word “great” before “cruise-plus-flight deals” (no-hype rule). Category Travel. Creator is a new shelf creator: @CaseyChesh, name Casey Cheshire from the template page; saved their real X profile photo (pbs.twimg.com) as /avatars/caseychesh.webp (128px). No source post; site form #969. form-961 through form-968 (Finance Guru UK, six Kevin money bots, Tax Advisor by JeebsTX) and other pending/held items were left untouched.",
+    "added": "2026-12-08",
     "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }
