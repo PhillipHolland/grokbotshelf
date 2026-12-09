@@ -15630,5 +15630,31 @@
     "creator_avatar": "/avatars/caseychesh.webp",
     "source_post": "",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Shopping Assistant",
+    "emoji": "🛍️",
+    "description": "A personal shopper that only shops on your approved websites. It can compare prices, deals, and promotions, track orders, watch items, make shopping lists, and give you a shop report.",
+    "category": "Shopping",
+    "url": "https://x.ai/bot/CxVzpz5m-aI4YdqttSW8e",
+    "creator_name": "Jenny Marquis",
+    "creator_handle": "@JennyMarquis",
+    "creator_url": "https://x.com/JennyMarquis",
+    "creator_avatar": "/avatars/jennymarquis.webp",
+    "source_post": "https://x.com/JennyMarquis/status/2130460122040193201",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Package Watch",
+    "emoji": "📦",
+    "description": "One list for every package from every store and carrier, with order and shipping mail neatly filed in your inbox. Get a heads-up when something stalls, plus optional out-for-delivery and delivered pings.",
+    "category": "Shopping",
+    "url": "https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t",
+    "creator_name": "Kevin Logan",
+    "creator_handle": "@Kevin_Logan",
+    "creator_url": "https://x.com/Kevin_Logan",
+    "creator_avatar": "/avatars/kevin_logan.webp",
+    "source_post": "https://x.com/Kevin_Logan/status/2129276207266963564",
+    "added": "2026-12-08"
   }
 ]

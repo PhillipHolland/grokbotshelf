@@ -9440,6 +9440,44 @@
       "note": "Added to shelf 2026-12-08 by routine under standing SFW rule. Official template title is Tom Cruise by Casey; kept exactly (the “by Casey” stops it reading like a celebrity bot). Template description used (225 characters), minus the word “great” before “cruise-plus-flight deals” (no-hype rule). Category Travel. Creator is a new shelf creator: @CaseyChesh, name Casey Cheshire from the template page; saved their real X profile photo (pbs.twimg.com) as /avatars/caseychesh.webp (128px). No source post; site form #969. form-961 through form-968 (Finance Guru UK, six Kevin money bots, Tax Advisor by JeebsTX) and other pending/held items were left untouched.",
       "added": "2026-12-08",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "x-2130460122040193201": {
+      "date": "2026-12-08",
+      "status": "added",
+      "bot": "Shopping Assistant",
+      "template_url": "https://x.ai/bot/CxVzpz5m-aI4YdqttSW8e",
+      "author": "@JennyMarquis",
+      "author_handle": "@JennyMarquis",
+      "url": "https://grokbotshelf.com/bot/shopping-assistant",
+      "description": "A personal shopper that only shops on your approved websites. It can compare prices, deals, and promotions, track orders, watch items, make shopping lists, and give you a shop report.",
+      "note": "Added to shelf 2026-12-08 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW); the sweep had proposed asking him. Reply to Phillip's shelf post. Listed as Shopping Assistant (plain title, matching this creator's existing plain titles Fashion Stylist Bot and Font Designer); no name clash. Request description used. Category Shopping. Reused existing /avatars/jennymarquis.webp. Source post kept in source_post. W-9 Wrangler by Mark (not_a_request) and other pending/held items were left untouched.",
+      "added": "2026-12-08",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/JennyMarquis/status/2130460122040193201"
+    },
+    "x-2129276207266963564": {
+      "date": "2026-12-08",
+      "status": "added",
+      "bot": "Package Watch",
+      "template_url": "https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t",
+      "author": "@Kevin_Logan",
+      "author_handle": "@Kevin_Logan",
+      "url": "https://grokbotshelf.com/bot/package-watch",
+      "description": "One list for every package from every store and carrier, with order and shipping mail neatly filed in your inbox. Get a heads-up when something stalls, plus optional out-for-delivery and delivered pings.",
+      "note": "Added to shelf 2026-12-08 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW); the sweep had proposed asking him. Reply on Phillip's Dec 5 shelf post asking people to drop bot links. Creator is Kevin Logan @Kevin_Logan, not @kcmcdonald. Listed as Package Watch (plain title, matching this creator's existing plain titles Junk Mail Stopper and Clip & Credit); no name clash. Request description used. Category Shopping. Reused existing /avatars/kevin_logan.webp. Source post kept in source_post. W-9 Wrangler by Mark (not_a_request) and other pending/held items were left untouched.",
+      "added": "2026-12-08",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/Kevin_Logan/status/2129276207266963564"
+    },
+    "x-2128148809108607353": {
+      "status": "not_a_request",
+      "author": "@TheMarkGShow",
+      "author_handle": "@TheMarkGShow",
+      "bot": "W-9 Wrangler by Mark",
+      "template_url": "https://x.ai/bot/zj8kzqpSHnq5F9OYo1ZV6",
+      "url": "https://x.com/TheMarkGShow/status/2128148809108607353",
+      "date": "2026-12-08",
+      "note": "Standalone promo tagging @thecsguy, not a reply to a shelf invite and not asking to be added. Logged so the sweep does not re-propose it."
     }
   },
   "x-2114766675119886755": {
@@ -13962,5 +14000,43 @@
     "note": "Added to shelf 2026-12-08 by routine under standing SFW rule. Official template title is Tom Cruise by Casey; kept exactly (the “by Casey” stops it reading like a celebrity bot). Template description used (225 characters), minus the word “great” before “cruise-plus-flight deals” (no-hype rule). Category Travel. Creator is a new shelf creator: @CaseyChesh, name Casey Cheshire from the template page; saved their real X profile photo (pbs.twimg.com) as /avatars/caseychesh.webp (128px). No source post; site form #969. form-961 through form-968 (Finance Guru UK, six Kevin money bots, Tax Advisor by JeebsTX) and other pending/held items were left untouched.",
     "added": "2026-12-08",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "x-2130460122040193201": {
+    "date": "2026-12-08",
+    "status": "added",
+    "bot": "Shopping Assistant",
+    "template_url": "https://x.ai/bot/CxVzpz5m-aI4YdqttSW8e",
+    "author": "@JennyMarquis",
+    "author_handle": "@JennyMarquis",
+    "url": "https://grokbotshelf.com/bot/shopping-assistant",
+    "description": "A personal shopper that only shops on your approved websites. It can compare prices, deals, and promotions, track orders, watch items, make shopping lists, and give you a shop report.",
+    "note": "Added to shelf 2026-12-08 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW); the sweep had proposed asking him. Reply to Phillip's shelf post. Listed as Shopping Assistant (plain title, matching this creator's existing plain titles Fashion Stylist Bot and Font Designer); no name clash. Request description used. Category Shopping. Reused existing /avatars/jennymarquis.webp. Source post kept in source_post. W-9 Wrangler by Mark (not_a_request) and other pending/held items were left untouched.",
+    "added": "2026-12-08",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/JennyMarquis/status/2130460122040193201"
+  },
+  "x-2129276207266963564": {
+    "date": "2026-12-08",
+    "status": "added",
+    "bot": "Package Watch",
+    "template_url": "https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t",
+    "author": "@Kevin_Logan",
+    "author_handle": "@Kevin_Logan",
+    "url": "https://grokbotshelf.com/bot/package-watch",
+    "description": "One list for every package from every store and carrier, with order and shipping mail neatly filed in your inbox. Get a heads-up when something stalls, plus optional out-for-delivery and delivered pings.",
+    "note": "Added to shelf 2026-12-08 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW); the sweep had proposed asking him. Reply on Phillip's Dec 5 shelf post asking people to drop bot links. Creator is Kevin Logan @Kevin_Logan, not @kcmcdonald. Listed as Package Watch (plain title, matching this creator's existing plain titles Junk Mail Stopper and Clip & Credit); no name clash. Request description used. Category Shopping. Reused existing /avatars/kevin_logan.webp. Source post kept in source_post. W-9 Wrangler by Mark (not_a_request) and other pending/held items were left untouched.",
+    "added": "2026-12-08",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/Kevin_Logan/status/2129276207266963564"
+  },
+  "x-2128148809108607353": {
+    "status": "not_a_request",
+    "author": "@TheMarkGShow",
+    "author_handle": "@TheMarkGShow",
+    "bot": "W-9 Wrangler by Mark",
+    "template_url": "https://x.ai/bot/zj8kzqpSHnq5F9OYo1ZV6",
+    "url": "https://x.com/TheMarkGShow/status/2128148809108607353",
+    "date": "2026-12-08",
+    "note": "Standalone promo tagging @thecsguy, not a reply to a shelf invite and not asking to be added. Logged so the sweep does not re-propose it."
   }
 }

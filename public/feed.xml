@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 08 Dec 2026 21:30:32 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 01:31:55 GMT</lastBuildDate>
+  <item>
+    <title>📦 Package Watch by Kevin Logan</title>
+    <link>https://grokbotshelf.com/bot/package-watch</link>
+    <guid isPermaLink="false">https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t</guid>
+    <description>One list for every package from every store and carrier, with order and shipping mail neatly filed in your inbox. Get a heads-up when something stalls, plus optional out-for-delivery and delivered pings.</description>
+    <dc:creator>Kevin Logan (@Kevin_Logan)</dc:creator>
+    <category>Shopping</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:24 GMT</pubDate>
+  </item>
+  <item>
+    <title>🛍️ Shopping Assistant by Jenny Marquis</title>
+    <link>https://grokbotshelf.com/bot/shopping-assistant</link>
+    <guid isPermaLink="false">https://x.ai/bot/CxVzpz5m-aI4YdqttSW8e</guid>
+    <description>A personal shopper that only shops on your approved websites. It can compare prices, deals, and promotions, track orders, watch items, make shopping lists, and give you a shop report.</description>
+    <dc:creator>Jenny Marquis (@JennyMarquis)</dc:creator>
+    <category>Shopping</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:23 GMT</pubDate>
+  </item>
   <item>
     <title>🛳️ Tom Cruise by Casey</title>
     <link>https://grokbotshelf.com/bot/tom-cruise-by-casey</link>
@@ -438,24 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Wed, 25 Nov 2026 12:02:35 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛠️ Website Checkup by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/website-checkup</link>
-    <guid isPermaLink="false">https://x.ai/bot/wZ1ieQSX2me3geOoBbHz8</guid>
-    <description>A weekly checkup for your small business website, in plain English. Every week it checks that your site is up, your security certificate and domain are current, your links work, search engines can read your pages and the site loads quickly, then gives you a short fix list with step-by-step how-tos and a dashboard. Strictly read-only: it never logs in or changes anything.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 25 Nov 2026 12:02:34 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧩 Daily Puzzle Break by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/daily-puzzle-break</link>
-    <guid isPermaLink="false">https://x.ai/bot/94sNs4l02n5bzdldeDIk7</guid>
-    <description>A fresh puzzle break, every day. Pick your time, puzzle types and difficulty, and get original word ladders, anagrams, logic grids and number puzzles in chat, with hints when you want them and a dashboard for your streak and score.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Wed, 25 Nov 2026 12:02:33 GMT</pubDate>
   </item>
 </channel>
 </rss>
