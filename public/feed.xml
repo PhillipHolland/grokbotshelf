@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 09 Dec 2026 03:30:17 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 22:47:05 GMT</lastBuildDate>
+  <item>
+    <title>🎁 Gift Card Stash by Travis</title>
+    <link>https://grokbotshelf.com/bot/gift-card-stash-by-travis</link>
+    <guid isPermaLink="false">https://x.ai/bot/ESRncDIpi4rakprRmUStW</guid>
+    <description>Keeps one private list of the gift cards and store credit you already have, updates balances when you spend, and nudges you before anything expires. No PINs, card numbers, or logins needed.</description>
+    <dc:creator>Travis</dc:creator>
+    <category>Money</category>
+    <pubDate>Wed, 09 Dec 2026 12:03:30 GMT</pubDate>
+  </item>
   <item>
     <title>📜 Usage Rights Cop by Mark</title>
     <link>https://grokbotshelf.com/bot/usage-rights-cop</link>
@@ -447,15 +456,6 @@
     <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
     <category>Productivity</category>
     <pubDate>Sun, 29 Nov 2026 12:02:41 GMT</pubDate>
-  </item>
-  <item>
-    <title>📦 Goji</title>
-    <link>https://grokbotshelf.com/bot/goji</link>
-    <guid isPermaLink="false">https://x.ai/bot/bNxBQz-UXRPzuMlarnmEN</guid>
-    <description>A collector shopping scout and parcel tracker. It watches your wish lists, hunts special, deluxe and collector editions of what you collect, and tracks orders to your door.</description>
-    <dc:creator></dc:creator>
-    <category>Shopping</category>
-    <pubDate>Sat, 28 Nov 2026 12:02:40 GMT</pubDate>
   </item>
 </channel>
 </rss>
