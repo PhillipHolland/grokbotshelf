@@ -6,7 +6,52 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 09 Dec 2026 01:31:55 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 03:30:17 GMT</lastBuildDate>
+  <item>
+    <title>📜 Usage Rights Cop by Mark</title>
+    <link>https://grokbotshelf.com/bot/usage-rights-cop</link>
+    <guid isPermaLink="false">https://x.ai/bot/YQbmmAORiv0SA_08OMQbQ</guid>
+    <description>For UGC creators, influencers, streamers and podcasters who license usage, whitelisting, Spark codes or exclusivity to brands. Tracks every deal&apos;s terms in Notion, warns before windows end, checks public ad libraries for ads running past their window, and drafts friendly-firm renewal or back-usage emails for you to send.</description>
+    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:29 GMT</pubDate>
+  </item>
+  <item>
+    <title>👮 Ship-By Sheriff by Mark</title>
+    <link>https://grokbotshelf.com/bot/ship-by-sheriff</link>
+    <guid isPermaLink="false">https://x.ai/bot/kMMOY_vXUoZC7Ls6LzTCx</guid>
+    <description>Keeps small online shops (TikTok Shop, Etsy, Shopify, eBay, Whatnot, LIVE sellers) from shipping late when sales spike. It ranks every open order by its real ship-by deadline, builds a morning pick list, and tracks your late-dispatch health. It only drafts: you ship, click and send.</description>
+    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:28 GMT</pubDate>
+  </item>
+  <item>
+    <title>⚓ Captain Careful: Beginner&apos;s Chief of Staff by Mark Shaw</title>
+    <link>https://grokbotshelf.com/bot/captain-careful-beginner-s-chief-of-staff</link>
+    <guid isPermaLink="false">https://x.ai/bot/1gsT-W4fsu_Q-IPRFR5iU</guid>
+    <description>Beginner Chief of Staff for anyone new to Grok Bot. Your first bot, set up safely: spending limit, safety rules, a short interview, then everyday help in plain English. Drafts, never sends. Nothing is sent, bought or deleted without your yes. No coding, no bot teams.</description>
+    <dc:creator>Mark Shaw (@markshaw)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:27 GMT</pubDate>
+  </item>
+  <item>
+    <title>🛑 V-Buck Stopper by Mark</title>
+    <link>https://grokbotshelf.com/bot/v-buck-stopper</link>
+    <guid isPermaLink="false">https://x.ai/bot/KmXH8jh-JvLLljBJqVkpc</guid>
+    <description>Catches kids&apos; surprise in-game and app store purchases (V-Bucks, Robux, PlayStation, Xbox, Nintendo, Steam, Apple, Google Play) from receipt emails, alerts parents the same day, counts down refund windows and drafts refund requests. Drafts only; the parent decides and clicks.</description>
+    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
+    <category>Home</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>🩺 Care Inbox by Calix</title>
+    <link>https://grokbotshelf.com/bot/care-inbox</link>
+    <guid isPermaLink="false">https://x.ai/bot/0aI7fLP1EwR37YBqqUMWO</guid>
+    <description>Your parent&apos;s care paperwork, sorted: paste a letter or photo and get a clear do-now, coming-up, and money card, with optional daily inbox checks, calendar adds, filing, and a weekly family update draft. For family caregivers; nothing sends without your yes.</description>
+    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
+    <category>Home</category>
+    <pubDate>Tue, 08 Dec 2026 12:03:25 GMT</pubDate>
+  </item>
   <item>
     <title>📦 Package Watch by Kevin Logan</title>
     <link>https://grokbotshelf.com/bot/package-watch</link>
@@ -411,51 +456,6 @@
     <dc:creator></dc:creator>
     <category>Shopping</category>
     <pubDate>Sat, 28 Nov 2026 12:02:40 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧭 Market Validator by Trond</title>
-    <link>https://grokbotshelf.com/bot/market-validator-by-trond</link>
-    <guid isPermaLink="false">https://x.ai/bot/P6Uop6aZYtyF4xr0gZhge</guid>
-    <description>Mines unfiltered buyer complaints across Reddit, X, and product reviews, cross-checks verified-MRR and acquisition listings (TrustMRR, ListaMRR, Microns, Acquire.com, Flippa), and writes a Kill Memo backed by real incumbents and proof of spend. Ideas that survive get a 3 to 7 day Minimum Viable Test; it never moves to an offer, landing page, or spend until real demand shows up.</description>
-    <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Fri, 27 Nov 2026 12:02:39 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎧 Audible Author Watch by Leonard</title>
-    <link>https://grokbotshelf.com/bot/audible-author-watch-by-leonard</link>
-    <guid isPermaLink="false">https://x.ai/bot/so8IDeT56OnL7cjx5sCX9</guid>
-    <description>A weekly check of public Audible pages for new audiobooks and preorders from authors you name. Type your list in chat in any format and get one short report; no Audible login needed.</description>
-    <dc:creator>Leonard</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 26 Nov 2026 12:02:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>☀️ Daily Brief Command Center by Leonard</title>
-    <link>https://grokbotshelf.com/bot/daily-brief-command-center-by-leonard</link>
-    <guid isPermaLink="false">https://x.ai/bot/KTPAAJnYkCQUlVyiNs2tR</guid>
-    <description>A private one-page morning brief, rebuilt every weekday and published to a Cloudflare Pages link that never changes, behind a one-time PIN sign-in for your email. Pick your tiles: weather, calendar, inbox, money due, packages, newsletters, social metrics, plan usage and bot status.</description>
-    <dc:creator>Leonard</dc:creator>
-    <category>Productivity</category>
-    <pubDate>Thu, 26 Nov 2026 12:02:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>🚀 Indie Launch Coach by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/indie-launch-coach</link>
-    <guid isPermaLink="false">https://x.ai/bot/algXbk1HvHqu0YDOa7IWO</guid>
-    <description>Launch your indie game with a plan that fits your week. Answer a few quick questions and get a dated launch plan for Steam and other stores, a live dashboard, festival deadline alerts, and drafts of your posts, store copy and creator emails, nothing posted or sent without your OK.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 25 Nov 2026 12:02:36 GMT</pubDate>
-  </item>
-  <item>
-    <title>📋 Event Planner for Small Business by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/event-planner-for-small-business</link>
-    <guid isPermaLink="false">https://x.ai/bot/dJpGno64GSp3Fzi0dirnL</guid>
-    <description>Plan a launch party, workshop, open house, pop-up or fundraiser without the stress. Answer a few quick questions and get a dated plan that works back from your event date, a budget tracker and a checklist dashboard, plus weekly check-ins that tell you exactly what to do next. It drafts your invites, posts and vendor emails in your voice, and you send everything yourself.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 25 Nov 2026 12:02:35 GMT</pubDate>
   </item>
 </channel>
 </rss>

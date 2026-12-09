@@ -15656,5 +15656,70 @@
     "creator_avatar": "/avatars/kevin_logan.webp",
     "source_post": "https://x.com/Kevin_Logan/status/2129276207266963564",
     "added": "2026-12-08"
+  },
+  {
+    "name": "Care Inbox",
+    "emoji": "🩺",
+    "description": "Your parent's care paperwork, sorted: paste a letter or photo and get a clear do-now, coming-up, and money card, with optional daily inbox checks, calendar adds, filing, and a weekly family update draft. For family caregivers; nothing sends without your yes.",
+    "category": "Home",
+    "url": "https://x.ai/bot/0aI7fLP1EwR37YBqqUMWO",
+    "creator_name": "Calix",
+    "creator_handle": "@CaliLumberJack",
+    "creator_url": "https://x.com/CaliLumberJack",
+    "creator_avatar": "/avatars/calilumberjack.webp",
+    "source_post": "https://x.com/CaliLumberJack/status/2130497683299467606",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "V-Buck Stopper",
+    "emoji": "🛑",
+    "description": "Catches kids' surprise in-game and app store purchases (V-Bucks, Robux, PlayStation, Xbox, Nintendo, Steam, Apple, Google Play) from receipt emails, alerts parents the same day, counts down refund windows and drafts refund requests. Drafts only; the parent decides and clicks.",
+    "category": "Home",
+    "url": "https://x.ai/bot/KmXH8jh-JvLLljBJqVkpc",
+    "creator_name": "Mark",
+    "creator_handle": "@TheMarkGShow",
+    "creator_url": "https://x.com/TheMarkGShow",
+    "creator_avatar": "/avatars/themarkgshow.webp",
+    "source_post": "https://x.com/TheMarkGShow/status/2127433432078721413",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Captain Careful: Beginner's Chief of Staff",
+    "emoji": "⚓",
+    "description": "Beginner Chief of Staff for anyone new to Grok Bot. Your first bot, set up safely: spending limit, safety rules, a short interview, then everyday help in plain English. Drafts, never sends. Nothing is sent, bought or deleted without your yes. No coding, no bot teams.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/1gsT-W4fsu_Q-IPRFR5iU",
+    "creator_name": "Mark Shaw",
+    "creator_handle": "@markshaw",
+    "creator_url": "https://x.com/markshaw",
+    "creator_avatar": "/avatars/markshaw.webp",
+    "source_post": "https://x.com/markshaw/status/2126453349071655063",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Ship-By Sheriff",
+    "emoji": "👮",
+    "description": "Keeps small online shops (TikTok Shop, Etsy, Shopify, eBay, Whatnot, LIVE sellers) from shipping late when sales spike. It ranks every open order by its real ship-by deadline, builds a morning pick list, and tracks your late-dispatch health. It only drafts: you ship, click and send.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/kMMOY_vXUoZC7Ls6LzTCx",
+    "creator_name": "Mark",
+    "creator_handle": "@TheMarkGShow",
+    "creator_url": "https://x.com/TheMarkGShow",
+    "creator_avatar": "/avatars/themarkgshow.webp",
+    "source_post": "https://x.com/TheMarkGShow/status/2126345685914017921",
+    "added": "2026-12-08"
+  },
+  {
+    "name": "Usage Rights Cop",
+    "emoji": "📜",
+    "description": "For UGC creators, influencers, streamers and podcasters who license usage, whitelisting, Spark codes or exclusivity to brands. Tracks every deal's terms in Notion, warns before windows end, checks public ad libraries for ads running past their window, and drafts friendly-firm renewal or back-usage emails for you to send.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/YQbmmAORiv0SA_08OMQbQ",
+    "creator_name": "Mark",
+    "creator_handle": "@TheMarkGShow",
+    "creator_url": "https://x.com/TheMarkGShow",
+    "creator_avatar": "/avatars/themarkgshow.webp",
+    "source_post": "https://x.com/TheMarkGShow/status/2123861486086816161",
+    "added": "2026-12-08"
   }
 ]
