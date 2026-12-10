@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 09 Dec 2026 22:47:05 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 03:18:06 GMT</lastBuildDate>
+  <item>
+    <title>📨 Form Chaser by Calix</title>
+    <link>https://grokbotshelf.com/bot/form-chaser</link>
+    <guid isPermaLink="false">https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic</guid>
+    <description>Keeps track of which clients still owe you a signature, a document, or a payment, and drafts polite follow-up emails in your voice for you to send. It stops once you mark an item received. Nothing goes out without your yes.</description>
+    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Wed, 09 Dec 2026 12:03:31 GMT</pubDate>
+  </item>
   <item>
     <title>🎁 Gift Card Stash by Travis</title>
     <link>https://grokbotshelf.com/bot/gift-card-stash-by-travis</link>
@@ -447,15 +456,6 @@
     <dc:creator>Salty FL Cracker (@the_seth_ard)</dc:creator>
     <category>Health &amp; Fitness</category>
     <pubDate>Sun, 29 Nov 2026 12:02:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔗 Xssistant by Jonah</title>
-    <link>https://grokbotshelf.com/bot/xssistant-by-jonah</link>
-    <guid isPermaLink="false">https://x.ai/bot/fObiyZbdETsAwYyS0nTup</guid>
-    <description>Your personal link library. Send it any X post, YouTube video or website and it saves, transcribes, tags and files it in a searchable library you can pull from whenever you start a new project.</description>
-    <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
-    <category>Productivity</category>
-    <pubDate>Sun, 29 Nov 2026 12:02:41 GMT</pubDate>
   </item>
 </channel>
 </rss>

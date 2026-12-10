@@ -9561,6 +9561,20 @@
       "note": "Added to shelf 2026-12-09 after Phil approved the card (Add Gift Card Stash by Travis). Official template title is Gift Card Stash by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Free Trial Killer by Travis and Who's In by Travis). No source post; site form #970. Official description used (189 characters). Category Money. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
       "added": "2026-12-09",
       "approved_by": "Phillip Holland (card, 2026-12-09)"
+    },
+    "x-2130860069327945847": {
+      "date": "2026-12-09",
+      "status": "added",
+      "bot": "Form Chaser",
+      "template_url": "https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic",
+      "author": "@CaliLumberJack",
+      "author_handle": "@CaliLumberJack",
+      "url": "https://grokbotshelf.com/bot/form-chaser",
+      "description": "Keeps track of which clients still owe you a signature, a document, or a payment, and drafts polite follow-up emails in your voice for you to send. It stops once you mark an item received. Nothing goes out without your yes.",
+      "note": "Added to shelf 2026-12-09 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Form Chaser (plain title); no name clash. Suggested shelf description used (223 characters). Category Business & Marketing. Reused existing /avatars/calilumberjack.webp, same entry shape as Care Inbox. Source post kept in source_post. Held items were left untouched.",
+      "added": "2026-12-09",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/CaliLumberJack/status/2130860069327945847"
     }
   },
   "x-2114766675119886755": {
@@ -14204,5 +14218,19 @@
     "note": "Added to shelf 2026-12-09 after Phil approved the card (Add Gift Card Stash by Travis). Official template title is Gift Card Stash by Travis; listed under that title. No creator handle, url, or avatar (same no-handle convention as Free Trial Killer by Travis and Who's In by Travis). No source post; site form #970. Official description used (189 characters). Category Money. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
     "added": "2026-12-09",
     "approved_by": "Phillip Holland (card, 2026-12-09)"
+  },
+  "x-2130860069327945847": {
+    "date": "2026-12-09",
+    "status": "added",
+    "bot": "Form Chaser",
+    "template_url": "https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic",
+    "author": "@CaliLumberJack",
+    "author_handle": "@CaliLumberJack",
+    "url": "https://grokbotshelf.com/bot/form-chaser",
+    "description": "Keeps track of which clients still owe you a signature, a document, or a payment, and drafts polite follow-up emails in your voice for you to send. It stops once you mark an item received. Nothing goes out without your yes.",
+    "note": "Added to shelf 2026-12-09 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Form Chaser (plain title); no name clash. Suggested shelf description used (223 characters). Category Business & Marketing. Reused existing /avatars/calilumberjack.webp, same entry shape as Care Inbox. Source post kept in source_post. Held items were left untouched.",
+    "added": "2026-12-09",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/CaliLumberJack/status/2130860069327945847"
   }
 }
