@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 10 Dec 2026 03:18:06 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 03:19:55 GMT</lastBuildDate>
+  <item>
+    <title>🗂️ Claim Keeper by Calix</title>
+    <link>https://grokbotshelf.com/bot/claim-keeper</link>
+    <guid isPermaLink="false">https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl</guid>
+    <description>Keeps a home or auto insurance claim organized after a loss, and keeps it moving. Nothing sends without your yes. Not legal or financial advice.</description>
+    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
+    <category>Home</category>
+    <pubDate>Fri, 11 Dec 2026 12:03:32 GMT</pubDate>
+  </item>
   <item>
     <title>📨 Form Chaser by Calix</title>
     <link>https://grokbotshelf.com/bot/form-chaser</link>
@@ -447,15 +456,6 @@
     <dc:creator>Enigma</dc:creator>
     <category>Shopping</category>
     <pubDate>Sun, 29 Nov 2026 12:02:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>🩺 Vitality by Salty FL Cracker</title>
-    <link>https://grokbotshelf.com/bot/vitality</link>
-    <guid isPermaLink="false">https://x.ai/bot/EniHyc4bEoE1ghftF5Lj-</guid>
-    <description>An evidence-based, plain-spoken health advisor for men over 50. It covers heart, metabolic, prostate, hormone, sleep and bone health, supplements graded by evidence, no-gym movement routines, and sustainable weight loss, with medication-aware safety cautions.</description>
-    <dc:creator>Salty FL Cracker (@the_seth_ard)</dc:creator>
-    <category>Health &amp; Fitness</category>
-    <pubDate>Sun, 29 Nov 2026 12:02:42 GMT</pubDate>
   </item>
 </channel>
 </rss>

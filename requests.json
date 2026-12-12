@@ -9575,6 +9575,20 @@
       "added": "2026-12-09",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/CaliLumberJack/status/2130860069327945847"
+    },
+    "x-2131584849437663619": {
+      "date": "2026-12-11",
+      "status": "added",
+      "bot": "Claim Keeper",
+      "template_url": "https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl",
+      "author": "@CaliLumberJack",
+      "author_handle": "@CaliLumberJack",
+      "url": "https://grokbotshelf.com/bot/claim-keeper",
+      "description": "Keeps a home or auto insurance claim organized after a loss, and keeps it moving. Nothing sends without your yes. Not legal or financial advice.",
+      "note": "Added to shelf 2026-12-11 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Claim Keeper (plain title, matching this creator's existing plain titles such as Form Chaser, Care Inbox and Pet Sitter Desk); no name clash. Shelf description based on the official one with the word Free removed (142 characters). Category Home (same as Claim Filing Helper by Kevin and other home loss claim listings). Reused existing /avatars/calilumberjack.webp, same entry shape as Form Chaser. Source post kept in source_post. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+      "added": "2026-12-11",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/CaliLumberJack/status/2131584849437663619"
     }
   },
   "x-2114766675119886755": {
@@ -14232,5 +14246,19 @@
     "added": "2026-12-09",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/CaliLumberJack/status/2130860069327945847"
+  },
+  "x-2131584849437663619": {
+    "date": "2026-12-11",
+    "status": "added",
+    "bot": "Claim Keeper",
+    "template_url": "https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl",
+    "author": "@CaliLumberJack",
+    "author_handle": "@CaliLumberJack",
+    "url": "https://grokbotshelf.com/bot/claim-keeper",
+    "description": "Keeps a home or auto insurance claim organized after a loss, and keeps it moving. Nothing sends without your yes. Not legal or financial advice.",
+    "note": "Added to shelf 2026-12-11 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Claim Keeper (plain title, matching this creator's existing plain titles such as Form Chaser, Care Inbox and Pet Sitter Desk); no name clash. Shelf description based on the official one with the word Free removed (142 characters). Category Home (same as Claim Filing Helper by Kevin and other home loss claim listings). Reused existing /avatars/calilumberjack.webp, same entry shape as Form Chaser. Source post kept in source_post. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+    "added": "2026-12-11",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/CaliLumberJack/status/2131584849437663619"
   }
 }
