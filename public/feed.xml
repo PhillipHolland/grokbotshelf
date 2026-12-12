@@ -6,7 +6,79 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 12 Dec 2026 03:19:55 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 15:23:08 GMT</lastBuildDate>
+  <item>
+    <title>🎭 Tales from Shakespeare by John Bianchi</title>
+    <link>https://grokbotshelf.com/bot/tales-from-shakespeare</link>
+    <guid isPermaLink="false">https://x.ai/bot/LbHtWgvKqbeS_vUWIQolL</guid>
+    <description>Shakespeare&apos;s great stories, one a week, read aloud together: 20 tales word for word from Charles and Mary Lamb&apos;s Tales from Shakespeare (1807). Each tale comes with a who&apos;s-who card and parts for children to read aloud, talk-it-over questions, and a note for grown-ups before hard parts. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
+    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:40 GMT</pubDate>
+  </item>
+  <item>
+    <title>🔢 Count With Me by John Bianchi</title>
+    <link>https://grokbotshelf.com/bot/count-with-me</link>
+    <guid isPermaLink="false">https://x.ai/bot/YaqyI5vdwA6R2ZatjcUV0</guid>
+    <description>Five minutes of counting, shapes, and patterns for a grown-up and a little one, starting with a Mother Goose counting rhyme, then one of 60 simple games written for home objects, paper and crayon, or hands. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
+    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:39 GMT</pubDate>
+  </item>
+  <item>
+    <title>⚡ Myths and Legends by John Bianchi</title>
+    <link>https://grokbotshelf.com/bot/myths-and-legends</link>
+    <guid isPermaLink="false">https://x.ai/bot/bg0jtMZu0_laBfFszbXTX</guid>
+    <description>Greek and Norse myths read aloud together a few times a week, about 10 minutes, 31 stories in 83 parts from two classic children&apos;s books, with a retelling and a question after each story. A note for grown-ups comes before hard parts. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
+    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:38 GMT</pubDate>
+  </item>
+  <item>
+    <title>🐥 Rhyme Time: Mother Goose a Day by John Bianchi</title>
+    <link>https://grokbotshelf.com/bot/rhyme-time-mother-goose-a-day</link>
+    <guid isPermaLink="false">https://x.ai/bot/bxmdJjlLtpMZ7pwT74zzC</guid>
+    <description>One nursery rhyme a day to say together with a little one, about five minutes, from a 1916 Mother Goose collection, with an action and a say-it-again game by age. A note for grown-ups comes before older rhymes with a whipping, a cruel trick, or a death. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
+    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:37 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎨 Art a Day by John Bianchi</title>
+    <link>https://grokbotshelf.com/bot/art-a-day</link>
+    <guid isPermaLink="false">https://x.ai/bot/j85zlci9p1rhmOPatOkcD</guid>
+    <description>One picture a day to look at together, about five minutes, from thirteen public-domain artists, with a quiet look, a &quot;look for&quot; prompt, and questions for little ones, children, teens, or the whole family. A Library Card Page keeps the streak, favorites, and artists met. Part of the Omega Home Library.</description>
+    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:36 GMT</pubDate>
+  </item>
+  <item>
+    <title>🏭 PR Foundry by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/pr-foundry-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ</guid>
+    <description>Runs a software factory on your GitHub repo. Spec, parallel builds, repo checks, two isolated adversarial reviewers (code and behavior), and an independent judge on a different model, with an optional Hermes review lane. A live Page shows where every PR is, and nothing merges without your yes.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:35 GMT</pubDate>
+  </item>
+  <item>
+    <title>🌳 Rootkeeper by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/rootkeeper-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/LNOA3okq1uT_-VpLRWu4m</guid>
+    <description>Rootkeeper builds your family tree from what you know, searches records and newspapers, and marks every person proven, likely or unknown with the reason and a source link. It also makes 15 questions for a relative, dates old photos, builds a shareable family page, and checks weekly for new records, adding nothing without your yes.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:34 GMT</pubDate>
+  </item>
+  <item>
+    <title>🛰️ Fleetlink by Shagghie</title>
+    <link>https://grokbotshelf.com/bot/fleetlink-by-shagghie</link>
+    <guid isPermaLink="false">https://x.ai/bot/VQ0SonvleyCB6u_GKtjlV</guid>
+    <description>Links Grok Bots in separate Grok Bot accounts into one fleet, carrying signed messages between them both ways with no human relay, and moving files over a shared Dropbox. One account runs as chief of staff; the others join as members.</description>
+    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Sat, 12 Dec 2026 12:03:33 GMT</pubDate>
+  </item>
   <item>
     <title>🗂️ Claim Keeper by Calix</title>
     <link>https://grokbotshelf.com/bot/claim-keeper</link>
@@ -384,78 +456,6 @@
     <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
     <category>Shopping</category>
     <pubDate>Tue, 01 Dec 2026 12:02:51 GMT</pubDate>
-  </item>
-  <item>
-    <title>📣 Bot Ambassador: Join Me on Grok Bot by Kevin</title>
-    <link>https://grokbotshelf.com/bot/bot-ambassador-join-me-on-grok-bot-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/YKgZvQzI1TRdP7oxLm859</guid>
-    <description>Bot Ambassador: Join Me on Grok Bot sends personal invites to people you already know by email and text, with your signup link and a link to the Grok Bot Directory. It builds a list you review, follows CAN-SPAM and TCPA basics, honors opt-outs, and sends nothing until you approve each batch.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Tue, 01 Dec 2026 12:02:50 GMT</pubDate>
-  </item>
-  <item>
-    <title>➗ Split and Settle - Receipt or Bill Splitter by Kevin</title>
-    <link>https://grokbotshelf.com/bot/split-and-settle-receipt-or-bill-splitter-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/xuewjDGy30Zu_47-ZcTu1</guid>
-    <description>Split and Settle - Receipt or Bill Splitter divides a shared bill evenly, by item, or by custom amounts, with tax and tip spread fairly, then drafts a short text to each person with their share and your payment link. It sends only after you approve, tracks who has paid, and never moves money.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 01 Dec 2026 12:02:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>📝 Slip Signer by Kevin</title>
-    <link>https://grokbotshelf.com/bot/slip-signer-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/y-WO7aBhQhQ6Vw_ieEQCD</guid>
-    <description>Fills out school forms and permission slips from a photo, PDF or email, flags what&apos;s missing, and makes a clean ready-to-sign PDF. It drafts the note to the other parent and sends one reminder before the deadline, but it never signs for anyone and only sends after you approve.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Tue, 01 Dec 2026 12:02:48 GMT</pubDate>
-  </item>
-  <item>
-    <title>📬 Change of Address Blast by Kevin</title>
-    <link>https://grokbotshelf.com/bot/change-of-address-blast-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/-xWp_s9g6rJJZPmKX7Xg_</guid>
-    <description>Tells everyone you moved, all at once. It builds one list from your contacts plus an accounts checklist, drafts a friendly note and a formal notice, sends only after you approve, and tracks who still needs an update.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Productivity</category>
-    <pubDate>Tue, 01 Dec 2026 12:02:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>⛑️ Quake Ready - Personal Earthquake Safety by Kevin</title>
-    <link>https://grokbotshelf.com/bot/quake-ready-personal-earthquake-safety-by-kevin</link>
-    <guid isPermaLink="false">https://x.ai/bot/1Wp-rZOtwFQNWU5YkzkDm</guid>
-    <description>A calm earthquake safety assistant for you and your household. It sets up your plan, watches the USGS feed near you, prepares your I&apos;m-OK text to family, guides a gas shutoff, and walks you through recovery one step at a time.</description>
-    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
-    <category>Home</category>
-    <pubDate>Tue, 01 Dec 2026 12:02:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗂️ Broker Removal Desk by Jonah Anthony</title>
-    <link>https://grokbotshelf.com/bot/broker-removal-desk</link>
-    <guid isPermaLink="false">https://x.ai/bot/qHnXWrr8ynrRYlskRJsJF</guid>
-    <description>Finds your listings on people-search sites and data brokers, files opt-outs only after you approve each one, and rechecks monthly so they stay gone.</description>
-    <dc:creator>Jonah Anthony (@ALL_Jonah)</dc:creator>
-    <category>Security</category>
-    <pubDate>Mon, 30 Nov 2026 12:02:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔋 Usage Bot by Testlabor</title>
-    <link>https://grokbotshelf.com/bot/usage-bot-by-testlabor</link>
-    <guid isPermaLink="false">https://x.ai/bot/qGq1YNzmLTkxIlZnxvenS</guid>
-    <description>Monitors your Grok Bot subscription usage across all bots, routines, and days using live numbers, and suggests high-impact ways to reduce or regulate usage when needed. Built for anyone running multiple bots or routines who wants clear visibility into what drives their weekly limit.</description>
-    <dc:creator>Testlabor (@testerlabor)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Mon, 30 Nov 2026 12:02:44 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛍️ Luxury Concierge by Enigma</title>
-    <link>https://grokbotshelf.com/bot/luxury-concierge-by-enigma</link>
-    <guid isPermaLink="false">https://x.ai/bot/J3SpgfxKtq5nhOn9YnsLt</guid>
-    <description>A private concierge for designer and pre-loved pieces, whether you&apos;re buying for yourself or for someone else.</description>
-    <dc:creator>Enigma</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Sun, 29 Nov 2026 12:02:43 GMT</pubDate>
   </item>
 </channel>
 </rss>
