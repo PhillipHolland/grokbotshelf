@@ -9693,6 +9693,20 @@
       "note": "Added to shelf 2026-12-12 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Tales from Shakespeare (plain title with the leading emoji dropped, matching this creator's existing plain titles); no name clash with the existing \"Shakespeare\" listing (different title). Shelf description is the official one trimmed (358 characters). Category Lifestyle (same as this creator's other Omega Home Library bots). Reused existing /avatars/btcjohnnyb.webp. No source post; site form #977. Held items (including Breach Alert Blast by Kevin, DEBD-18, and the held Shagghie bots under DEBD-24) were left untouched.",
       "added": "2026-12-12",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "x-2131965604483727852": {
+      "date": "2026-12-13",
+      "status": "added",
+      "bot": "Collectibles Cataloger",
+      "template_url": "https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO",
+      "author": "@JennyMarquis",
+      "author_handle": "@JennyMarquis",
+      "url": "https://grokbotshelf.com/bot/collectibles-cataloger",
+      "description": "Organizes your personal collections, physical or digital, into PDF catalogs with SKUs, labels, categories, and thumbnail photos, with records for condition, value, and series completion.",
+      "note": "Added to shelf 2026-12-13 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Collectibles Cataloger (plain title, matching this creator's existing plain titles such as Product Cataloger, Shopping Assistant and Font Designer); no name clash. Official description used (186 characters). Category Lifestyle (personal collections and hobbies, same as Gun Collection Assistant). Reused existing /avatars/jennymarquis.webp. Source post kept in source_post. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+      "added": "2026-12-13",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/JennyMarquis/status/2131965604483727852"
     }
   },
   "x-2114766675119886755": {
@@ -14468,5 +14482,19 @@
     "note": "Added to shelf 2026-12-12 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Tales from Shakespeare (plain title with the leading emoji dropped, matching this creator's existing plain titles); no name clash with the existing \"Shakespeare\" listing (different title). Shelf description is the official one trimmed (358 characters). Category Lifestyle (same as this creator's other Omega Home Library bots). Reused existing /avatars/btcjohnnyb.webp. No source post; site form #977. Held items (including Breach Alert Blast by Kevin, DEBD-18, and the held Shagghie bots under DEBD-24) were left untouched.",
     "added": "2026-12-12",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "x-2131965604483727852": {
+    "date": "2026-12-13",
+    "status": "added",
+    "bot": "Collectibles Cataloger",
+    "template_url": "https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO",
+    "author": "@JennyMarquis",
+    "author_handle": "@JennyMarquis",
+    "url": "https://grokbotshelf.com/bot/collectibles-cataloger",
+    "description": "Organizes your personal collections, physical or digital, into PDF catalogs with SKUs, labels, categories, and thumbnail photos, with records for condition, value, and series completion.",
+    "note": "Added to shelf 2026-12-13 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Listed as Collectibles Cataloger (plain title, matching this creator's existing plain titles such as Product Cataloger, Shopping Assistant and Font Designer); no name clash. Official description used (186 characters). Category Lifestyle (personal collections and hobbies, same as Gun Collection Assistant). Reused existing /avatars/jennymarquis.webp. Source post kept in source_post. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+    "added": "2026-12-13",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/JennyMarquis/status/2131965604483727852"
   }
 }
