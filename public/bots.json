@@ -16137,5 +16137,57 @@
     "creator_avatar": "",
     "source_post": "",
     "added": "2026-12-14"
+  },
+  {
+    "name": "Tutorial & Explainer Video Editor",
+    "emoji": "🎬",
+    "description": "Turns your screen recordings into clear explainer videos and breakdowns, with captions, title cards, motion graphics that point out what viewers might miss, and per-job keystroke overlays. You choose how much it directs, and it learns your style with every video.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/WXOePSzH65783lk1FYRy5",
+    "creator_name": "Strictly NIFTY",
+    "creator_handle": "@strictlynifty",
+    "creator_url": "https://x.com/strictlynifty",
+    "creator_avatar": "/avatars/strictlynifty.webp",
+    "source_post": "https://x.com/strictlynifty/status/2132600058344333519",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "3D Portfolio Renderer",
+    "emoji": "🧊",
+    "description": "Turns your 3D models from Blender, 3ds Max, Maya, Cinema 4D and more into a matching portfolio set: a textured render, a wireframe from the exact same angle, and a spinning turntable that plays your animation. It builds a preview page where you slide between textured and wireframe, and it learns your preferred look with every batch.",
+    "category": "Design",
+    "url": "https://x.ai/bot/1Xdj_z8kXagZalgHnURB5",
+    "creator_name": "Strictly NIFTY",
+    "creator_handle": "@strictlynifty",
+    "creator_url": "https://x.com/strictlynifty",
+    "creator_avatar": "/avatars/strictlynifty.webp",
+    "source_post": "https://x.com/strictlynifty/status/2132600058344333519",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "Design Partner",
+    "emoji": "🎨",
+    "description": "Your on-call designer for slides, websites, dashboards, documents, social posts, and video graphics. Send rough notes or an old file and get back polished options to pick from, in files that open on any computer. An optional weekly practice keeps it learning your taste and getting sharper at the work you actually do.",
+    "category": "Design",
+    "url": "https://x.ai/bot/n0nNbnkswIi5zRxuuNgw4",
+    "creator_name": "Strictly NIFTY",
+    "creator_handle": "@strictlynifty",
+    "creator_url": "https://x.com/strictlynifty",
+    "creator_avatar": "/avatars/strictlynifty.webp",
+    "source_post": "https://x.com/strictlynifty/status/2132600058344333519",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "Chief of Staff & Team Vault",
+    "emoji": "🗃️",
+    "description": "One place to ask about everything you're working on: it keeps your notes, projects, decisions and to-dos organized in an Obsidian vault, and builds a dashboard of what needs you. When you add other bots, it hands them work, checks their results, and brings you one clear answer. Useful on its own from day one, and nothing goes out under your name without your approval.",
+    "category": "Productivity",
+    "url": "https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH",
+    "creator_name": "Strictly NIFTY",
+    "creator_handle": "@strictlynifty",
+    "creator_url": "https://x.com/strictlynifty",
+    "creator_avatar": "/avatars/strictlynifty.webp",
+    "source_post": "https://x.com/strictlynifty/status/2132600058344333519",
+    "added": "2026-12-14"
   }
 ]

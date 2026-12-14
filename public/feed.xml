@@ -6,7 +6,43 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 22:40:46 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 23:01:41 GMT</lastBuildDate>
+  <item>
+    <title>🗃️ Chief of Staff &amp; Team Vault by Strictly NIFTY</title>
+    <link>https://grokbotshelf.com/bot/chief-of-staff-and-team-vault</link>
+    <guid isPermaLink="false">https://x.ai/bot/Pu7yZmEK2S_SNXqOflGxH</guid>
+    <description>One place to ask about everything you&apos;re working on: it keeps your notes, projects, decisions and to-dos organized in an Obsidian vault, and builds a dashboard of what needs you. When you add other bots, it hands them work, checks their results, and brings you one clear answer. Useful on its own from day one, and nothing goes out under your name without your approval.</description>
+    <dc:creator>Strictly NIFTY (@strictlynifty)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:05 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎨 Design Partner by Strictly NIFTY</title>
+    <link>https://grokbotshelf.com/bot/design-partner</link>
+    <guid isPermaLink="false">https://x.ai/bot/n0nNbnkswIi5zRxuuNgw4</guid>
+    <description>Your on-call designer for slides, websites, dashboards, documents, social posts, and video graphics. Send rough notes or an old file and get back polished options to pick from, in files that open on any computer. An optional weekly practice keeps it learning your taste and getting sharper at the work you actually do.</description>
+    <dc:creator>Strictly NIFTY (@strictlynifty)</dc:creator>
+    <category>Design</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:04 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧊 3D Portfolio Renderer by Strictly NIFTY</title>
+    <link>https://grokbotshelf.com/bot/3d-portfolio-renderer</link>
+    <guid isPermaLink="false">https://x.ai/bot/1Xdj_z8kXagZalgHnURB5</guid>
+    <description>Turns your 3D models from Blender, 3ds Max, Maya, Cinema 4D and more into a matching portfolio set: a textured render, a wireframe from the exact same angle, and a spinning turntable that plays your animation. It builds a preview page where you slide between textured and wireframe, and it learns your preferred look with every batch.</description>
+    <dc:creator>Strictly NIFTY (@strictlynifty)</dc:creator>
+    <category>Design</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:03 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎬 Tutorial &amp; Explainer Video Editor by Strictly NIFTY</title>
+    <link>https://grokbotshelf.com/bot/tutorial-and-explainer-video-editor</link>
+    <guid isPermaLink="false">https://x.ai/bot/WXOePSzH65783lk1FYRy5</guid>
+    <description>Turns your screen recordings into clear explainer videos and breakdowns, with captions, title cards, motion graphics that point out what viewers might miss, and per-job keystroke overlays. You choose how much it directs, and it learns your style with every video.</description>
+    <dc:creator>Strictly NIFTY (@strictlynifty)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:02 GMT</pubDate>
+  </item>
   <item>
     <title>🔧 Mechanic Translator by Gary</title>
     <link>https://grokbotshelf.com/bot/mechanic-translator-by-gary</link>
@@ -420,42 +456,6 @@
     <dc:creator>Bruce Young (@ecoay)</dc:creator>
     <category>Creator &amp; Media</category>
     <pubDate>Thu, 03 Dec 2026 12:03:16 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗣️ Lip Sync Rig by Bruce Young</title>
-    <link>https://grokbotshelf.com/bot/lip-sync-rig</link>
-    <guid isPermaLink="false">https://x.ai/bot/0SY9pty4y5jfBlGekHuXU</guid>
-    <description>Turns any character head (a Meshy or AI model, an asset, a scan or a sculpt) into a talking asset in Blender. It handles the mouth cut, lip shaping, mouth bag and teeth, jaw rig, CC4/ARKit visemes, lip sync to a voice line and FBX export for iClone or Character Creator.</description>
-    <dc:creator>Bruce Young (@ecoay)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:15 GMT</pubDate>
-  </item>
-  <item>
-    <title>🚀 Book Build and Launch by Rob Vallarelli</title>
-    <link>https://grokbotshelf.com/bot/book-build-and-launch</link>
-    <guid isPermaLink="false">https://x.ai/bot/7De-sdusMzirkj4BkpE_i</guid>
-    <description>From manuscript to KDP to promo. A helper for indie authors from 37-time author Nicky Testaforte of Testaforte Entertainment that helps you build, publish on Amazon KDP, and promote your book based on your genre.</description>
-    <dc:creator>Rob Vallarelli (@testafortedev)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:14 GMT</pubDate>
-  </item>
-  <item>
-    <title>⏰ Free Trial Killer by Travis</title>
-    <link>https://grokbotshelf.com/bot/free-trial-killer-by-travis</link>
-    <guid isPermaLink="false">https://x.ai/bot/88yYHmN7EsxxutJVt6p7A</guid>
-    <description>Logs your trials and intro offers from a screenshot or a typed line, figures the charge date, and reminds you before you&apos;re billed. It never cancels for you or logs into your accounts.</description>
-    <dc:creator>Travis</dc:creator>
-    <category>Money</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:13 GMT</pubDate>
-  </item>
-  <item>
-    <title>🙋 Who&apos;s In by Travis</title>
-    <link>https://grokbotshelf.com/bot/who-s-in-by-travis</link>
-    <guid isPermaLink="false">https://x.ai/bot/zmhoE92j9rp-d09xKpj94</guid>
-    <description>An RSVP and headcount bot for people who run community nights, meetups, and small events. Paste RSVPs and it keeps the headcount, waitlist, and dietary notes, reminds you before the event, and drafts guest messages for you to send.</description>
-    <dc:creator>Travis</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:12 GMT</pubDate>
   </item>
 </channel>
 </rss>
