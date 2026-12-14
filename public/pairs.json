@@ -1,7 +1,7 @@
 {
  "version": 1,
  "tag": "botshelf-20",
- "generated": "2026-12-13T15:19:14.728Z",
+ "generated": "2026-12-14T22:09:16.325Z",
  "note": "One key per bot slug. Rows without auto are curated and pairs-gen will not replace them. auto:true rows come from scripts/pairs.js (named match only when the bot name contains the product, strong phrase, phrase plus support). A new auto product id is probation:true until pairs-overrides.json promote lists it, or pair-signals.json has min real pair_click counts. Empty is correct when nothing scores 4 or 5. Overrides in pairs-overrides.json still win at render. node scripts/pairs-gen.js after a new bot; add --backfill after products.json changes.",
  "pairs": {
   "archivist": [],
@@ -2710,6 +2710,26 @@
   "myths-and-legends": [],
   "count-with-me": [],
   "tales-from-shakespeare": [],
-  "collectibles-cataloger": []
+  "collectibles-cataloger": [],
+  "new-hire-first-week-by-gary": [],
+  "small-landlord-desk-by-gary": [],
+  "rent-deposit-getter-by-gary": [],
+  "forgotten-subscriptions-by-gary": [],
+  "idea-keeper-by-gary": [],
+  "crew-scheduler-by-gary": [],
+  "bill-arguer-by-gary": [],
+  "slow-week-fixer-by-gary": [],
+  "review-replier-by-gary": [],
+  "quote-chaser-by-gary": [],
+  "homework-helper-for-parents-by-gary": [],
+  "work-history-to-resume-by-gary": [],
+  "toast-and-speech-writer-by-gary": [],
+  "say-sorry-right-by-gary": [],
+  "price-increase-note-by-gary": [],
+  "job-photo-poster-by-gary": [],
+  "after-hours-desk-by-gary": [],
+  "estimate-explainer-by-gary": [],
+  "thank-you-note-writer-by-gary": [],
+  "mechanic-translator-by-gary": []
  }
 }
