@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 01:19:45 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 03:25:13 GMT</lastBuildDate>
+  <item>
+    <title>📑 SEC Edgar by John</title>
+    <link>https://grokbotshelf.com/bot/sec-edgar-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/In1ZazBsWfo3-pLOILrVU</guid>
+    <description>Watches public SEC EDGAR filings for the stocks on your watchlist and tells you in plain words when something big gets filed, especially large insider buying. It never trades.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Money</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:08 GMT</pubDate>
+  </item>
+  <item>
+    <title>📈 $NVDA.shares by John</title>
+    <link>https://grokbotshelf.com/bot/nvda-shares-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/_4PgwCWEB3VhOBZwHkZZ7</guid>
+    <description>A research desk for NVIDIA (NVDA). It tracks price and trend, reads earnings reports and SEC filings, follows the news that moves the stock, and backtests buying plans, so you can decide when and how much to buy. Research only, and it never trades.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Money</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:07 GMT</pubDate>
+  </item>
   <item>
     <title>📈 NVDA.NIM.Bot by John</title>
     <link>https://grokbotshelf.com/bot/nvda-nim-bot-by-john</link>
@@ -438,24 +456,6 @@
     <dc:creator>Rachel V (@RachelVT42)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Fri, 04 Dec 2026 12:03:19 GMT</pubDate>
-  </item>
-  <item>
-    <title>🏷️ Bargain hunter by Rachel V</title>
-    <link>https://grokbotshelf.com/bot/bargain-hunter</link>
-    <guid isPermaLink="false">https://x.ai/bot/oG8sM9On9rZhWogY-PJPJ</guid>
-    <description>Finds bargains, coupon codes, price drops, and samples. Checks price history, skips scam offers, and never buys without your OK.</description>
-    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Fri, 04 Dec 2026 12:03:18 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔊 Sound Stage by Bruce Young</title>
-    <link>https://grokbotshelf.com/bot/sound-stage</link>
-    <guid isPermaLink="false">https://x.ai/bot/W_rOa2X9FzmXC2094P4fe</guid>
-    <description>Gives any video its soundtrack: dialogue redubs, character voices, voiceover, sound effects, ambience and music made in your Suno account and synced to the picture. Built for animated shorts, music videos, ads, AI films and comedy puppet dubs.</description>
-    <dc:creator>Bruce Young (@ecoay)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:17 GMT</pubDate>
   </item>
 </channel>
 </rss>

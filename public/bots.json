@@ -16202,5 +16202,31 @@
     "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
     "source_post": "https://x.com/iamtheh0n3yp0t/status/2132644139204288944",
     "added": "2026-12-14"
+  },
+  {
+    "name": "$NVDA.shares by John",
+    "emoji": "📈",
+    "description": "A research desk for NVIDIA (NVDA). It tracks price and trend, reads earnings reports and SEC filings, follows the news that moves the stock, and backtests buying plans, so you can decide when and how much to buy. Research only, and it never trades.",
+    "category": "Money",
+    "url": "https://x.ai/bot/_4PgwCWEB3VhOBZwHkZZ7",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2132674494158279039",
+    "added": "2026-12-14"
+  },
+  {
+    "name": "SEC Edgar by John",
+    "emoji": "📑",
+    "description": "Watches public SEC EDGAR filings for the stocks on your watchlist and tells you in plain words when something big gets filed, especially large insider buying. It never trades.",
+    "category": "Money",
+    "url": "https://x.ai/bot/In1ZazBsWfo3-pLOILrVU",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2132646039769239949",
+    "added": "2026-12-14"
   }
 ]

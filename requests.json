@@ -10036,6 +10036,32 @@
       "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is NVDA.NIM.Bot⚡ by J; listed as NVDA.NIM.Bot by John, matching this creator's existing \"by John\" listings (Gangster Claude by John, Empire Commander by John), without the lightning emoji; no name clash. Official description used (210 characters). Category Money 📈. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post left empty as instructed (the submit queue row for form #1009 does carry post_url https://x.com/iamtheh0n3yp0t/status/2132644139204288944). Site form #1009. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
       "added": "2026-12-14",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1011": {
+      "date": "2026-12-14",
+      "status": "added",
+      "bot": "$NVDA.shares by John",
+      "template_url": "https://x.ai/bot/_4PgwCWEB3VhOBZwHkZZ7",
+      "author": "@iamtheh0n3yp0t",
+      "author_handle": "@iamtheh0n3yp0t",
+      "url": "https://grokbotshelf.com/bot/nvda-shares-by-john",
+      "description": "A research desk for NVIDIA (NVDA). It tracks price and trend, reads earnings reports and SEC filings, follows the news that moves the stock, and backtests buying plans, so you can decide when and how much to buy. Research only, and it never trades.",
+      "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is $NVDA.shares📈 by J; listed as $NVDA.shares by John, matching this creator's \"by John\" listings, without the chart emoji and keeping the $ because it is part of the official bot name; no name clash. Official description used (248 characters). Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132674494158279039 (the post_url on submit queue form #1011). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1011. Held items were left untouched.",
+      "added": "2026-12-14",
+      "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1010": {
+      "date": "2026-12-14",
+      "status": "added",
+      "bot": "SEC Edgar by John",
+      "template_url": "https://x.ai/bot/In1ZazBsWfo3-pLOILrVU",
+      "author": "@iamtheh0n3yp0t",
+      "author_handle": "@iamtheh0n3yp0t",
+      "url": "https://grokbotshelf.com/bot/sec-edgar-by-john",
+      "description": "Watches public SEC EDGAR filings for the stocks on your watchlist and tells you in plain words when something big gets filed, especially large insider buying. It never trades.",
+      "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is SEC Edgar by J; listed as SEC Edgar by John, matching this creator's \"by John\" listings; no name clash. Official description used with \"free SEC EDGAR filings\" rewritten as \"public SEC EDGAR filings\" (shelf rule: never the word \"free\"), 175 characters. Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132646039769239949 (the post_url on submit queue form #1010). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1010. Held items were left untouched.",
+      "added": "2026-12-14",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -15152,6 +15178,32 @@
     "url": "https://grokbotshelf.com/bot/nvda-nim-bot-by-john",
     "description": "A research desk powered by NVIDIA's hosted AI models for quant and investing ideas, honest backtests, portfolio planning, product research, and GPU/AI engineering. Research only: it never trades or moves money.",
     "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is NVDA.NIM.Bot⚡ by J; listed as NVDA.NIM.Bot by John, matching this creator's existing \"by John\" listings (Gangster Claude by John, Empire Commander by John), without the lightning emoji; no name clash. Official description used (210 characters). Category Money 📈. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post left empty as instructed (the submit queue row for form #1009 does carry post_url https://x.com/iamtheh0n3yp0t/status/2132644139204288944). Site form #1009. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+    "added": "2026-12-14",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1011": {
+    "date": "2026-12-14",
+    "status": "added",
+    "bot": "$NVDA.shares by John",
+    "template_url": "https://x.ai/bot/_4PgwCWEB3VhOBZwHkZZ7",
+    "author": "@iamtheh0n3yp0t",
+    "author_handle": "@iamtheh0n3yp0t",
+    "url": "https://grokbotshelf.com/bot/nvda-shares-by-john",
+    "description": "A research desk for NVIDIA (NVDA). It tracks price and trend, reads earnings reports and SEC filings, follows the news that moves the stock, and backtests buying plans, so you can decide when and how much to buy. Research only, and it never trades.",
+    "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is $NVDA.shares📈 by J; listed as $NVDA.shares by John, matching this creator's \"by John\" listings, without the chart emoji and keeping the $ because it is part of the official bot name; no name clash. Official description used (248 characters). Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132674494158279039 (the post_url on submit queue form #1011). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1011. Held items were left untouched.",
+    "added": "2026-12-14",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1010": {
+    "date": "2026-12-14",
+    "status": "added",
+    "bot": "SEC Edgar by John",
+    "template_url": "https://x.ai/bot/In1ZazBsWfo3-pLOILrVU",
+    "author": "@iamtheh0n3yp0t",
+    "author_handle": "@iamtheh0n3yp0t",
+    "url": "https://grokbotshelf.com/bot/sec-edgar-by-john",
+    "description": "Watches public SEC EDGAR filings for the stocks on your watchlist and tells you in plain words when something big gets filed, especially large insider buying. It never trades.",
+    "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is SEC Edgar by J; listed as SEC Edgar by John, matching this creator's \"by John\" listings; no name clash. Official description used with \"free SEC EDGAR filings\" rewritten as \"public SEC EDGAR filings\" (shelf rule: never the word \"free\"), 175 characters. Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132646039769239949 (the post_url on submit queue form #1010). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1010. Held items were left untouched.",
     "added": "2026-12-14",
     "approved_by": "Phillip Holland (standing SFW rule)"
   }
