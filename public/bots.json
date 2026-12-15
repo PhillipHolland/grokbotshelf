@@ -16189,5 +16189,18 @@
     "creator_avatar": "/avatars/strictlynifty.webp",
     "source_post": "https://x.com/strictlynifty/status/2132600058344333519",
     "added": "2026-12-14"
+  },
+  {
+    "name": "NVDA.NIM.Bot by John",
+    "emoji": "📈",
+    "description": "A research desk powered by NVIDIA's hosted AI models for quant and investing ideas, honest backtests, portfolio planning, product research, and GPU/AI engineering. Research only: it never trades or moves money.",
+    "category": "Money",
+    "url": "https://x.ai/bot/5j8a3hMf7XqZjBmB3he5z",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "",
+    "added": "2026-12-14"
   }
 ]

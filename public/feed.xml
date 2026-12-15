@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 23:01:41 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 01:17:16 GMT</lastBuildDate>
+  <item>
+    <title>📈 NVDA.NIM.Bot by John</title>
+    <link>https://grokbotshelf.com/bot/nvda-nim-bot-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/5j8a3hMf7XqZjBmB3he5z</guid>
+    <description>A research desk powered by NVIDIA&apos;s hosted AI models for quant and investing ideas, honest backtests, portfolio planning, product research, and GPU/AI engineering. Research only: it never trades or moves money.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Money</category>
+    <pubDate>Mon, 14 Dec 2026 12:04:06 GMT</pubDate>
+  </item>
   <item>
     <title>🗃️ Chief of Staff &amp; Team Vault by Strictly NIFTY</title>
     <link>https://grokbotshelf.com/bot/chief-of-staff-and-team-vault</link>
@@ -447,15 +456,6 @@
     <dc:creator>Bruce Young (@ecoay)</dc:creator>
     <category>Creator &amp; Media</category>
     <pubDate>Thu, 03 Dec 2026 12:03:17 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧊 Blender Animator by Bruce Young</title>
-    <link>https://grokbotshelf.com/bot/blender-animator</link>
-    <guid isPermaLink="false">https://x.ai/bot/bym8kXplbSxjHVz_CDue_</guid>
-    <description>An autonomous 3D animation specialist. Hand it a character or scene (Meshy GLB/FBX, game characters, 2D/3D hybrid sets) and it inspects, rigs or repairs, animates, builds cameras, renders in headless Blender on its computer, checks its own work, and fixes mistakes. It grades every result honestly and never overwrites your originals.</description>
-    <dc:creator>Bruce Young (@ecoay)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Thu, 03 Dec 2026 12:03:16 GMT</pubDate>
   </item>
 </channel>
 </rss>

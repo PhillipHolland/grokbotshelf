@@ -10023,6 +10023,19 @@
       "added": "2026-12-14",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/strictlynifty/status/2132600058344333519"
+    },
+    "form-1009": {
+      "date": "2026-12-14",
+      "status": "added",
+      "bot": "NVDA.NIM.Bot by John",
+      "template_url": "https://x.ai/bot/5j8a3hMf7XqZjBmB3he5z",
+      "author": "@iamtheh0n3yp0t",
+      "author_handle": "@iamtheh0n3yp0t",
+      "url": "https://grokbotshelf.com/bot/nvda-nim-bot-by-john",
+      "description": "A research desk powered by NVIDIA's hosted AI models for quant and investing ideas, honest backtests, portfolio planning, product research, and GPU/AI engineering. Research only: it never trades or moves money.",
+      "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is NVDA.NIM.Bot⚡ by J; listed as NVDA.NIM.Bot by John, matching this creator's existing \"by John\" listings (Gangster Claude by John, Empire Commander by John), without the lightning emoji; no name clash. Official description used (210 characters). Category Money 📈. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post left empty as instructed (the submit queue row for form #1009 does carry post_url https://x.com/iamtheh0n3yp0t/status/2132644139204288944). Site form #1009. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+      "added": "2026-12-14",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -15128,5 +15141,18 @@
     "added": "2026-12-14",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/strictlynifty/status/2132600058344333519"
+  },
+  "form-1009": {
+    "date": "2026-12-14",
+    "status": "added",
+    "bot": "NVDA.NIM.Bot by John",
+    "template_url": "https://x.ai/bot/5j8a3hMf7XqZjBmB3he5z",
+    "author": "@iamtheh0n3yp0t",
+    "author_handle": "@iamtheh0n3yp0t",
+    "url": "https://grokbotshelf.com/bot/nvda-nim-bot-by-john",
+    "description": "A research desk powered by NVIDIA's hosted AI models for quant and investing ideas, honest backtests, portfolio planning, product research, and GPU/AI engineering. Research only: it never trades or moves money.",
+    "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is NVDA.NIM.Bot⚡ by J; listed as NVDA.NIM.Bot by John, matching this creator's existing \"by John\" listings (Gangster Claude by John, Empire Commander by John), without the lightning emoji; no name clash. Official description used (210 characters). Category Money 📈. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post left empty as instructed (the submit queue row for form #1009 does carry post_url https://x.com/iamtheh0n3yp0t/status/2132644139204288944). Site form #1009. Held items (including Breach Alert Blast by Kevin, DEBD-18) were left untouched.",
+    "added": "2026-12-14",
+    "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }
