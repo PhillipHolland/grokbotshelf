@@ -10062,6 +10062,32 @@
       "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is SEC Edgar by J; listed as SEC Edgar by John, matching this creator's \"by John\" listings; no name clash. Official description used with \"free SEC EDGAR filings\" rewritten as \"public SEC EDGAR filings\" (shelf rule: never the word \"free\"), 175 characters. Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132646039769239949 (the post_url on submit queue form #1010). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1010. Held items were left untouched.",
       "added": "2026-12-14",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1013": {
+      "date": "2026-12-16",
+      "status": "added",
+      "bot": "App Builder",
+      "template_url": "https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u",
+      "author": "@jlasa",
+      "author_handle": "@jlasa",
+      "url": "https://grokbotshelf.com/bot/app-builder",
+      "description": "A patient guide that helps non-coders turn an app idea into a small, private first web app: a few plain questions, a preview with sample data, and nothing goes live until you tap Publish.",
+      "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title App Builder by jlasa; listed as plain App Builder, no name clash. Official description used (187 characters). Category Developer. Creator name jenn lasa from the @jlasa X profile title. Avatar left empty: the @jlasa X profile uses the default profile image, so there is no real photo to reuse. source_post empty because the queue row has post_url null. Site form #1013. Earlier jlasa forms 974-976 (no handle) were left held and untouched.",
+      "added": "2026-12-16",
+      "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1012": {
+      "date": "2026-12-16",
+      "status": "added",
+      "bot": "Dr Bot",
+      "template_url": "https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB",
+      "author": "@CaliLumberJack",
+      "author_handle": "@CaliLumberJack",
+      "url": "https://grokbotshelf.com/bot/dr-bot",
+      "description": "Dr Bot gives your Grok Bot setup a weekly checkup: failed or stalled routines, overlapping skills, expired logins, bot behavior problems (broken rules, false \"done\" claims, loops) and injection exposure. You get evidence-backed findings, ~10 vitals with weekly trends, and up to 3 safe fixes. Nothing changes until you say yes to a specific fix, and every fix is re-checked and can be rolled back.",
+      "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Dr Bot by Calix; listed as plain Dr Bot per Calix plain-title rule, no name clash (dr eggbot is a different name). Official description used (397 characters). Category Bot Tools. Reused existing /avatars/calilumberjack.webp. source_post set to https://x.com/CaliLumberJack/status/2133321268640547165 (the post_url on submit queue form #1012). Defensive weekly checkup that changes nothing until the owner approves a specific fix. Site form #1012. Held items were left untouched.",
+      "added": "2026-12-16",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -15205,6 +15231,32 @@
     "description": "Watches public SEC EDGAR filings for the stocks on your watchlist and tells you in plain words when something big gets filed, especially large insider buying. It never trades.",
     "note": "Added to shelf 2026-12-14 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is SEC Edgar by J; listed as SEC Edgar by John, matching this creator's \"by John\" listings; no name clash. Official description used with \"free SEC EDGAR filings\" rewritten as \"public SEC EDGAR filings\" (shelf rule: never the word \"free\"), 175 characters. Category Money. Reused existing /avatars/iamtheh0n3yp0t.webp. source_post set to https://x.com/iamtheh0n3yp0t/status/2132646039769239949 (the post_url on submit queue form #1010). Research-only finance bot that never trades or moves money, treated like NVDA.NIM.Bot by John. Site form #1010. Held items were left untouched.",
     "added": "2026-12-14",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1013": {
+    "date": "2026-12-16",
+    "status": "added",
+    "bot": "App Builder",
+    "template_url": "https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u",
+    "author": "@jlasa",
+    "author_handle": "@jlasa",
+    "url": "https://grokbotshelf.com/bot/app-builder",
+    "description": "A patient guide that helps non-coders turn an app idea into a small, private first web app: a few plain questions, a preview with sample data, and nothing goes live until you tap Publish.",
+    "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title App Builder by jlasa; listed as plain App Builder, no name clash. Official description used (187 characters). Category Developer. Creator name jenn lasa from the @jlasa X profile title. Avatar left empty: the @jlasa X profile uses the default profile image, so there is no real photo to reuse. source_post empty because the queue row has post_url null. Site form #1013. Earlier jlasa forms 974-976 (no handle) were left held and untouched.",
+    "added": "2026-12-16",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1012": {
+    "date": "2026-12-16",
+    "status": "added",
+    "bot": "Dr Bot",
+    "template_url": "https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB",
+    "author": "@CaliLumberJack",
+    "author_handle": "@CaliLumberJack",
+    "url": "https://grokbotshelf.com/bot/dr-bot",
+    "description": "Dr Bot gives your Grok Bot setup a weekly checkup: failed or stalled routines, overlapping skills, expired logins, bot behavior problems (broken rules, false \"done\" claims, loops) and injection exposure. You get evidence-backed findings, ~10 vitals with weekly trends, and up to 3 safe fixes. Nothing changes until you say yes to a specific fix, and every fix is re-checked and can be rolled back.",
+    "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Dr Bot by Calix; listed as plain Dr Bot per Calix plain-title rule, no name clash (dr eggbot is a different name). Official description used (397 characters). Category Bot Tools. Reused existing /avatars/calilumberjack.webp. source_post set to https://x.com/CaliLumberJack/status/2133321268640547165 (the post_url on submit queue form #1012). Defensive weekly checkup that changes nothing until the owner approves a specific fix. Site form #1012. Held items were left untouched.",
+    "added": "2026-12-16",
     "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }

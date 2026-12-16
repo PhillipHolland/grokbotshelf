@@ -16228,5 +16228,31 @@
     "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
     "source_post": "https://x.com/iamtheh0n3yp0t/status/2132646039769239949",
     "added": "2026-12-14"
+  },
+  {
+    "name": "App Builder",
+    "emoji": "🛠️",
+    "description": "A patient guide that helps non-coders turn an app idea into a small, private first web app: a few plain questions, a preview with sample data, and nothing goes live until you tap Publish.",
+    "category": "Developer",
+    "url": "https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u",
+    "creator_name": "jenn lasa",
+    "creator_handle": "@jlasa",
+    "creator_url": "https://x.com/jlasa",
+    "creator_avatar": "",
+    "source_post": "",
+    "added": "2026-12-16"
+  },
+  {
+    "name": "Dr Bot",
+    "emoji": "🩺",
+    "description": "Dr Bot gives your Grok Bot setup a weekly checkup: failed or stalled routines, overlapping skills, expired logins, bot behavior problems (broken rules, false \"done\" claims, loops) and injection exposure. You get evidence-backed findings, ~10 vitals with weekly trends, and up to 3 safe fixes. Nothing changes until you say yes to a specific fix, and every fix is re-checked and can be rolled back.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB",
+    "creator_name": "Calix",
+    "creator_handle": "@CaliLumberJack",
+    "creator_url": "https://x.com/CaliLumberJack",
+    "creator_avatar": "/avatars/calilumberjack.webp",
+    "source_post": "https://x.com/CaliLumberJack/status/2133321268640547165",
+    "added": "2026-12-16"
   }
 ]

@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 03:25:13 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 23:21:34 GMT</lastBuildDate>
+  <item>
+    <title>🩺 Dr Bot by Calix</title>
+    <link>https://grokbotshelf.com/bot/dr-bot</link>
+    <guid isPermaLink="false">https://x.ai/bot/S0Ic3ZYP5Nt_1xtxoj_pB</guid>
+    <description>Dr Bot gives your Grok Bot setup a weekly checkup: failed or stalled routines, overlapping skills, expired logins, bot behavior problems (broken rules, false &quot;done&quot; claims, loops) and injection exposure. You get evidence-backed findings, ~10 vitals with weekly trends, and up to 3 safe fixes. Nothing changes until you say yes to a specific fix, and every fix is re-checked and can be rolled back.</description>
+    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 16 Dec 2026 12:04:10 GMT</pubDate>
+  </item>
+  <item>
+    <title>🛠️ App Builder by jenn lasa</title>
+    <link>https://grokbotshelf.com/bot/app-builder</link>
+    <guid isPermaLink="false">https://x.ai/bot/JmNtMSPGd3Nad86CCTb8u</guid>
+    <description>A patient guide that helps non-coders turn an app idea into a small, private first web app: a few plain questions, a preview with sample data, and nothing goes live until you tap Publish.</description>
+    <dc:creator>jenn lasa (@jlasa)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Wed, 16 Dec 2026 12:04:09 GMT</pubDate>
+  </item>
   <item>
     <title>📑 SEC Edgar by John</title>
     <link>https://grokbotshelf.com/bot/sec-edgar-by-john</link>
@@ -438,24 +456,6 @@
     <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Sat, 05 Dec 2026 12:03:21 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔏 Site Security Checkup by Leonard</title>
-    <link>https://grokbotshelf.com/bot/site-security-checkup-by-leonard</link>
-    <guid isPermaLink="false">https://x.ai/bot/s3Zw9ApXbXs_sOeT1k7Bt</guid>
-    <description>Runs a read-only security checkup on your website, covering post-quantum encryption, TLS versions, HTTPS redirects, security headers and certificates, with plain-language fixes. It can also check your email security (SPF, DKIM, DMARC) if you want, and it changes nothing without your OK.</description>
-    <dc:creator>Leonard</dc:creator>
-    <category>Security</category>
-    <pubDate>Sat, 05 Dec 2026 12:03:20 GMT</pubDate>
-  </item>
-  <item>
-    <title>💭 Mindset coach by Rachel V</title>
-    <link>https://grokbotshelf.com/bot/mindset-coach</link>
-    <guid isPermaLink="false">https://x.ai/bot/_B6MxCsIXuYNMoTVAP9UA</guid>
-    <description>A mindset coach that uses short Socratic questions to help you get unstuck, prepare for big moments, and build small weekly habits.</description>
-    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Fri, 04 Dec 2026 12:03:19 GMT</pubDate>
   </item>
 </channel>
 </rss>
