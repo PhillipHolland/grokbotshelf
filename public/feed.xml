@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 18 Dec 2026 03:20:15 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 17:25:48 GMT</lastBuildDate>
+  <item>
+    <title>🕵️ Impostor Patrol by Mark</title>
+    <link>https://grokbotshelf.com/bot/impostor-patrol</link>
+    <guid isPermaLink="false">https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz</guid>
+    <description>Protects a creator&apos;s audience from fake accounts that copy their name, photo and videos to run giveaway, Telegram, fundraiser and investment scams. It sweeps X and the public web for look-alikes, logs suspects in Notion, and drafts report packets, pinned warnings and comment-filter lists for you to file and post.</description>
+    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
+    <category>Security</category>
+    <pubDate>Fri, 18 Dec 2026 12:04:15 GMT</pubDate>
+  </item>
   <item>
     <title>🔤 Word Smith: Tech Vocabulary Coach by Rachel V</title>
     <link>https://grokbotshelf.com/bot/word-smith-tech-vocabulary-coach</link>
@@ -447,15 +456,6 @@
     <dc:creator>Mark (@TheMarkGShow)</dc:creator>
     <category>Home</category>
     <pubDate>Tue, 08 Dec 2026 12:03:26 GMT</pubDate>
-  </item>
-  <item>
-    <title>🩺 Care Inbox by Calix</title>
-    <link>https://grokbotshelf.com/bot/care-inbox</link>
-    <guid isPermaLink="false">https://x.ai/bot/0aI7fLP1EwR37YBqqUMWO</guid>
-    <description>Your parent&apos;s care paperwork, sorted: paste a letter or photo and get a clear do-now, coming-up, and money card, with optional daily inbox checks, calendar adds, filing, and a weekly family update draft. For family caregivers; nothing sends without your yes.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Home</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:25 GMT</pubDate>
   </item>
 </channel>
 </rss>

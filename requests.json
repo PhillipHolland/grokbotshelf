@@ -10140,6 +10140,20 @@
       "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Word Smith: Tech Vocabulary Coach by Rachel; listed as plain Word Smith: Tech Vocabulary Coach (no name clash; “by Rachel” only when a name clashes). Official description used (196 characters). Category Developer (tech vocabulary for builders). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129029739067347442 (the post_url on submit queue form-1014). Site form #1014. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
       "added": "2026-12-17",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "x-2133976344732045648": {
+      "date": "2026-12-18",
+      "status": "added",
+      "bot": "Impostor Patrol",
+      "template_url": "https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz",
+      "author": "@TheMarkGShow",
+      "author_handle": "@TheMarkGShow",
+      "url": "https://grokbotshelf.com/bot/impostor-patrol",
+      "description": "Protects a creator's audience from fake accounts that copy their name, photo and videos to run giveaway, Telegram, fundraiser and investment scams. It sweeps X and the public web for look-alikes, logs suspects in Notion, and drafts report packets, pinned warnings and comment-filter lists for you to file and post.",
+      "note": "Added to shelf 2026-12-18 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Came from the X post, not the site form. Listed as Impostor Patrol (plain title, matching this creator's existing plain titles such as Usage Rights Cop and Ship-By Sheriff); no name clash. Official description used (314 characters). Category Security (defensive scam and impersonation listings such as Scam Check for X and Scam Guard live there). Reused existing /avatars/themarkgshow.webp. Source post kept in source_post. Held items were left untouched.",
+      "added": "2026-12-18",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/TheMarkGShow/status/2133976344732045648"
     }
   },
   "x-2114766675119886755": {
@@ -15362,5 +15376,19 @@
     "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Word Smith: Tech Vocabulary Coach by Rachel; listed as plain Word Smith: Tech Vocabulary Coach (no name clash; “by Rachel” only when a name clashes). Official description used (196 characters). Category Developer (tech vocabulary for builders). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129029739067347442 (the post_url on submit queue form-1014). Site form #1014. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
     "added": "2026-12-17",
     "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "x-2133976344732045648": {
+    "date": "2026-12-18",
+    "status": "added",
+    "bot": "Impostor Patrol",
+    "template_url": "https://x.ai/bot/v2e-MYQJvN2_tYHW-fHFz",
+    "author": "@TheMarkGShow",
+    "author_handle": "@TheMarkGShow",
+    "url": "https://grokbotshelf.com/bot/impostor-patrol",
+    "description": "Protects a creator's audience from fake accounts that copy their name, photo and videos to run giveaway, Telegram, fundraiser and investment scams. It sweeps X and the public web for look-alikes, logs suspects in Notion, and drafts report packets, pinned warnings and comment-filter lists for you to file and post.",
+    "note": "Added to shelf 2026-12-18 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Came from the X post, not the site form. Listed as Impostor Patrol (plain title, matching this creator's existing plain titles such as Usage Rights Cop and Ship-By Sheriff); no name clash. Official description used (314 characters). Category Security (defensive scam and impersonation listings such as Scam Check for X and Scam Guard live there). Reused existing /avatars/themarkgshow.webp. Source post kept in source_post. Held items were left untouched.",
+    "added": "2026-12-18",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/TheMarkGShow/status/2133976344732045648"
   }
 }
