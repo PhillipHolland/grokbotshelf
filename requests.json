@@ -10088,6 +10088,58 @@
       "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Dr Bot by Calix; listed as plain Dr Bot per Calix plain-title rule, no name clash (dr eggbot is a different name). Official description used (397 characters). Category Bot Tools. Reused existing /avatars/calilumberjack.webp. source_post set to https://x.com/CaliLumberJack/status/2133321268640547165 (the post_url on submit queue form #1012). Defensive weekly checkup that changes nothing until the owner approves a specific fix. Site form #1012. Held items were left untouched.",
       "added": "2026-12-16",
       "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1017": {
+      "date": "2026-12-17",
+      "status": "added",
+      "bot": "HR Director",
+      "template_url": "https://x.ai/bot/PdWz0FZjih4YscdYhPCe_",
+      "author": "@RachelVT42",
+      "author_handle": "@RachelVT42",
+      "url": "https://grokbotshelf.com/bot/hr-director",
+      "description": "Your HR director for small and growing teams, anywhere. Compliance, filings, training, hiring, leave, reviews and exits, with live official sources and dated reminders. Not a lawyer.",
+      "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title HR Director by Rachel; listed as plain HR Director (no name clash; “by Rachel” only when a name clashes). Official description used (182 characters). Category Business & Marketing (HR for small teams, like Headhunter by Jonah). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2131237738007674979 (the post_url on submit queue form-1017). Site form #1017. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+      "added": "2026-12-17",
+      "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1016": {
+      "date": "2026-12-17",
+      "status": "added",
+      "bot": "Open to Connect",
+      "template_url": "https://x.ai/bot/nBUca7bfPR5ICmRyftcZo",
+      "author": "@RachelVT42",
+      "author_handle": "@RachelVT42",
+      "url": "https://grokbotshelf.com/bot/open-to-connect",
+      "description": "Scouts public X posts for adults who are openly looking to connect: partners, friends, cofounders, investors, mentors, collaborators, jobs and talent. You send every message yourself.",
+      "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Open to Connect by Rachel; listed as plain Open to Connect (no name clash; “by Rachel” only when a name clashes). Official description used (183 characters). Category Lifestyle (people matching, like Network Me). Adults only, and the user sends every message, so treated as SFW. Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2131721226100097157 (the post_url on submit queue form-1016). Site form #1016. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+      "added": "2026-12-17",
+      "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1015": {
+      "date": "2026-12-17",
+      "status": "added",
+      "bot": "Print Bench",
+      "template_url": "https://x.ai/bot/O2bCakTBFsETpLTVht5fd",
+      "author": "@RachelVT42",
+      "author_handle": "@RachelVT42",
+      "url": "https://grokbotshelf.com/bot/print-bench",
+      "description": "A 3D printing project coach for adults: turn an idea or a broken part into a brief, pick a design path, check licences, find where to print, and get slicer notes and troubleshooting. Metric first, safety first, no purchases without your OK.",
+      "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Print Bench by Rachel; listed as plain Print Bench (no name clash; “by Rachel” only when a name clashes). Category Design. Official description used with \"pick a free design path\" changed to \"pick a design path\" to meet the no-free wording rule. Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129406701136707647 (the post_url on submit queue form-1015). Site form #1015. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+      "added": "2026-12-17",
+      "approved_by": "Phillip Holland (standing SFW rule)"
+    },
+    "form-1014": {
+      "date": "2026-12-17",
+      "status": "added",
+      "bot": "Word Smith: Tech Vocabulary Coach",
+      "template_url": "https://x.ai/bot/nfKdrcnKTULfWENxPyrok",
+      "author": "@RachelVT42",
+      "author_handle": "@RachelVT42",
+      "url": "https://grokbotshelf.com/bot/word-smith-tech-vocabulary-coach",
+      "description": "Learn the exact words builders use, so you can ask people and AI for better things. One term at a time, with a plain example and a copy-paste line to hand a builder. For adults 18+, no paid tools.",
+      "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Word Smith: Tech Vocabulary Coach by Rachel; listed as plain Word Smith: Tech Vocabulary Coach (no name clash; “by Rachel” only when a name clashes). Official description used (196 characters). Category Developer (tech vocabulary for builders). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129029739067347442 (the post_url on submit queue form-1014). Site form #1014. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+      "added": "2026-12-17",
+      "approved_by": "Phillip Holland (standing SFW rule)"
     }
   },
   "x-2114766675119886755": {
@@ -15257,6 +15309,58 @@
     "description": "Dr Bot gives your Grok Bot setup a weekly checkup: failed or stalled routines, overlapping skills, expired logins, bot behavior problems (broken rules, false \"done\" claims, loops) and injection exposure. You get evidence-backed findings, ~10 vitals with weekly trends, and up to 3 safe fixes. Nothing changes until you say yes to a specific fix, and every fix is re-checked and can be rolled back.",
     "note": "Added to shelf 2026-12-16 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Dr Bot by Calix; listed as plain Dr Bot per Calix plain-title rule, no name clash (dr eggbot is a different name). Official description used (397 characters). Category Bot Tools. Reused existing /avatars/calilumberjack.webp. source_post set to https://x.com/CaliLumberJack/status/2133321268640547165 (the post_url on submit queue form #1012). Defensive weekly checkup that changes nothing until the owner approves a specific fix. Site form #1012. Held items were left untouched.",
     "added": "2026-12-16",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1017": {
+    "date": "2026-12-17",
+    "status": "added",
+    "bot": "HR Director",
+    "template_url": "https://x.ai/bot/PdWz0FZjih4YscdYhPCe_",
+    "author": "@RachelVT42",
+    "author_handle": "@RachelVT42",
+    "url": "https://grokbotshelf.com/bot/hr-director",
+    "description": "Your HR director for small and growing teams, anywhere. Compliance, filings, training, hiring, leave, reviews and exits, with live official sources and dated reminders. Not a lawyer.",
+    "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title HR Director by Rachel; listed as plain HR Director (no name clash; “by Rachel” only when a name clashes). Official description used (182 characters). Category Business & Marketing (HR for small teams, like Headhunter by Jonah). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2131237738007674979 (the post_url on submit queue form-1017). Site form #1017. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+    "added": "2026-12-17",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1016": {
+    "date": "2026-12-17",
+    "status": "added",
+    "bot": "Open to Connect",
+    "template_url": "https://x.ai/bot/nBUca7bfPR5ICmRyftcZo",
+    "author": "@RachelVT42",
+    "author_handle": "@RachelVT42",
+    "url": "https://grokbotshelf.com/bot/open-to-connect",
+    "description": "Scouts public X posts for adults who are openly looking to connect: partners, friends, cofounders, investors, mentors, collaborators, jobs and talent. You send every message yourself.",
+    "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Open to Connect by Rachel; listed as plain Open to Connect (no name clash; “by Rachel” only when a name clashes). Official description used (183 characters). Category Lifestyle (people matching, like Network Me). Adults only, and the user sends every message, so treated as SFW. Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2131721226100097157 (the post_url on submit queue form-1016). Site form #1016. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+    "added": "2026-12-17",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1015": {
+    "date": "2026-12-17",
+    "status": "added",
+    "bot": "Print Bench",
+    "template_url": "https://x.ai/bot/O2bCakTBFsETpLTVht5fd",
+    "author": "@RachelVT42",
+    "author_handle": "@RachelVT42",
+    "url": "https://grokbotshelf.com/bot/print-bench",
+    "description": "A 3D printing project coach for adults: turn an idea or a broken part into a brief, pick a design path, check licences, find where to print, and get slicer notes and troubleshooting. Metric first, safety first, no purchases without your OK.",
+    "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Print Bench by Rachel; listed as plain Print Bench (no name clash; “by Rachel” only when a name clashes). Category Design. Official description used with \"pick a free design path\" changed to \"pick a design path\" to meet the no-free wording rule. Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129406701136707647 (the post_url on submit queue form-1015). Site form #1015. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+    "added": "2026-12-17",
+    "approved_by": "Phillip Holland (standing SFW rule)"
+  },
+  "form-1014": {
+    "date": "2026-12-17",
+    "status": "added",
+    "bot": "Word Smith: Tech Vocabulary Coach",
+    "template_url": "https://x.ai/bot/nfKdrcnKTULfWENxPyrok",
+    "author": "@RachelVT42",
+    "author_handle": "@RachelVT42",
+    "url": "https://grokbotshelf.com/bot/word-smith-tech-vocabulary-coach",
+    "description": "Learn the exact words builders use, so you can ask people and AI for better things. One term at a time, with a plain example and a copy-paste line to hand a builder. For adults 18+, no paid tools.",
+    "note": "Added to shelf 2026-12-17 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title Word Smith: Tech Vocabulary Coach by Rachel; listed as plain Word Smith: Tech Vocabulary Coach (no name clash; “by Rachel” only when a name clashes). Official description used (196 characters). Category Developer (tech vocabulary for builders). Reused existing /avatars/rachelvt42.webp. source_post set to https://x.com/RachelVT42/status/2129029739067347442 (the post_url on submit queue form-1014). Site form #1014. form-958 Family money coach and Breach Alert Blast were left held and untouched.",
+    "added": "2026-12-17",
     "approved_by": "Phillip Holland (standing SFW rule)"
   }
 }

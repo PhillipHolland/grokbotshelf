@@ -6,7 +6,43 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 16 Dec 2026 23:21:34 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 03:20:15 GMT</lastBuildDate>
+  <item>
+    <title>🔤 Word Smith: Tech Vocabulary Coach by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/word-smith-tech-vocabulary-coach</link>
+    <guid isPermaLink="false">https://x.ai/bot/nfKdrcnKTULfWENxPyrok</guid>
+    <description>Learn the exact words builders use, so you can ask people and AI for better things. One term at a time, with a plain example and a copy-paste line to hand a builder. For adults 18+, no paid tools.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Thu, 17 Dec 2026 12:04:14 GMT</pubDate>
+  </item>
+  <item>
+    <title>🖨️ Print Bench by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/print-bench</link>
+    <guid isPermaLink="false">https://x.ai/bot/O2bCakTBFsETpLTVht5fd</guid>
+    <description>A 3D printing project coach for adults: turn an idea or a broken part into a brief, pick a design path, check licences, find where to print, and get slicer notes and troubleshooting. Metric first, safety first, no purchases without your OK.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Design</category>
+    <pubDate>Thu, 17 Dec 2026 12:04:13 GMT</pubDate>
+  </item>
+  <item>
+    <title>🤝 Open to Connect by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/open-to-connect</link>
+    <guid isPermaLink="false">https://x.ai/bot/nBUca7bfPR5ICmRyftcZo</guid>
+    <description>Scouts public X posts for adults who are openly looking to connect: partners, friends, cofounders, investors, mentors, collaborators, jobs and talent. You send every message yourself.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Thu, 17 Dec 2026 12:04:12 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧑‍💼 HR Director by Rachel V</title>
+    <link>https://grokbotshelf.com/bot/hr-director</link>
+    <guid isPermaLink="false">https://x.ai/bot/PdWz0FZjih4YscdYhPCe_</guid>
+    <description>Your HR director for small and growing teams, anywhere. Compliance, filings, training, hiring, leave, reviews and exits, with live official sources and dated reminders. Not a lawyer.</description>
+    <dc:creator>Rachel V (@RachelVT42)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Thu, 17 Dec 2026 12:04:11 GMT</pubDate>
+  </item>
   <item>
     <title>🩺 Dr Bot by Calix</title>
     <link>https://grokbotshelf.com/bot/dr-bot</link>
@@ -420,42 +456,6 @@
     <dc:creator>Calix (@CaliLumberJack)</dc:creator>
     <category>Home</category>
     <pubDate>Tue, 08 Dec 2026 12:03:25 GMT</pubDate>
-  </item>
-  <item>
-    <title>📦 Package Watch by Kevin Logan</title>
-    <link>https://grokbotshelf.com/bot/package-watch</link>
-    <guid isPermaLink="false">https://x.ai/bot/XVvSeHt7yCv8gtSCxgS3t</guid>
-    <description>One list for every package from every store and carrier, with order and shipping mail neatly filed in your inbox. Get a heads-up when something stalls, plus optional out-for-delivery and delivered pings.</description>
-    <dc:creator>Kevin Logan (@Kevin_Logan)</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:24 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛍️ Shopping Assistant by Jenny Marquis</title>
-    <link>https://grokbotshelf.com/bot/shopping-assistant</link>
-    <guid isPermaLink="false">https://x.ai/bot/CxVzpz5m-aI4YdqttSW8e</guid>
-    <description>A personal shopper that only shops on your approved websites. It can compare prices, deals, and promotions, track orders, watch items, make shopping lists, and give you a shop report.</description>
-    <dc:creator>Jenny Marquis (@JennyMarquis)</dc:creator>
-    <category>Shopping</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:23 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛳️ Tom Cruise by Casey</title>
-    <link>https://grokbotshelf.com/bot/tom-cruise-by-casey</link>
-    <guid isPermaLink="false">https://x.ai/bot/m--Xjdbfq-bUPr5VSgN6F</guid>
-    <description>A cruise-finding travel agent that compares sailings by true total trip cost: the fare for your whole party plus flights, hotel and transfers. It also watches for cruise-plus-flight deals that fit your family&apos;s school breaks.</description>
-    <dc:creator>Casey Cheshire (@CaseyChesh)</dc:creator>
-    <category>Travel</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:22 GMT</pubDate>
-  </item>
-  <item>
-    <title>📣 CMO by Trond Eirik Haavarstein</title>
-    <link>https://grokbotshelf.com/bot/cmo</link>
-    <guid isPermaLink="false">https://x.ai/bot/AYVMjIVQgS1szOgjskY6k</guid>
-    <description>A Chief Marketing Officer for Facebook and Instagram ads that reads, reports and diagnoses your campaigns, and only drafts paused changes until you say yes. Built for small businesses that want leads, not just reach.</description>
-    <dc:creator>Trond Eirik Haavarstein (@xenappblog)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Sat, 05 Dec 2026 12:03:21 GMT</pubDate>
   </item>
 </channel>
 </rss>
