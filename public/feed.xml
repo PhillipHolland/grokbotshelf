@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 18 Dec 2026 22:18:11 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 21:23:17 GMT</lastBuildDate>
+  <item>
+    <title>💍 ringr by Bill French</title>
+    <link>https://grokbotshelf.com/bot/ringr</link>
+    <guid isPermaLink="false">https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv</guid>
+    <description>ringr organizes your Sandbar Stream Ring captures into topics, a visual timeline, and a Tasks &amp; Lists view, and answers questions about what you captured with the dated capture behind each answer. It is for anyone who uses Stream and has connected it to Grok Bot, and it is an independent tool not affiliated with or endorsed by Sandbar.</description>
+    <dc:creator>Bill French (@bfrench)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Sat, 19 Dec 2026 12:04:16 GMT</pubDate>
+  </item>
   <item>
     <title>🕵️ Impostor Patrol by Mark</title>
     <link>https://grokbotshelf.com/bot/impostor-patrol</link>
@@ -447,15 +456,6 @@
     <dc:creator>Mark Shaw (@markshaw)</dc:creator>
     <category>Bot Tools</category>
     <pubDate>Tue, 08 Dec 2026 12:03:27 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛑 V-Buck Stopper by Mark</title>
-    <link>https://grokbotshelf.com/bot/v-buck-stopper</link>
-    <guid isPermaLink="false">https://x.ai/bot/KmXH8jh-JvLLljBJqVkpc</guid>
-    <description>Catches kids&apos; surprise in-game and app store purchases (V-Bucks, Robux, PlayStation, Xbox, Nintendo, Steam, Apple, Google Play) from receipt emails, alerts parents the same day, counts down refund windows and drafts refund requests. Drafts only; the parent decides and clicks.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Home</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:26 GMT</pubDate>
   </item>
 </channel>
 </rss>

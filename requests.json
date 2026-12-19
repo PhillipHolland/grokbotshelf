@@ -10154,6 +10154,20 @@
       "added": "2026-12-18",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/TheMarkGShow/status/2133976344732045648"
+    },
+    "form-1019": {
+      "date": "2026-12-19",
+      "status": "added",
+      "bot": "ringr",
+      "template_url": "https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv",
+      "author": "@bfrench",
+      "author_handle": "@bfrench",
+      "url": "https://grokbotshelf.com/bot/ringr",
+      "description": "ringr organizes your Sandbar Stream Ring captures into topics, a visual timeline, and a Tasks & Lists view, and answers questions about what you captured with the dated capture behind each answer. It is for anyone who uses Stream and has connected it to Grok Bot, and it is an independent tool not affiliated with or endorsed by Sandbar.",
+      "note": "Added to shelf 2026-12-19 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title ringr by Bill; listed as plain ringr, lowercase as the creator spells it (no name clash; most older Bill French listings use “by Bill”, but the standing rule is plain titles unless there is a clash). Official template description used (337 characters). Category Productivity (notes and capture, like Drivr), emoji 💍 for the Stream Ring. Reused existing /avatars/bfrench.webp. source_post set to https://x.com/bfrench/status/2134344617810415923 (the post_url on submit queue form-1019). Site form #1019. form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+      "added": "2026-12-19",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/bfrench/status/2134344617810415923"
     }
   },
   "x-2114766675119886755": {
@@ -15390,5 +15404,19 @@
     "added": "2026-12-18",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/TheMarkGShow/status/2133976344732045648"
+  },
+  "form-1019": {
+    "date": "2026-12-19",
+    "status": "added",
+    "bot": "ringr",
+    "template_url": "https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv",
+    "author": "@bfrench",
+    "author_handle": "@bfrench",
+    "url": "https://grokbotshelf.com/bot/ringr",
+    "description": "ringr organizes your Sandbar Stream Ring captures into topics, a visual timeline, and a Tasks & Lists view, and answers questions about what you captured with the dated capture behind each answer. It is for anyone who uses Stream and has connected it to Grok Bot, and it is an independent tool not affiliated with or endorsed by Sandbar.",
+    "note": "Added to shelf 2026-12-19 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title ringr by Bill; listed as plain ringr, lowercase as the creator spells it (no name clash; most older Bill French listings use “by Bill”, but the standing rule is plain titles unless there is a clash). Official template description used (337 characters). Category Productivity (notes and capture, like Drivr), emoji 💍 for the Stream Ring. Reused existing /avatars/bfrench.webp. source_post set to https://x.com/bfrench/status/2134344617810415923 (the post_url on submit queue form-1019). Site form #1019. form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+    "added": "2026-12-19",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/bfrench/status/2134344617810415923"
   }
 }
