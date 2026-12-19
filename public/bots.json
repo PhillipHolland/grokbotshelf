@@ -16319,5 +16319,18 @@
     "creator_avatar": "/avatars/themarkgshow.webp",
     "source_post": "https://x.com/TheMarkGShow/status/2133976344732045648",
     "added": "2026-12-18"
+  },
+  {
+    "name": "ringr",
+    "emoji": "💍",
+    "description": "ringr organizes your Sandbar Stream Ring captures into topics, a visual timeline, and a Tasks & Lists view, and answers questions about what you captured with the dated capture behind each answer. It is for anyone who uses Stream and has connected it to Grok Bot, and it is an independent tool not affiliated with or endorsed by Sandbar.",
+    "category": "Productivity",
+    "url": "https://x.ai/bot/CvUIXSvbz7y4gA_4klDrv",
+    "creator_name": "Bill French",
+    "creator_handle": "@bfrench",
+    "creator_url": "https://x.com/bfrench",
+    "creator_avatar": "/avatars/bfrench.webp",
+    "source_post": "https://x.com/bfrench/status/2134344617810415923",
+    "added": "2026-12-19"
   }
 ]
