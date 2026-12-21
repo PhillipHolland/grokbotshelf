@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 19 Dec 2026 21:20:54 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 03:28:29 GMT</lastBuildDate>
+  <item>
+    <title>🔎 Verity X by Alice Pike</title>
+    <link>https://grokbotshelf.com/bot/verity-x</link>
+    <guid isPermaLink="false">https://x.ai/bot/Vs9ph-kySlME12KPVZHk9</guid>
+    <description>Verity X: A Second Look at Your Bots&apos; Claims. Verity X checks your bots&apos; work against the sources you give it before it reaches you and returns PASS, REVISE, or BLOCKED for each claim, configured read-only, never deciding truth on its own.</description>
+    <dc:creator>Alice Pike (@AliceBranton)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Sun, 20 Dec 2026 12:04:18 GMT</pubDate>
+  </item>
+  <item>
+    <title>🧾 Tally X: Receipt Matching &amp; Audit Pack for Founders by Alice Pike</title>
+    <link>https://grokbotshelf.com/bot/tally-x-receipt-matching-and-audit-pack-for-founders</link>
+    <guid isPermaLink="false">https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4</guid>
+    <description>Proves every bank and card line has a receipt, tags each match exact, probable or possible, files receipts by entity and year, and hands you a month-end gap list and audit pack. Also tracks personal receipts expensed to a business, plus assets and insurance. Read-only; never posts to your books. For business owners, nonprofits and bookkeepers. No tax advice; no changes without your OK.</description>
+    <dc:creator>Alice Pike (@AliceBranton)</dc:creator>
+    <category>Money</category>
+    <pubDate>Sun, 20 Dec 2026 12:04:17 GMT</pubDate>
+  </item>
   <item>
     <title>💍 ringr by Bill French</title>
     <link>https://grokbotshelf.com/bot/ringr</link>
@@ -438,24 +456,6 @@
     <dc:creator>Mark (@TheMarkGShow)</dc:creator>
     <category>Creator &amp; Media</category>
     <pubDate>Tue, 08 Dec 2026 12:03:29 GMT</pubDate>
-  </item>
-  <item>
-    <title>👮 Ship-By Sheriff by Mark</title>
-    <link>https://grokbotshelf.com/bot/ship-by-sheriff</link>
-    <guid isPermaLink="false">https://x.ai/bot/kMMOY_vXUoZC7Ls6LzTCx</guid>
-    <description>Keeps small online shops (TikTok Shop, Etsy, Shopify, eBay, Whatnot, LIVE sellers) from shipping late when sales spike. It ranks every open order by its real ship-by deadline, builds a morning pick list, and tracks your late-dispatch health. It only drafts: you ship, click and send.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:28 GMT</pubDate>
-  </item>
-  <item>
-    <title>⚓ Captain Careful: Beginner&apos;s Chief of Staff by Mark Shaw</title>
-    <link>https://grokbotshelf.com/bot/captain-careful-beginner-s-chief-of-staff</link>
-    <guid isPermaLink="false">https://x.ai/bot/1gsT-W4fsu_Q-IPRFR5iU</guid>
-    <description>Beginner Chief of Staff for anyone new to Grok Bot. Your first bot, set up safely: spending limit, safety rules, a short interview, then everyday help in plain English. Drafts, never sends. Nothing is sent, bought or deleted without your yes. No coding, no bot teams.</description>
-    <dc:creator>Mark Shaw (@markshaw)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:27 GMT</pubDate>
   </item>
 </channel>
 </rss>
