@@ -10168,6 +10168,34 @@
       "added": "2026-12-19",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/bfrench/status/2134344617810415923"
+    },
+    "form-1020": {
+      "date": "2026-12-20",
+      "status": "added",
+      "bot": "Verity X",
+      "template_url": "https://x.ai/bot/Vs9ph-kySlME12KPVZHk9",
+      "author": "@AliceBranton",
+      "author_handle": "@AliceBranton",
+      "url": "https://grokbotshelf.com/bot/verity-x",
+      "description": "Verity X: A Second Look at Your Bots' Claims. Verity X checks your bots' work against the sources you give it before it reaches you and returns PASS, REVISE, or BLOCKED for each claim, configured read-only, never deciding truth on its own.",
+      "note": "Added to shelf 2026-12-20 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Verity X by Alice; listed as plain Verity X (no name clash). Official template description used (239 characters), with its em dash replaced by a comma. Category Bot Tools (checks other bots' claims), emoji 🔎. Saved Alice Pike's real X profile image as /avatars/alicebranton.webp. source_post left empty: queue post_url was null and no X post linking this template was found. Site form #1020.",
+      "added": "2026-12-20",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": ""
+    },
+    "form-1021": {
+      "date": "2026-12-20",
+      "status": "added",
+      "bot": "Tally X: Receipt Matching & Audit Pack for Founders",
+      "template_url": "https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4",
+      "author": "@AliceBranton",
+      "author_handle": "@AliceBranton",
+      "url": "https://grokbotshelf.com/bot/tally-x-receipt-matching-and-audit-pack-for-founders",
+      "description": "Proves every bank and card line has a receipt, tags each match exact, probable or possible, files receipts by entity and year, and hands you a month-end gap list and audit pack. Also tracks personal receipts expensed to a business, plus assets and insurance. Read-only; never posts to your books. For business owners, nonprofits and bookkeepers. No tax advice; no changes without your OK.",
+      "note": "Added to shelf 2026-12-20 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Tally X: Receipt Matching & Audit Pack for Founders by Alice; listed with a plain title, dropping the trailing by Alice (no name clash; Tally · ai by Matthew is a different name). Official template description shortened from 486 to 388 characters to fit the 400 limit. Category Money (receipt matching, like Receipt Keeper and Receipt Ledger), emoji 🧾. Saved Alice Pike's real X profile image as /avatars/alicebranton.webp. source_post set to https://x.com/AliceBranton/status/2127196378229051405 (Alice's Nov 29 launch post, which links this template; queue post_url was null). Site form #1021.",
+      "added": "2026-12-20",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/AliceBranton/status/2127196378229051405"
     }
   },
   "x-2114766675119886755": {
@@ -15418,5 +15446,33 @@
     "added": "2026-12-19",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/bfrench/status/2134344617810415923"
+  },
+  "form-1020": {
+    "date": "2026-12-20",
+    "status": "added",
+    "bot": "Verity X",
+    "template_url": "https://x.ai/bot/Vs9ph-kySlME12KPVZHk9",
+    "author": "@AliceBranton",
+    "author_handle": "@AliceBranton",
+    "url": "https://grokbotshelf.com/bot/verity-x",
+    "description": "Verity X: A Second Look at Your Bots' Claims. Verity X checks your bots' work against the sources you give it before it reaches you and returns PASS, REVISE, or BLOCKED for each claim, configured read-only, never deciding truth on its own.",
+    "note": "Added to shelf 2026-12-20 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Verity X by Alice; listed as plain Verity X (no name clash). Official template description used (239 characters), with its em dash replaced by a comma. Category Bot Tools (checks other bots' claims), emoji 🔎. Saved Alice Pike's real X profile image as /avatars/alicebranton.webp. source_post left empty: queue post_url was null and no X post linking this template was found. Site form #1020.",
+    "added": "2026-12-20",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": ""
+  },
+  "form-1021": {
+    "date": "2026-12-20",
+    "status": "added",
+    "bot": "Tally X: Receipt Matching & Audit Pack for Founders",
+    "template_url": "https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4",
+    "author": "@AliceBranton",
+    "author_handle": "@AliceBranton",
+    "url": "https://grokbotshelf.com/bot/tally-x-receipt-matching-and-audit-pack-for-founders",
+    "description": "Proves every bank and card line has a receipt, tags each match exact, probable or possible, files receipts by entity and year, and hands you a month-end gap list and audit pack. Also tracks personal receipts expensed to a business, plus assets and insurance. Read-only; never posts to your books. For business owners, nonprofits and bookkeepers. No tax advice; no changes without your OK.",
+    "note": "Added to shelf 2026-12-20 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Tally X: Receipt Matching & Audit Pack for Founders by Alice; listed with a plain title, dropping the trailing by Alice (no name clash; Tally · ai by Matthew is a different name). Official template description shortened from 486 to 388 characters to fit the 400 limit. Category Money (receipt matching, like Receipt Keeper and Receipt Ledger), emoji 🧾. Saved Alice Pike's real X profile image as /avatars/alicebranton.webp. source_post set to https://x.com/AliceBranton/status/2127196378229051405 (Alice's Nov 29 launch post, which links this template; queue post_url was null). Site form #1021.",
+    "added": "2026-12-20",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/AliceBranton/status/2127196378229051405"
   }
 }

@@ -16332,5 +16332,31 @@
     "creator_avatar": "/avatars/bfrench.webp",
     "source_post": "https://x.com/bfrench/status/2134344617810415923",
     "added": "2026-12-19"
+  },
+  {
+    "name": "Tally X: Receipt Matching & Audit Pack for Founders",
+    "emoji": "🧾",
+    "description": "Proves every bank and card line has a receipt, tags each match exact, probable or possible, files receipts by entity and year, and hands you a month-end gap list and audit pack. Also tracks personal receipts expensed to a business, plus assets and insurance. Read-only; never posts to your books. For business owners, nonprofits and bookkeepers. No tax advice; no changes without your OK.",
+    "category": "Money",
+    "url": "https://x.ai/bot/K7uXsLAppJbuzkBfp6gZ4",
+    "creator_name": "Alice Pike",
+    "creator_handle": "@AliceBranton",
+    "creator_url": "https://x.com/AliceBranton",
+    "creator_avatar": "/avatars/alicebranton.webp",
+    "source_post": "https://x.com/AliceBranton/status/2127196378229051405",
+    "added": "2026-12-20"
+  },
+  {
+    "name": "Verity X",
+    "emoji": "🔎",
+    "description": "Verity X: A Second Look at Your Bots' Claims. Verity X checks your bots' work against the sources you give it before it reaches you and returns PASS, REVISE, or BLOCKED for each claim, configured read-only, never deciding truth on its own.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/Vs9ph-kySlME12KPVZHk9",
+    "creator_name": "Alice Pike",
+    "creator_handle": "@AliceBranton",
+    "creator_url": "https://x.com/AliceBranton",
+    "creator_avatar": "/avatars/alicebranton.webp",
+    "source_post": "",
+    "added": "2026-12-20"
   }
 ]
