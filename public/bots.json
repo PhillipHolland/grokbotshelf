@@ -16358,5 +16358,70 @@
     "creator_avatar": "/avatars/alicebranton.webp",
     "source_post": "",
     "added": "2026-12-20"
+  },
+  {
+    "name": "Public RFP Scout by John",
+    "emoji": "🏛️",
+    "description": "Scans public federal, state, and municipal procurement portals (like SAM.gov) for live-verified open small-business contracts matching your categories, geography, and eligibility. Built for small businesses and solo operators who want deadline-first, disqualifier-checked bid leads with zero repeat alerts.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/eZ4YeZu3ebmPr_0rjV4cA",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2135136847525532105",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Niche Brief Bot by John",
+    "emoji": "📰",
+    "description": "Researches verifiable industry news, pricing and regulatory shifts, and consulting angles from public primary sources for any high-margin niche. Delivers a visually verified, executive-ready 2-4 page PDF brief with inline citations, ready for paid subscriptions or lead magnets.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/KLn5tdTfU3SgXzTQdpP3a",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2135138602149429255",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Need Scout by John",
+    "emoji": "🔎",
+    "description": "Read-only physical product scout that scans public Reddit communities, forums, and X for recurring everyday pain points (3+ distinct authors in 90 days), verifies gaps in existing products, and pitches concrete physical MVPs. Built for product builders, indie hardware founders, and e-commerce operators.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/64YCeSEtwMgzI73k1rlwF",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2135139728630432171",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Content Repurposer by John",
+    "emoji": "🎬",
+    "description": "Turns public YouTube videos, podcast episodes, webinars, or transcripts into ready-to-publish content packs: 5 LinkedIn posts, 2 X threads, a timestamped quote verification sheet, and a visually verified newsletter PDF. Built for founders, creators, and agencies who want crisp, source-faithful content without AI fluff.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/P1aZtUY6AWYfMGqzLnTg_",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2135140128528208281",
+    "added": "2026-12-21"
+  },
+  {
+    "name": "Local Lead Scout by John",
+    "emoji": "📍",
+    "description": "Finds independent local businesses with live-verified revenue leaks (missing or broken websites, no online booking, or unanswered negative reviews) and delivers a concise shortlist with proof and pitch hooks. Built for agencies, consultants, and local-service freelancers who want verified outreach prospects without fluff.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/3wHhpGxGPoyGRF2z3sCbE",
+    "creator_name": "John",
+    "creator_handle": "@iamtheh0n3yp0t",
+    "creator_url": "https://x.com/iamtheh0n3yp0t",
+    "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
+    "source_post": "https://x.com/iamtheh0n3yp0t/status/2135144122012860483",
+    "added": "2026-12-21"
   }
 ]
