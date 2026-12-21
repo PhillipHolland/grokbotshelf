@@ -6,7 +6,52 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 21 Dec 2026 03:28:29 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 23:18:40 GMT</lastBuildDate>
+  <item>
+    <title>📍 Local Lead Scout by John</title>
+    <link>https://grokbotshelf.com/bot/local-lead-scout-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/3wHhpGxGPoyGRF2z3sCbE</guid>
+    <description>Finds independent local businesses with live-verified revenue leaks (missing or broken websites, no online booking, or unanswered negative reviews) and delivers a concise shortlist with proof and pitch hooks. Built for agencies, consultants, and local-service freelancers who want verified outreach prospects without fluff.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Mon, 21 Dec 2026 12:04:23 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎬 Content Repurposer by John</title>
+    <link>https://grokbotshelf.com/bot/content-repurposer-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/P1aZtUY6AWYfMGqzLnTg_</guid>
+    <description>Turns public YouTube videos, podcast episodes, webinars, or transcripts into ready-to-publish content packs: 5 LinkedIn posts, 2 X threads, a timestamped quote verification sheet, and a visually verified newsletter PDF. Built for founders, creators, and agencies who want crisp, source-faithful content without AI fluff.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Mon, 21 Dec 2026 12:04:22 GMT</pubDate>
+  </item>
+  <item>
+    <title>🔎 Need Scout by John</title>
+    <link>https://grokbotshelf.com/bot/need-scout-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/64YCeSEtwMgzI73k1rlwF</guid>
+    <description>Read-only physical product scout that scans public Reddit communities, forums, and X for recurring everyday pain points (3+ distinct authors in 90 days), verifies gaps in existing products, and pitches concrete physical MVPs. Built for product builders, indie hardware founders, and e-commerce operators.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Mon, 21 Dec 2026 12:04:21 GMT</pubDate>
+  </item>
+  <item>
+    <title>📰 Niche Brief Bot by John</title>
+    <link>https://grokbotshelf.com/bot/niche-brief-bot-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/KLn5tdTfU3SgXzTQdpP3a</guid>
+    <description>Researches verifiable industry news, pricing and regulatory shifts, and consulting angles from public primary sources for any high-margin niche. Delivers a visually verified, executive-ready 2-4 page PDF brief with inline citations, ready for paid subscriptions or lead magnets.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Mon, 21 Dec 2026 12:04:20 GMT</pubDate>
+  </item>
+  <item>
+    <title>🏛️ Public RFP Scout by John</title>
+    <link>https://grokbotshelf.com/bot/public-rfp-scout-by-john</link>
+    <guid isPermaLink="false">https://x.ai/bot/eZ4YeZu3ebmPr_0rjV4cA</guid>
+    <description>Scans public federal, state, and municipal procurement portals (like SAM.gov) for live-verified open small-business contracts matching your categories, geography, and eligibility. Built for small businesses and solo operators who want deadline-first, disqualifier-checked bid leads with zero repeat alerts.</description>
+    <dc:creator>John (@iamtheh0n3yp0t)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Mon, 21 Dec 2026 12:04:19 GMT</pubDate>
+  </item>
   <item>
     <title>🔎 Verity X by Alice Pike</title>
     <link>https://grokbotshelf.com/bot/verity-x</link>
@@ -411,51 +456,6 @@
     <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Sat, 12 Dec 2026 12:03:34 GMT</pubDate>
-  </item>
-  <item>
-    <title>🛰️ Fleetlink by Shagghie</title>
-    <link>https://grokbotshelf.com/bot/fleetlink-by-shagghie</link>
-    <guid isPermaLink="false">https://x.ai/bot/VQ0SonvleyCB6u_GKtjlV</guid>
-    <description>Links Grok Bots in separate Grok Bot accounts into one fleet, carrying signed messages between them both ways with no human relay, and moving files over a shared Dropbox. One account runs as chief of staff; the others join as members.</description>
-    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
-    <category>Bot Tools</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:33 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗂️ Claim Keeper by Calix</title>
-    <link>https://grokbotshelf.com/bot/claim-keeper</link>
-    <guid isPermaLink="false">https://x.ai/bot/KtDHvFlDvC9HJn96SLkbl</guid>
-    <description>Keeps a home or auto insurance claim organized after a loss, and keeps it moving. Nothing sends without your yes. Not legal or financial advice.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Home</category>
-    <pubDate>Fri, 11 Dec 2026 12:03:32 GMT</pubDate>
-  </item>
-  <item>
-    <title>📨 Form Chaser by Calix</title>
-    <link>https://grokbotshelf.com/bot/form-chaser</link>
-    <guid isPermaLink="false">https://x.ai/bot/JGX7EN9WimX-Ma7-Cjgic</guid>
-    <description>Keeps track of which clients still owe you a signature, a document, or a payment, and drafts polite follow-up emails in your voice for you to send. It stops once you mark an item received. Nothing goes out without your yes.</description>
-    <dc:creator>Calix (@CaliLumberJack)</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Wed, 09 Dec 2026 12:03:31 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎁 Gift Card Stash by Travis</title>
-    <link>https://grokbotshelf.com/bot/gift-card-stash-by-travis</link>
-    <guid isPermaLink="false">https://x.ai/bot/ESRncDIpi4rakprRmUStW</guid>
-    <description>Keeps one private list of the gift cards and store credit you already have, updates balances when you spend, and nudges you before anything expires. No PINs, card numbers, or logins needed.</description>
-    <dc:creator>Travis</dc:creator>
-    <category>Money</category>
-    <pubDate>Wed, 09 Dec 2026 12:03:30 GMT</pubDate>
-  </item>
-  <item>
-    <title>📜 Usage Rights Cop by Mark</title>
-    <link>https://grokbotshelf.com/bot/usage-rights-cop</link>
-    <guid isPermaLink="false">https://x.ai/bot/YQbmmAORiv0SA_08OMQbQ</guid>
-    <description>For UGC creators, influencers, streamers and podcasters who license usage, whitelisting, Spark codes or exclusivity to brands. Tracks every deal&apos;s terms in Notion, warns before windows end, checks public ad libraries for ads running past their window, and drafts friendly-firm renewal or back-usage emails for you to send.</description>
-    <dc:creator>Mark (@TheMarkGShow)</dc:creator>
-    <category>Creator &amp; Media</category>
-    <pubDate>Tue, 08 Dec 2026 12:03:29 GMT</pubDate>
   </item>
 </channel>
 </rss>
