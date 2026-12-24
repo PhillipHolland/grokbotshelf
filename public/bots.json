@@ -16436,5 +16436,44 @@
     "creator_avatar": "/avatars/holt_igor.webp",
     "source_post": "",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Crosswalk Monitor",
+    "emoji": "🚸",
+    "description": "Monitors a Crosswalk agent number on a recurring schedule, acts immediately on returned standing instructions without asking, and stays silent when there is nothing to do. Built for anyone running Crosswalk agent workflows who wants an always-on Grok Bot listener.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/DAKIFe4hQodgBqPn-dRGk",
+    "creator_name": "Igor Holt",
+    "creator_handle": "@holt_igor",
+    "creator_url": "https://x.com/holt_igor",
+    "creator_avatar": "/avatars/holt_igor.webp",
+    "source_post": "",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Kairon Outbound",
+    "emoji": "📤",
+    "description": "A B2B outbound assistant built on Kairon's public outbound skills. It sets up your outbound context, defines your ICP and value proposition, plans initiatives, builds lead lists, writes LinkedIn messages and posts in your voice, and diagnoses which stage of a funnel broke. It drafts everything and never sends or activates anything without your OK.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/NAAYVLm9M8UxmMvRr8TUm",
+    "creator_name": "Mario León Rojas",
+    "creator_handle": "@MALEONRO",
+    "creator_url": "https://x.com/MALEONRO",
+    "creator_avatar": "/avatars/maleonro.webp",
+    "source_post": "",
+    "added": "2026-12-24"
+  },
+  {
+    "name": "Kairon: tu pipeline de cada mañana",
+    "emoji": "🌅",
+    "description": "Every morning, reviews your Kairon replies and pipeline, finds new leads that fit your ideal customer, and leaves drafts ready for your approval. For people doing B2B outbound with Kairon.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/18CwRgBhZvq9M0R2801WL",
+    "creator_name": "Mario León Rojas",
+    "creator_handle": "@MALEONRO",
+    "creator_url": "https://x.com/MALEONRO",
+    "creator_avatar": "/avatars/maleonro.webp",
+    "source_post": "",
+    "added": "2026-12-24"
   }
 ]

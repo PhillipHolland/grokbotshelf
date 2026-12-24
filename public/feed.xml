@@ -6,7 +6,34 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 24 Dec 2026 15:20:10 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 17:19:34 GMT</lastBuildDate>
+  <item>
+    <title>🌅 Kairon: tu pipeline de cada mañana by Mario León Rojas</title>
+    <link>https://grokbotshelf.com/bot/kairon-tu-pipeline-de-cada-manana</link>
+    <guid isPermaLink="false">https://x.ai/bot/18CwRgBhZvq9M0R2801WL</guid>
+    <description>Every morning, reviews your Kairon replies and pipeline, finds new leads that fit your ideal customer, and leaves drafts ready for your approval. For people doing B2B outbound with Kairon.</description>
+    <dc:creator>Mario León Rojas (@MALEONRO)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Thu, 24 Dec 2026 12:04:27 GMT</pubDate>
+  </item>
+  <item>
+    <title>📤 Kairon Outbound by Mario León Rojas</title>
+    <link>https://grokbotshelf.com/bot/kairon-outbound</link>
+    <guid isPermaLink="false">https://x.ai/bot/NAAYVLm9M8UxmMvRr8TUm</guid>
+    <description>A B2B outbound assistant built on Kairon&apos;s public outbound skills. It sets up your outbound context, defines your ICP and value proposition, plans initiatives, builds lead lists, writes LinkedIn messages and posts in your voice, and diagnoses which stage of a funnel broke. It drafts everything and never sends or activates anything without your OK.</description>
+    <dc:creator>Mario León Rojas (@MALEONRO)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Thu, 24 Dec 2026 12:04:26 GMT</pubDate>
+  </item>
+  <item>
+    <title>🚸 Crosswalk Monitor by Igor Holt</title>
+    <link>https://grokbotshelf.com/bot/crosswalk-monitor</link>
+    <guid isPermaLink="false">https://x.ai/bot/DAKIFe4hQodgBqPn-dRGk</guid>
+    <description>Monitors a Crosswalk agent number on a recurring schedule, acts immediately on returned standing instructions without asking, and stays silent when there is nothing to do. Built for anyone running Crosswalk agent workflows who wants an always-on Grok Bot listener.</description>
+    <dc:creator>Igor Holt (@holt_igor)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Thu, 24 Dec 2026 12:04:25 GMT</pubDate>
+  </item>
   <item>
     <title>🌉 Base Move Capacity by Igor Holt</title>
     <link>https://grokbotshelf.com/bot/base-move-capacity</link>
@@ -429,33 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Sat, 12 Dec 2026 12:03:38 GMT</pubDate>
-  </item>
-  <item>
-    <title>🐥 Rhyme Time: Mother Goose a Day by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/rhyme-time-mother-goose-a-day</link>
-    <guid isPermaLink="false">https://x.ai/bot/bxmdJjlLtpMZ7pwT74zzC</guid>
-    <description>One nursery rhyme a day to say together with a little one, about five minutes, from a 1916 Mother Goose collection, with an action and a say-it-again game by age. A note for grown-ups comes before older rhymes with a whipping, a cruel trick, or a death. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:37 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎨 Art a Day by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/art-a-day</link>
-    <guid isPermaLink="false">https://x.ai/bot/j85zlci9p1rhmOPatOkcD</guid>
-    <description>One picture a day to look at together, about five minutes, from thirteen public-domain artists, with a quiet look, a &quot;look for&quot; prompt, and questions for little ones, children, teens, or the whole family. A Library Card Page keeps the streak, favorites, and artists met. Part of the Omega Home Library.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:36 GMT</pubDate>
-  </item>
-  <item>
-    <title>🏭 PR Foundry by Shagghie</title>
-    <link>https://grokbotshelf.com/bot/pr-foundry-by-shagghie</link>
-    <guid isPermaLink="false">https://x.ai/bot/q9lmWJSoIp_gRy-kVbPZQ</guid>
-    <description>Runs a software factory on your GitHub repo. Spec, parallel builds, repo checks, two isolated adversarial reviewers (code and behavior), and an independent judge on a different model, with an optional Hermes review lane. A live Page shows where every PR is, and nothing merges without your yes.</description>
-    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
-    <category>Developer</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:35 GMT</pubDate>
   </item>
 </channel>
 </rss>
