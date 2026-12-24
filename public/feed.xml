@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 21 Dec 2026 23:18:40 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 15:20:10 GMT</lastBuildDate>
+  <item>
+    <title>🌉 Base Move Capacity by Igor Holt</title>
+    <link>https://grokbotshelf.com/bot/base-move-capacity</link>
+    <guid isPermaLink="false">https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO</guid>
+    <description>Measures how much ETH can move simultaneously on an L2 across rails you actually control (multi-sig Safe, hot EOAs, bridges). Read-only by default; returns concrete ceilings with assumptions.</description>
+    <dc:creator>Igor Holt (@holt_igor)</dc:creator>
+    <category>Money</category>
+    <pubDate>Thu, 24 Dec 2026 12:04:24 GMT</pubDate>
+  </item>
   <item>
     <title>📍 Local Lead Scout by John</title>
     <link>https://grokbotshelf.com/bot/local-lead-scout-by-john</link>
@@ -447,15 +456,6 @@
     <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
     <category>Developer</category>
     <pubDate>Sat, 12 Dec 2026 12:03:35 GMT</pubDate>
-  </item>
-  <item>
-    <title>🌳 Rootkeeper by Shagghie</title>
-    <link>https://grokbotshelf.com/bot/rootkeeper-by-shagghie</link>
-    <guid isPermaLink="false">https://x.ai/bot/LNOA3okq1uT_-VpLRWu4m</guid>
-    <description>Rootkeeper builds your family tree from what you know, searches records and newspapers, and marks every person proven, likely or unknown with the reason and a source link. It also makes 15 questions for a relative, dates old photos, builds a shareable family page, and checks weekly for new records, adding nothing without your yes.</description>
-    <dc:creator>Shagghie (@PixelRainbowNFT)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:34 GMT</pubDate>
   </item>
 </channel>
 </rss>
