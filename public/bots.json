@@ -16423,5 +16423,18 @@
     "creator_avatar": "/avatars/iamtheh0n3yp0t.webp",
     "source_post": "https://x.com/iamtheh0n3yp0t/status/2135144122012860483",
     "added": "2026-12-21"
+  },
+  {
+    "name": "Base Move Capacity",
+    "emoji": "🌉",
+    "description": "Measures how much ETH can move simultaneously on an L2 across rails you actually control (multi-sig Safe, hot EOAs, bridges). Read-only by default; returns concrete ceilings with assumptions.",
+    "category": "Money",
+    "url": "https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO",
+    "creator_name": "Igor Holt",
+    "creator_handle": "@holt_igor",
+    "creator_url": "https://x.com/holt_igor",
+    "creator_avatar": "/avatars/holt_igor.webp",
+    "source_post": "",
+    "added": "2026-12-24"
   }
 ]

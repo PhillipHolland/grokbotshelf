@@ -10266,6 +10266,20 @@
       "added": "2026-12-21",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/iamtheh0n3yp0t/status/2135144122012860483"
+    },
+    "form-1028": {
+      "date": "2026-12-24",
+      "status": "added",
+      "bot": "Base Move Capacity",
+      "template_url": "https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO",
+      "author": "@holt_igor",
+      "author_handle": "@holt_igor",
+      "url": "https://grokbotshelf.com/bot/base-move-capacity",
+      "description": "Measures how much ETH can move simultaneously on an L2 across rails you actually control (multi-sig Safe, hot EOAs, bridges). Read-only by default; returns concrete ceilings with assumptions.",
+      "note": "Added to shelf 2026-12-24 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Base Move Capacity by Igor; listed as plain Base Move Capacity (no name clash; Igor is not a creator who keeps the by Name suffix). Official template description used (191 characters). Category Money (crypto liquidity and movement, like DEX Liquidity Radar by Igor), emoji 🌉 for moving ETH across rails and bridges. Reused existing /avatars/holt_igor.webp. source_post left empty: queue post_url was null and no X post by @holt_igor linking this template was found. Site form #1028. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+      "added": "2026-12-24",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": ""
     }
   },
   "x-2114766675119886755": {
@@ -15614,5 +15628,19 @@
     "added": "2026-12-21",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/iamtheh0n3yp0t/status/2135144122012860483"
+  },
+  "form-1028": {
+    "date": "2026-12-24",
+    "status": "added",
+    "bot": "Base Move Capacity",
+    "template_url": "https://x.ai/bot/mEp6alevLooZ9KgUMB_ZO",
+    "author": "@holt_igor",
+    "author_handle": "@holt_igor",
+    "url": "https://grokbotshelf.com/bot/base-move-capacity",
+    "description": "Measures how much ETH can move simultaneously on an L2 across rails you actually control (multi-sig Safe, hot EOAs, bridges). Read-only by default; returns concrete ceilings with assumptions.",
+    "note": "Added to shelf 2026-12-24 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Base Move Capacity by Igor; listed as plain Base Move Capacity (no name clash; Igor is not a creator who keeps the by Name suffix). Official template description used (191 characters). Category Money (crypto liquidity and movement, like DEX Liquidity Radar by Igor), emoji 🌉 for moving ETH across rails and bridges. Reused existing /avatars/holt_igor.webp. source_post left empty: queue post_url was null and no X post by @holt_igor linking this template was found. Site form #1028. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+    "added": "2026-12-24",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": ""
   }
 }

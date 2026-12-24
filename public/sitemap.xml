@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://grokbotshelf.com/</loc><lastmod>2026-12-21</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://grokbotshelf.com/</loc><lastmod>2026-12-24</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
   <url><loc>https://grokbotshelf.com/bot/archivist</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/ibot-player</loc><lastmod>2026-10-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/security-audit-bot</loc><lastmod>2026-10-24</lastmod></url>
@@ -1265,10 +1265,11 @@
   <url><loc>https://grokbotshelf.com/bot/need-scout-by-john</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/content-repurposer-by-john</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://grokbotshelf.com/bot/local-lead-scout-by-john</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://grokbotshelf.com/add</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://grokbotshelf.com/collections</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://grokbotshelf.com/stacks</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://grokbotshelf.com/category</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://grokbotshelf.com/bot/base-move-capacity</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://grokbotshelf.com/add</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://grokbotshelf.com/collections</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://grokbotshelf.com/stacks</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://grokbotshelf.com/category</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/bot-tools</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/business-and-marketing</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/creator-and-media</loc><lastmod>2026-12-21</lastmod></url>
@@ -1279,7 +1280,7 @@
   <url><loc>https://grokbotshelf.com/category/health-and-fitness</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/home</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/lifestyle</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://grokbotshelf.com/category/money</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://grokbotshelf.com/category/money</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/productivity</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/security</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://grokbotshelf.com/category/shopping</loc><lastmod>2026-12-08</lastmod></url>
@@ -1494,7 +1495,7 @@
   <url><loc>https://grokbotshelf.com/@rachelvt42</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://grokbotshelf.com/@serenejaysew</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://grokbotshelf.com/@chevonphillip</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://grokbotshelf.com/@holt_igor</loc><lastmod>2026-11-12</lastmod></url>
+  <url><loc>https://grokbotshelf.com/@holt_igor</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://grokbotshelf.com/@thecryptostewrd</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://grokbotshelf.com/@tylerhi11j</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://grokbotshelf.com/@kuttyprabhu</loc><lastmod>2026-11-01</lastmod></url>
