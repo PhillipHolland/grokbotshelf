@@ -16475,5 +16475,18 @@
     "creator_avatar": "/avatars/maleonro.webp",
     "source_post": "",
     "added": "2026-12-24"
+  },
+  {
+    "name": "Brand Entity Graph",
+    "emoji": "🕸️",
+    "description": "Audits and aligns a person or organization's public entity graph across ORCID, GitHub, CODEOWNERS, container provenance, and minted DOIs. Separates verified identity facts from marketing claims and drafts provenance checklists without pushing changes.",
+    "category": "Developer",
+    "url": "https://x.ai/bot/esxmvzO8n8Yl_66c0Je2l",
+    "creator_name": "Igor Holt",
+    "creator_handle": "@holt_igor",
+    "creator_url": "https://x.com/holt_igor",
+    "creator_avatar": "/avatars/holt_igor.webp",
+    "source_post": "",
+    "added": "2026-12-26"
   }
 ]
