@@ -10322,6 +10322,20 @@
       "added": "2026-12-24",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": ""
+    },
+    "form-1032": {
+      "date": "2026-12-26",
+      "status": "added",
+      "bot": "Brand Entity Graph",
+      "template_url": "https://x.ai/bot/esxmvzO8n8Yl_66c0Je2l",
+      "author": "@holt_igor",
+      "author_handle": "@holt_igor",
+      "url": "https://grokbotshelf.com/bot/brand-entity-graph",
+      "description": "Audits and aligns a person or organization's public entity graph across ORCID, GitHub, CODEOWNERS, container provenance, and minted DOIs. Separates verified identity facts from marketing claims and drafts provenance checklists without pushing changes.",
+      "note": "Added to shelf 2026-12-26 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Brand Entity Graph by Igor; listed as plain Brand Entity Graph (no name clash; Igor is not a creator who keeps the by Name suffix). Official template description used (251 characters). Category Developer (ORCID, GitHub, CODEOWNERS, container provenance and DOI identity audit), emoji 🕸️ for the entity graph. Reused existing /avatars/holt_igor.webp. source_post left empty: queue post_url was null and no X post by @holt_igor linking this template was found. Site form #1032. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+      "added": "2026-12-26",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": ""
     }
   },
   "x-2114766675119886755": {
@@ -15724,6 +15738,20 @@
     "description": "Every morning, reviews your Kairon replies and pipeline, finds new leads that fit your ideal customer, and leaves drafts ready for your approval. For people doing B2B outbound with Kairon.",
     "note": "Added to shelf 2026-12-24 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Kairon: tu pipeline de cada mañana by Mario; listed as plain Kairon: tu pipeline de cada mañana, keeping the Spanish title as submitted (no name clash). The creator_handle field was empty; the submission note names Mario (@MALEONRO on X), co-founder of Kairon, confirmed as Mario León Rojas on X with heykairon.com in the bio. Official template description used (188 characters). Category Business & Marketing (B2B outbound with Kairon), emoji 🌅 for the morning pipeline review. No existing avatar; saved his real X profile image as /avatars/maleonro.webp (400x400 WebP). source_post left empty: queue post_url was null and no X post linking this template was found. Site form #1030. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
     "added": "2026-12-24",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": ""
+  },
+  "form-1032": {
+    "date": "2026-12-26",
+    "status": "added",
+    "bot": "Brand Entity Graph",
+    "template_url": "https://x.ai/bot/esxmvzO8n8Yl_66c0Je2l",
+    "author": "@holt_igor",
+    "author_handle": "@holt_igor",
+    "url": "https://grokbotshelf.com/bot/brand-entity-graph",
+    "description": "Audits and aligns a person or organization's public entity graph across ORCID, GitHub, CODEOWNERS, container provenance, and minted DOIs. Separates verified identity facts from marketing claims and drafts provenance checklists without pushing changes.",
+    "note": "Added to shelf 2026-12-26 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Brand Entity Graph by Igor; listed as plain Brand Entity Graph (no name clash; Igor is not a creator who keeps the by Name suffix). Official template description used (251 characters). Category Developer (ORCID, GitHub, CODEOWNERS, container provenance and DOI identity audit), emoji 🕸️ for the entity graph. Reused existing /avatars/holt_igor.webp. source_post left empty: queue post_url was null and no X post by @holt_igor linking this template was found. Site form #1032. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin, Breach Alert Blast and other held items were left untouched.",
+    "added": "2026-12-26",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": ""
   }

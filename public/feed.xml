@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 24 Dec 2026 17:21:58 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 15:24:37 GMT</lastBuildDate>
+  <item>
+    <title>🕸️ Brand Entity Graph by Igor Holt</title>
+    <link>https://grokbotshelf.com/bot/brand-entity-graph</link>
+    <guid isPermaLink="false">https://x.ai/bot/esxmvzO8n8Yl_66c0Je2l</guid>
+    <description>Audits and aligns a person or organization&apos;s public entity graph across ORCID, GitHub, CODEOWNERS, container provenance, and minted DOIs. Separates verified identity facts from marketing claims and drafts provenance checklists without pushing changes.</description>
+    <dc:creator>Igor Holt (@holt_igor)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Sat, 26 Dec 2026 12:04:28 GMT</pubDate>
+  </item>
   <item>
     <title>🌅 Kairon: tu pipeline de cada mañana by Mario León Rojas</title>
     <link>https://grokbotshelf.com/bot/kairon-tu-pipeline-de-cada-manana</link>
@@ -447,15 +456,6 @@
     <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Sat, 12 Dec 2026 12:03:39 GMT</pubDate>
-  </item>
-  <item>
-    <title>⚡ Myths and Legends by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/myths-and-legends</link>
-    <guid isPermaLink="false">https://x.ai/bot/bg0jtMZu0_laBfFszbXTX</guid>
-    <description>Greek and Norse myths read aloud together a few times a week, about 10 minutes, 31 stories in 83 parts from two classic children&apos;s books, with a retelling and a question after each story. A note for grown-ups comes before hard parts. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:38 GMT</pubDate>
   </item>
 </channel>
 </rss>
