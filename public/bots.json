@@ -16488,5 +16488,18 @@
     "creator_avatar": "/avatars/holt_igor.webp",
     "source_post": "",
     "added": "2026-12-26"
+  },
+  {
+    "name": "Helmsman Bot",
+    "emoji": "🧭",
+    "description": "CarPlay and iPhone driving copilot for voice or text requests. Plans verified single- or multi-stop routes using your saved places, contacts, calendar, and reminders, checks hours and toll or highway preferences, and texts a bare Apple Maps or Google Maps link that opens straight into navigation.",
+    "category": "Travel",
+    "url": "https://x.ai/bot/bYU9mrY6_FjA0QBoLa16A",
+    "creator_name": "Phillip Holland",
+    "creator_handle": "@Phil_Holland",
+    "creator_url": "https://x.com/Phil_Holland",
+    "creator_avatar": "/avatars/phil_holland.webp",
+    "source_post": "",
+    "added": "2026-12-26"
   }
 ]
