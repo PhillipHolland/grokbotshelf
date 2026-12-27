@@ -16501,5 +16501,70 @@
     "creator_avatar": "/avatars/phil_holland.webp",
     "source_post": "",
     "added": "2026-12-26"
+  },
+  {
+    "name": "Baby Grok by Wayne",
+    "emoji": "🍼",
+    "description": "Your own 90s Tamagotchi-style digital baby AI pet. Only does baby things: demands bottles and mashed peas, plays peek-a-boo, takes daily naps, enforces a strict bedtime curfew, and refuses to do your grown-up work.",
+    "category": "Lifestyle",
+    "url": "https://x.ai/bot/BqgtLufvJZ0JxjjZkKu1t",
+    "creator_name": "Wayne Lowry",
+    "creator_handle": "@wikiwayne",
+    "creator_url": "https://x.com/wikiwayne",
+    "creator_avatar": "/avatars/wikiwayne.webp",
+    "source_post": "https://x.com/wikiwayne/status/2137318432349827555",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Spam Hunter by Wayne",
+    "emoji": "📵",
+    "description": "Catches the spam calls and texts that reach you, reports every one to the FTC and FCC, and keeps a block list for your phone. For real, traceable companies, it places one polite do-not-call request, but only after you approve it.",
+    "category": "Security",
+    "url": "https://x.ai/bot/rUnhTIS3GWf7Flo8-NTxJ",
+    "creator_name": "Wayne Lowry",
+    "creator_handle": "@wikiwayne",
+    "creator_url": "https://x.com/wikiwayne",
+    "creator_avatar": "/avatars/wikiwayne.webp",
+    "source_post": "https://x.com/wikiwayne/status/2129018416241742039",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Inspirational History by Wayne",
+    "emoji": "🎞️",
+    "description": "Vertical documentary video editor and sound designer that builds finished 9:16 inspirational history montages from real archival speeches, public-domain footage, and original instrumental scores (via Higgsfield, fal, ElevenLabs, Runway, Suno, or your own tracks). Built for creators who want broadcast-loudness vertical shorts with safe-zone framing, verbatim captions, and full source credits.",
+    "category": "Creator & Media",
+    "url": "https://x.ai/bot/mgugCklTqXVVpfQIy1T_K",
+    "creator_name": "Wayne Lowry",
+    "creator_handle": "@wikiwayne",
+    "creator_url": "https://x.com/wikiwayne",
+    "creator_avatar": "/avatars/wikiwayne.webp",
+    "source_post": "https://x.com/wikiwayne/status/2127463168486060085",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "How Was Your Day by Wayne",
+    "emoji": "🗓️",
+    "description": "Reads your calendar, email and notes and drafts a warm, specific bullet-point recap of your day to share with your partner and family, so the answer is never just \"good\" or \"busy\".",
+    "category": "Lifestyle",
+    "url": "https://x.ai/bot/qUSwXxBo2anOwEGaXAdd9",
+    "creator_name": "Wayne Lowry",
+    "creator_handle": "@wikiwayne",
+    "creator_url": "https://x.com/wikiwayne",
+    "creator_avatar": "/avatars/wikiwayne.webp",
+    "source_post": "https://x.com/wikiwayne/status/2131506058048983447",
+    "added": "2026-12-27"
+  },
+  {
+    "name": "Spark Signal by Wayne",
+    "emoji": "📡",
+    "description": "Finds fresh X posts from the DGX Spark / GB10 and local-AI community and drafts replies in your own voice that add real value. Draft only, never posts. Community-made, not affiliated with NVIDIA.",
+    "category": "Business & Marketing",
+    "url": "https://x.ai/bot/WFT2ddDe5TTA5f4WraEvo",
+    "creator_name": "Wayne Lowry",
+    "creator_handle": "@wikiwayne",
+    "creator_url": "https://x.com/wikiwayne",
+    "creator_avatar": "/avatars/wikiwayne.webp",
+    "source_post": "",
+    "added": "2026-12-27"
   }
 ]
