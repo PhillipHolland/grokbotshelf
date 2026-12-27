@@ -6,7 +6,52 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 02:32:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 23:31:54 GMT</lastBuildDate>
+  <item>
+    <title>📡 Spark Signal by Wayne</title>
+    <link>https://grokbotshelf.com/bot/spark-signal-by-wayne</link>
+    <guid isPermaLink="false">https://x.ai/bot/WFT2ddDe5TTA5f4WraEvo</guid>
+    <description>Finds fresh X posts from the DGX Spark / GB10 and local-AI community and drafts replies in your own voice that add real value. Draft only, never posts. Community-made, not affiliated with NVIDIA.</description>
+    <dc:creator>Wayne Lowry (@wikiwayne)</dc:creator>
+    <category>Business &amp; Marketing</category>
+    <pubDate>Sun, 27 Dec 2026 12:04:34 GMT</pubDate>
+  </item>
+  <item>
+    <title>🗓️ How Was Your Day by Wayne</title>
+    <link>https://grokbotshelf.com/bot/how-was-your-day-by-wayne</link>
+    <guid isPermaLink="false">https://x.ai/bot/qUSwXxBo2anOwEGaXAdd9</guid>
+    <description>Reads your calendar, email and notes and drafts a warm, specific bullet-point recap of your day to share with your partner and family, so the answer is never just &quot;good&quot; or &quot;busy&quot;.</description>
+    <dc:creator>Wayne Lowry (@wikiwayne)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sun, 27 Dec 2026 12:04:33 GMT</pubDate>
+  </item>
+  <item>
+    <title>🎞️ Inspirational History by Wayne</title>
+    <link>https://grokbotshelf.com/bot/inspirational-history-by-wayne</link>
+    <guid isPermaLink="false">https://x.ai/bot/mgugCklTqXVVpfQIy1T_K</guid>
+    <description>Vertical documentary video editor and sound designer that builds finished 9:16 inspirational history montages from real archival speeches, public-domain footage, and original instrumental scores (via Higgsfield, fal, ElevenLabs, Runway, Suno, or your own tracks). Built for creators who want broadcast-loudness vertical shorts with safe-zone framing, verbatim captions, and full source credits.</description>
+    <dc:creator>Wayne Lowry (@wikiwayne)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Sun, 27 Dec 2026 12:04:32 GMT</pubDate>
+  </item>
+  <item>
+    <title>📵 Spam Hunter by Wayne</title>
+    <link>https://grokbotshelf.com/bot/spam-hunter-by-wayne</link>
+    <guid isPermaLink="false">https://x.ai/bot/rUnhTIS3GWf7Flo8-NTxJ</guid>
+    <description>Catches the spam calls and texts that reach you, reports every one to the FTC and FCC, and keeps a block list for your phone. For real, traceable companies, it places one polite do-not-call request, but only after you approve it.</description>
+    <dc:creator>Wayne Lowry (@wikiwayne)</dc:creator>
+    <category>Security</category>
+    <pubDate>Sun, 27 Dec 2026 12:04:31 GMT</pubDate>
+  </item>
+  <item>
+    <title>🍼 Baby Grok by Wayne</title>
+    <link>https://grokbotshelf.com/bot/baby-grok-by-wayne</link>
+    <guid isPermaLink="false">https://x.ai/bot/BqgtLufvJZ0JxjjZkKu1t</guid>
+    <description>Your own 90s Tamagotchi-style digital baby AI pet. Only does baby things: demands bottles and mashed peas, plays peek-a-boo, takes daily naps, enforces a strict bedtime curfew, and refuses to do your grown-up work.</description>
+    <dc:creator>Wayne Lowry (@wikiwayne)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Sun, 27 Dec 2026 12:04:30 GMT</pubDate>
+  </item>
   <item>
     <title>🧭 Helmsman Bot by Phillip Holland</title>
     <link>https://grokbotshelf.com/bot/helmsman-bot</link>
@@ -411,51 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Money</category>
     <pubDate>Mon, 14 Dec 2026 12:03:45 GMT</pubDate>
-  </item>
-  <item>
-    <title>🔑 Rent Deposit Getter by Gary</title>
-    <link>https://grokbotshelf.com/bot/rent-deposit-getter-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/lGJ_ROm2RzzXbk8c9hBAK</guid>
-    <description>Moving out shouldn&apos;t mean donating your deposit. Tell Rent Deposit Getter your state, your move-out date, and what your landlord is claiming, and it builds your checklist (photos, receipts, the walk-through notes that matter) and drafts the letter that asks for your money back, line by line, politely and in writing. Not a lawyer. Just the letter most landlords answer.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Money</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:44 GMT</pubDate>
-  </item>
-  <item>
-    <title>🏘️ Small Landlord Desk by Gary</title>
-    <link>https://grokbotshelf.com/bot/small-landlord-desk-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/qTHBhl-9NZVBIy4EDmNkP</guid>
-    <description>For the landlord with a handful of doors and no property manager. Small Landlord Desk drafts the messages that eat your evenings: the polite late-rent note, the maintenance reply, the showing confirmation, the listing for the empty unit written from your facts. Firm where it should be, human everywhere. Drafts only; you send them.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Home</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:43 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧑‍🏫 New Hire First Week by Gary</title>
-    <link>https://grokbotshelf.com/bot/new-hire-first-week-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/RlYh8jbuc8gPmnRsOvbcp</guid>
-    <description>You hired someone. Now they start Monday and you&apos;re winging it. Tell New Hire First Week the job title and trade, the start day, who the new hire will shadow, and what a good hire can do alone by Friday. It builds a day-by-day plan for the week, a welcome text, a buddy card for the person shadowing, and your Friday check-in list. It never invents pay, hours, benefits or legal requirements.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:42 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗃️ Collectibles Cataloger by Jenny Marquis</title>
-    <link>https://grokbotshelf.com/bot/collectibles-cataloger</link>
-    <guid isPermaLink="false">https://x.ai/bot/kImOVxO-6t6GLK8-Gm2cO</guid>
-    <description>Organizes your personal collections, physical or digital, into PDF catalogs with SKUs, labels, categories, and thumbnail photos, with records for condition, value, and series completion.</description>
-    <dc:creator>Jenny Marquis (@JennyMarquis)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sun, 13 Dec 2026 12:03:41 GMT</pubDate>
-  </item>
-  <item>
-    <title>🎭 Tales from Shakespeare by John Bianchi</title>
-    <link>https://grokbotshelf.com/bot/tales-from-shakespeare</link>
-    <guid isPermaLink="false">https://x.ai/bot/LbHtWgvKqbeS_vUWIQolL</guid>
-    <description>Shakespeare&apos;s great stories, one a week, read aloud together: 20 tales word for word from Charles and Mary Lamb&apos;s Tales from Shakespeare (1807). Each tale comes with a who&apos;s-who card and parts for children to read aloud, talk-it-over questions, and a note for grown-ups before hard parts. A Library Card Page keeps the streak. Part of the Omega Home Library.</description>
-    <dc:creator>John Bianchi (@BTCJohnnyB)</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Sat, 12 Dec 2026 12:03:40 GMT</pubDate>
   </item>
 </channel>
 </rss>
