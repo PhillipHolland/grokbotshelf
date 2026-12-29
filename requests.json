@@ -10406,6 +10406,20 @@
       "added": "2026-12-27",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": ""
+    },
+    "form-1038": {
+      "date": "2026-12-28",
+      "status": "added",
+      "bot": "Time Redeemed",
+      "template_url": "https://x.ai/bot/w9jx1zKDNxjedNXx79cLG",
+      "author": "@KentBWeber",
+      "author_handle": "@KentBWeber",
+      "url": "https://grokbotshelf.com/bot/time-redeemed",
+      "description": "Scores your bots’ daily/weekly impact on 4 measures: 1) Time redeemed, 2) Income earned or saved, 3) More wins you wouldn’t have had, and 4) Expansion ideas: next items to delegate. Reads only bots you choose, and never acts without your Yes.",
+      "note": "Added to shelf 2026-12-28 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title 🕒 Time Redeemed by Kent; listed as plain Time Redeemed (no name clash; Kent Weber's existing listings use plain titles). Live template page checked: 200, title matches, SFW. Reporting bot only; it does not move money. Official template description used (242 characters). Category Bot Tools (measures the impact of your other bots and suggests what to delegate), emoji 🕒 from the submitted title. Queue creator_handle was null; the source post by Kent Weber (@KentBWeber) says he built this template and links it. Reused existing /avatars/kentbweber.webp. Site form #1038. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin and other held items were left untouched.",
+      "added": "2026-12-28",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/KentBWeber/status/2136794167917580767"
     }
   },
   "x-2114766675119886755": {
@@ -15894,5 +15908,19 @@
     "added": "2026-12-27",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": ""
+  },
+  "form-1038": {
+    "date": "2026-12-28",
+    "status": "added",
+    "bot": "Time Redeemed",
+    "template_url": "https://x.ai/bot/w9jx1zKDNxjedNXx79cLG",
+    "author": "@KentBWeber",
+    "author_handle": "@KentBWeber",
+    "url": "https://grokbotshelf.com/bot/time-redeemed",
+    "description": "Scores your bots’ daily/weekly impact on 4 measures: 1) Time redeemed, 2) Income earned or saved, 3) More wins you wouldn’t have had, and 4) Expansion ideas: next items to delegate. Reads only bots you choose, and never acts without your Yes.",
+    "note": "Added to shelf 2026-12-28 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title 🕒 Time Redeemed by Kent; listed as plain Time Redeemed (no name clash; Kent Weber's existing listings use plain titles). Live template page checked: 200, title matches, SFW. Reporting bot only; it does not move money. Official template description used (242 characters). Category Bot Tools (measures the impact of your other bots and suggests what to delegate), emoji 🕒 from the submitted title. Queue creator_handle was null; the source post by Kent Weber (@KentBWeber) says he built this template and links it. Reused existing /avatars/kentbweber.webp. Site form #1038. form-1027 Zambo Receipt Bot by Brennan, form-1018 Pace by Kelvin and other held items were left untouched.",
+    "added": "2026-12-28",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/KentBWeber/status/2136794167917580767"
   }
 }

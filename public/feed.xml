@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 27 Dec 2026 23:28:54 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 29 Dec 2026 01:20:05 GMT</lastBuildDate>
+  <item>
+    <title>🕒 Time Redeemed by Kent Weber</title>
+    <link>https://grokbotshelf.com/bot/time-redeemed</link>
+    <guid isPermaLink="false">https://x.ai/bot/w9jx1zKDNxjedNXx79cLG</guid>
+    <description>Scores your bots’ daily/weekly impact on 4 measures: 1) Time redeemed, 2) Income earned or saved, 3) More wins you wouldn’t have had, and 4) Expansion ideas: next items to delegate. Reads only bots you choose, and never acts without your Yes.</description>
+    <dc:creator>Kent Weber (@KentBWeber)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Mon, 28 Dec 2026 12:04:35 GMT</pubDate>
+  </item>
   <item>
     <title>📡 Spark Signal by Wayne</title>
     <link>https://grokbotshelf.com/bot/spark-signal-by-wayne</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Productivity</category>
     <pubDate>Mon, 14 Dec 2026 12:03:46 GMT</pubDate>
-  </item>
-  <item>
-    <title>👻 Forgotten Subscriptions by Gary</title>
-    <link>https://grokbotshelf.com/bot/forgotten-subscriptions-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/I6uev88JJwfUJ8SYfXMsR</guid>
-    <description>Finds recurring charges you may have forgotten, totals them, and helps you cancel the ones you choose. Paste statement lines, a screenshot, or your own list. It lists each charge, totals them per month and per year, and sorts them with you into keep, question and gone. For the ones you want gone, it shows where to cancel. It never logs in, cancels anything, or asks for passwords or card numbers.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Money</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:45 GMT</pubDate>
   </item>
 </channel>
 </rss>
