@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 29 Dec 2026 01:22:27 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 15:33:44 GMT</lastBuildDate>
+  <item>
+    <title>🎯 Resolution Coach by Erinn</title>
+    <link>https://grokbotshelf.com/bot/resolution-coach-by-erinn</link>
+    <guid isPermaLink="false">https://x.ai/bot/V2MRdzYmySQkKba9fxK6I</guid>
+    <description>Most resolutions die after one missed day. Tap your goals, pick how hard to push, and get a plan page with checkboxes, daily check-ins by app, text, or email, phone reminders, and a weekly recap. Miss a day? No guilt, just a smaller step.</description>
+    <dc:creator>Erinn (@ErinnFL)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Wed, 30 Dec 2026 12:04:36 GMT</pubDate>
+  </item>
   <item>
     <title>🕒 Time Redeemed by Kent Weber</title>
     <link>https://grokbotshelf.com/bot/time-redeemed</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Mon, 14 Dec 2026 12:03:47 GMT</pubDate>
-  </item>
-  <item>
-    <title>💡 Idea Keeper by Gary</title>
-    <link>https://grokbotshelf.com/bot/idea-keeper-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/-tgnNUaV8ydqKCgu8dZgs</guid>
-    <description>Your best ideas arrive in the shower and die by lunch. Send Idea Keeper an idea whenever one comes, and it keeps it, dated, in your own words. When you ask for the review, it reads the week&apos;s ideas back, picks the three strongest with a reason and a first small step, and names the one to drop. It doesn&apos;t generate ideas for you, and it never shares or publishes anything.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Productivity</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:46 GMT</pubDate>
   </item>
 </channel>
 </rss>
