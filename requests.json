@@ -10434,6 +10434,48 @@
       "added": "2026-12-30",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": ""
+    },
+    "form-1040": {
+      "date": "2026-12-30",
+      "status": "added",
+      "bot": "Swarm Watchdog",
+      "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+      "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+      "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+      "added": "2026-12-30",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+    },
+    "x-2138306772943130717": {
+      "date": "2026-12-30",
+      "status": "added",
+      "bot": "Swarm Watchdog",
+      "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+      "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+      "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+      "added": "2026-12-30",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+    },
+    "x-2138306416544792660": {
+      "date": "2026-12-30",
+      "status": "added",
+      "bot": "Swarm Watchdog",
+      "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+      "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+      "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+      "added": "2026-12-30",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
     }
   },
   "x-2114766675119886755": {
@@ -15950,5 +15992,47 @@
     "added": "2026-12-30",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": ""
+  },
+  "form-1040": {
+    "date": "2026-12-30",
+    "status": "added",
+    "bot": "Swarm Watchdog",
+    "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+    "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+    "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+    "added": "2026-12-30",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+  },
+  "x-2138306772943130717": {
+    "date": "2026-12-30",
+    "status": "added",
+    "bot": "Swarm Watchdog",
+    "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+    "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+    "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+    "added": "2026-12-30",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+  },
+  "x-2138306416544792660": {
+    "date": "2026-12-30",
+    "status": "added",
+    "bot": "Swarm Watchdog",
+    "template_url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/swarm-watchdog",
+    "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+    "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Swarm Watchdog by Boris; listed as Swarm Watchdog (no name clash). Live template page checked: 200, title matches, SFW defensive read-only auditor. Official template description shortened to 398 characters. Category Bot Tools, emoji 🐕. New avatar /avatars/borisglogovac.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot. Site form #1040 and X posts x-2138306772943130717 and x-2138306416544792660. Other held items were left untouched.",
+    "added": "2026-12-30",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
   }
 }

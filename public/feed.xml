@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 15:31:19 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 17:22:01 GMT</lastBuildDate>
+  <item>
+    <title>🐕 Swarm Watchdog by Boris Glogovac</title>
+    <link>https://grokbotshelf.com/bot/swarm-watchdog</link>
+    <guid isPermaLink="false">https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV</guid>
+    <description>An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.</description>
+    <dc:creator>Boris Glogovac (@borisglogovac)</dc:creator>
+    <category>Bot Tools</category>
+    <pubDate>Wed, 30 Dec 2026 12:04:37 GMT</pubDate>
+  </item>
   <item>
     <title>🎯 Resolution Coach by Erinn</title>
     <link>https://grokbotshelf.com/bot/resolution-coach-by-erinn</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Money</category>
     <pubDate>Mon, 14 Dec 2026 12:03:48 GMT</pubDate>
-  </item>
-  <item>
-    <title>🗓️ Crew Scheduler by Gary</title>
-    <link>https://grokbotshelf.com/bot/crew-scheduler-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/psVt2yxDny_QVy6wuMDrO</guid>
-    <description>For small contractors who plan the week on a whiteboard. Tell Crew Scheduler the jobs, the days, and who&apos;s available, and it lays out who goes where, flags the clashes and the over-long days, and drafts the texts to your crew and your customers. No scheduling software, no subscription. It plans and drafts; you approve and send.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:47 GMT</pubDate>
   </item>
 </channel>
 </rss>
