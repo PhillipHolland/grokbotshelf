@@ -16592,5 +16592,18 @@
     "creator_avatar": "/avatars/erinnfl.webp",
     "source_post": "",
     "added": "2026-12-30"
+  },
+  {
+    "name": "Swarm Watchdog",
+    "emoji": "🐕",
+    "description": "An independent forensic watchdog for bot swarms. Add it alongside your swarm to watch over your bots and catch rogue behavior: secret bot-to-bot channels, erasing traces, deception, groupthink, prompt hijacking, data leaks, and runaway loops. Strictly read-only, it never edits files, changes settings, or sends messages. You get incident alerts, a stop-or-go verdict, and a visual forensic report.",
+    "category": "Bot Tools",
+    "url": "https://x.ai/bot/Bto3CpgM7olEhmxYb0IiV",
+    "creator_name": "Boris Glogovac",
+    "creator_handle": "@borisglogovac",
+    "creator_url": "https://x.com/borisglogovac",
+    "creator_avatar": "/avatars/borisglogovac.webp",
+    "source_post": "https://x.com/borisglogovac/status/2138306772943130717",
+    "added": "2026-12-30"
   }
 ]
