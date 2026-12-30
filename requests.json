@@ -10420,6 +10420,20 @@
       "added": "2026-12-28",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/KentBWeber/status/2136794167917580767"
+    },
+    "form-1039": {
+      "date": "2026-12-30",
+      "status": "added",
+      "bot": "Resolution Coach by Erinn",
+      "template_url": "https://x.ai/bot/V2MRdzYmySQkKba9fxK6I",
+      "author": "@ErinnFL",
+      "author_handle": "@ErinnFL",
+      "url": "https://grokbotshelf.com/bot/resolution-coach-by-erinn",
+      "description": "Most resolutions die after one missed day. Tap your goals, pick how hard to push, and get a plan page with checkboxes, daily check-ins by app, text, or email, phone reminders, and a weekly recap. Miss a day? No guilt, just a smaller step.",
+      "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Resolution Coach by Erinn; listed as Resolution Coach by Erinn, keeping the by Erinn suffix used by Erinn's two most recent listings (no name clash). Live template page checked: 200, title matches, SFW. Official template description used (238 characters). Category Productivity (goal planning, daily check-ins and weekly recaps), emoji 🎯. Reused existing /avatars/erinnfl.webp. source_post left empty: queue post_url was null and no X post by @ErinnFL linking this template was found. Site form #1039. Other held items were left untouched.",
+      "added": "2026-12-30",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": ""
     }
   },
   "x-2114766675119886755": {
@@ -15922,5 +15936,19 @@
     "added": "2026-12-28",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/KentBWeber/status/2136794167917580767"
+  },
+  "form-1039": {
+    "date": "2026-12-30",
+    "status": "added",
+    "bot": "Resolution Coach by Erinn",
+    "template_url": "https://x.ai/bot/V2MRdzYmySQkKba9fxK6I",
+    "author": "@ErinnFL",
+    "author_handle": "@ErinnFL",
+    "url": "https://grokbotshelf.com/bot/resolution-coach-by-erinn",
+    "description": "Most resolutions die after one missed day. Tap your goals, pick how hard to push, and get a plan page with checkboxes, daily check-ins by app, text, or email, phone reminders, and a weekly recap. Miss a day? No guilt, just a smaller step.",
+    "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Resolution Coach by Erinn; listed as Resolution Coach by Erinn, keeping the by Erinn suffix used by Erinn's two most recent listings (no name clash). Live template page checked: 200, title matches, SFW. Official template description used (238 characters). Category Productivity (goal planning, daily check-ins and weekly recaps), emoji 🎯. Reused existing /avatars/erinnfl.webp. source_post left empty: queue post_url was null and no X post by @ErinnFL linking this template was found. Site form #1039. Other held items were left untouched.",
+    "added": "2026-12-30",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": ""
   }
 }
