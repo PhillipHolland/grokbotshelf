@@ -10476,6 +10476,20 @@
       "added": "2026-12-30",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+    },
+    "form-1041": {
+      "date": "2026-12-30",
+      "status": "added",
+      "bot": "IP Miner",
+      "template_url": "https://x.ai/bot/QcE-9RjEe5L7Yjcq55u9s",
+      "author": "@abrockenbush",
+      "author_handle": "@abrockenbush",
+      "url": "https://grokbotshelf.com/bot/ip-miner",
+      "description": "Finds the ideas, frameworks, stories and exact quotes you already teach on your calls, and keeps them in one IP library for you to approve. Paste a transcript or connect where your call recordings live. Nothing is used publicly until you say yes.",
+      "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title IP Miner by Andrew; listed as IP Miner (no name clash). Live template page checked: 200, title matches, SFW tool that collects ideas, frameworks, stories and quotes from the user's call transcripts for approval. Description is the official template description without the builder credit. Category Creator & Media, emoji ⛏️. Avatar /avatars/abrockenbush.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot; the linked post goes to this exact template. Site form #1041 and X posts x-2138440264293245109 and x-2138439038923137528. Other held items were left untouched.",
+      "added": "2026-12-30",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/abrockenbush/status/2138440264293245109"
     }
   },
   "x-2114766675119886755": {
@@ -16034,5 +16048,19 @@
     "added": "2026-12-30",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/borisglogovac/status/2138306772943130717"
+  },
+  "form-1041": {
+    "date": "2026-12-30",
+    "status": "added",
+    "bot": "IP Miner",
+    "template_url": "https://x.ai/bot/QcE-9RjEe5L7Yjcq55u9s",
+    "author": "@abrockenbush",
+    "author_handle": "@abrockenbush",
+    "url": "https://grokbotshelf.com/bot/ip-miner",
+    "description": "Finds the ideas, frameworks, stories and exact quotes you already teach on your calls, and keeps them in one IP library for you to approve. Paste a transcript or connect where your call recordings live. Nothing is used publicly until you say yes.",
+    "note": "Added to shelf 2026-12-30 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title IP Miner by Andrew; listed as IP Miner (no name clash). Live template page checked: 200, title matches, SFW tool that collects ideas, frameworks, stories and quotes from the user's call transcripts for approval. Description is the official template description without the builder credit. Category Creator & Media, emoji ⛏️. Avatar /avatars/abrockenbush.webp from the creator X profile. Creator verified by the template sharer name and X posts calling it his bot; the linked post goes to this exact template. Site form #1041 and X posts x-2138440264293245109 and x-2138439038923137528. Other held items were left untouched.",
+    "added": "2026-12-30",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/abrockenbush/status/2138440264293245109"
   }
 }

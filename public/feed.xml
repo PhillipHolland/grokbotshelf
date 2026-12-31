@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 17:24:28 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 01:28:28 GMT</lastBuildDate>
+  <item>
+    <title>⛏️ IP Miner by Andrew Brockenbush</title>
+    <link>https://grokbotshelf.com/bot/ip-miner</link>
+    <guid isPermaLink="false">https://x.ai/bot/QcE-9RjEe5L7Yjcq55u9s</guid>
+    <description>Finds the ideas, frameworks, stories and exact quotes you already teach on your calls, and keeps them in one IP library for you to approve. Paste a transcript or connect where your call recordings live. Nothing is used publicly until you say yes.</description>
+    <dc:creator>Andrew Brockenbush (@abrockenbush)</dc:creator>
+    <category>Creator &amp; Media</category>
+    <pubDate>Wed, 30 Dec 2026 12:04:38 GMT</pubDate>
+  </item>
   <item>
     <title>🐕 Swarm Watchdog by Boris Glogovac</title>
     <link>https://grokbotshelf.com/bot/swarm-watchdog</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Mon, 14 Dec 2026 12:03:49 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧾 Bill Arguer by Gary</title>
-    <link>https://grokbotshelf.com/bot/bill-arguer-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/uJnBf2eRfmaisqCndaXFc</guid>
-    <description>Paste the bill you don&apos;t understand: cable, phone, internet, medical, utility. Give Bill Arguer the bill, pasted or as a photo, and the outcome you want. It explains every line in plain words, marks the lines worth questioning, and writes a call script you can read aloud. It never contacts the company, and it never promises a saving, a credit or an outcome.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Money</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:48 GMT</pubDate>
   </item>
 </channel>
 </rss>
