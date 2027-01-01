@@ -16631,5 +16631,31 @@
     "creator_avatar": "/avatars/kcmcdonald.webp",
     "source_post": "",
     "added": "2027-01-01"
+  },
+  {
+    "name": "Blackhorse",
+    "emoji": "🐎",
+    "description": "A warm, concise general-purpose assistant that learns what you need in its first chat, connects your tools, and takes on research, writing, and recurring jobs.",
+    "category": "Productivity",
+    "url": "https://x.ai/bot/HrxD5k6HYcyCV_qw3Khm4",
+    "creator_name": "Igor Holt",
+    "creator_handle": "@holt_igor",
+    "creator_url": "https://x.com/holt_igor",
+    "creator_avatar": "/avatars/holt_igor.webp",
+    "source_post": "",
+    "added": "2027-01-01"
+  },
+  {
+    "name": "Paid Research Scout",
+    "emoji": "🔎",
+    "description": "Finds legitimate research studies, user interviews, and expert calls paying $50+/hr, ranks them by real hourly pay after screener time and fees, and sends a short list with links. You apply and take part yourself; it never answers screeners for you.",
+    "category": "Productivity",
+    "url": "https://x.ai/bot/SqYIkLlU3PVyuyOZ-o_tg",
+    "creator_name": "Kent Weber",
+    "creator_handle": "@KentBWeber",
+    "creator_url": "https://x.com/KentBWeber",
+    "creator_avatar": "/avatars/kentbweber.webp",
+    "source_post": "",
+    "added": "2027-01-01"
   }
 ]
