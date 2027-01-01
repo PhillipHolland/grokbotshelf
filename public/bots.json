@@ -16657,5 +16657,18 @@
     "creator_avatar": "/avatars/kentbweber.webp",
     "source_post": "",
     "added": "2027-01-01"
+  },
+  {
+    "name": "Ethics Gate",
+    "emoji": "⚖️",
+    "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+    "category": "Developer",
+    "url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+    "creator_name": "Boris Glogovac",
+    "creator_handle": "@borisglogovac",
+    "creator_url": "https://x.com/borisglogovac",
+    "creator_avatar": "/avatars/borisglogovac.webp",
+    "source_post": "https://x.com/borisglogovac/status/2139108625654178169",
+    "added": "2027-01-01"
   }
 ]

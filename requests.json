@@ -10532,6 +10532,48 @@
       "added": "2027-01-01",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": ""
+    },
+    "form-1045": {
+      "date": "2027-01-01",
+      "status": "added",
+      "bot": "Ethics Gate",
+      "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/ethics-gate",
+      "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+      "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+      "added": "2027-01-01",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
+    },
+    "x-2139108625654178169": {
+      "date": "2027-01-01",
+      "status": "added",
+      "bot": "Ethics Gate",
+      "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/ethics-gate",
+      "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+      "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+      "added": "2027-01-01",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
+    },
+    "x-2139117595462684932": {
+      "date": "2027-01-01",
+      "status": "added",
+      "bot": "Ethics Gate",
+      "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+      "author": "@borisglogovac",
+      "author_handle": "@borisglogovac",
+      "url": "https://grokbotshelf.com/bot/ethics-gate",
+      "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+      "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+      "added": "2027-01-01",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
     }
   },
   "x-2114766675119886755": {
@@ -16146,5 +16188,47 @@
     "added": "2027-01-01",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": ""
+  },
+  "form-1045": {
+    "date": "2027-01-01",
+    "status": "added",
+    "bot": "Ethics Gate",
+    "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/ethics-gate",
+    "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+    "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+    "added": "2027-01-01",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
+  },
+  "x-2139108625654178169": {
+    "date": "2027-01-01",
+    "status": "added",
+    "bot": "Ethics Gate",
+    "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/ethics-gate",
+    "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+    "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+    "added": "2027-01-01",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
+  },
+  "x-2139117595462684932": {
+    "date": "2027-01-01",
+    "status": "added",
+    "bot": "Ethics Gate",
+    "template_url": "https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T",
+    "author": "@borisglogovac",
+    "author_handle": "@borisglogovac",
+    "url": "https://grokbotshelf.com/bot/ethics-gate",
+    "description": "Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they're built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.",
+    "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Submitted title Ethics Gate by Boris; listed as Ethics Gate (no name clash). Live template page checked: 200, title matches, SFW advisory ethics review of product plans before they are built. Description based on the official template (329 characters). Category Developer, emoji ⚖️. Reused existing /avatars/borisglogovac.webp and creator info from Swarm Watchdog. Form creator_handle was null; creator verified by the template sharer name Boris Glogovac, the handle in the template description, and both X posts. Site form #1045 and X posts x-2139108625654178169 and x-2139117595462684932. Other held items were left untouched.",
+    "added": "2027-01-01",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": "https://x.com/borisglogovac/status/2139108625654178169"
   }
 }
