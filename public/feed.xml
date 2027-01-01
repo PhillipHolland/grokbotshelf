@@ -6,7 +6,25 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 17:28:30 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 21:18:25 GMT</lastBuildDate>
+  <item>
+    <title>🔎 Paid Research Scout by Kent Weber</title>
+    <link>https://grokbotshelf.com/bot/paid-research-scout</link>
+    <guid isPermaLink="false">https://x.ai/bot/SqYIkLlU3PVyuyOZ-o_tg</guid>
+    <description>Finds legitimate research studies, user interviews, and expert calls paying $50+/hr, ranks them by real hourly pay after screener time and fees, and sends a short list with links. You apply and take part yourself; it never answers screeners for you.</description>
+    <dc:creator>Kent Weber (@KentBWeber)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Fri, 01 Jan 2027 12:04:41 GMT</pubDate>
+  </item>
+  <item>
+    <title>🐎 Blackhorse by Igor Holt</title>
+    <link>https://grokbotshelf.com/bot/blackhorse</link>
+    <guid isPermaLink="false">https://x.ai/bot/HrxD5k6HYcyCV_qw3Khm4</guid>
+    <description>A warm, concise general-purpose assistant that learns what you need in its first chat, connects your tools, and takes on research, writing, and recurring jobs.</description>
+    <dc:creator>Igor Holt (@holt_igor)</dc:creator>
+    <category>Productivity</category>
+    <pubDate>Fri, 01 Jan 2027 12:04:40 GMT</pubDate>
+  </item>
   <item>
     <title>📔 Special Memories Journal by Kevin</title>
     <link>https://grokbotshelf.com/bot/special-memories-journal-by-kevin</link>
@@ -438,24 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Mon, 14 Dec 2026 12:03:52 GMT</pubDate>
-  </item>
-  <item>
-    <title>📨 Quote Chaser by Gary</title>
-    <link>https://grokbotshelf.com/bot/quote-chaser-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/5enFZHMg0KECIblPXkUH5</guid>
-    <description>You sent the quote. They went quiet. Tell Quote Chaser who you quoted, the job, the amount, when you sent it, and whether they&apos;ve replied, plus text or email. It writes four follow-ups, labelled day 2 to 3, day 7, day 14 and day 30, each one different, in your voice and with no pressure. Drafts only. It never sends anything, and it never invents a discount, a deadline or an expiry.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:51 GMT</pubDate>
-  </item>
-  <item>
-    <title>💬 Review Replier by Gary</title>
-    <link>https://grokbotshelf.com/bot/review-replier-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/FK_myiUicod5Zb9Dna_eX</guid>
-    <description>Paste a Google review and get your reply, written the way you&apos;d write it on a good day. Warm and specific for the five-stars. Calm, factual, and short for the one-star: no arguing, no grovelling, no copy-paste &quot;we value your feedback.&quot; Ready to paste in under a minute. Drafts only: you read it, you post it.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:50 GMT</pubDate>
   </item>
 </channel>
 </rss>
