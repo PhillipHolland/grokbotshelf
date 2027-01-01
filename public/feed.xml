@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 31 Dec 2026 01:26:09 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 17:28:30 GMT</lastBuildDate>
+  <item>
+    <title>📔 Special Memories Journal by Kevin</title>
+    <link>https://grokbotshelf.com/bot/special-memories-journal-by-kevin</link>
+    <guid isPermaLink="false">https://x.ai/bot/Tk89JJVyZ297NuIGqlh98</guid>
+    <description>A warm, private memory journal for the moments worth keeping forever: funny things kids say, milestones, family trips and time with loved ones. It saves exact quotes, reads back &quot;on this day&quot; memories, and makes printable keepsakes.</description>
+    <dc:creator>Kevin McDonald (@kcmcdonald)</dc:creator>
+    <category>Lifestyle</category>
+    <pubDate>Fri, 01 Jan 2027 12:04:39 GMT</pubDate>
+  </item>
   <item>
     <title>⛏️ IP Miner by Andrew Brockenbush</title>
     <link>https://grokbotshelf.com/bot/ip-miner</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Business &amp; Marketing</category>
     <pubDate>Mon, 14 Dec 2026 12:03:50 GMT</pubDate>
-  </item>
-  <item>
-    <title>📣 Slow Week Fixer by Gary</title>
-    <link>https://grokbotshelf.com/bot/slow-week-fixer-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/3a_WfpzLxT3AZ4VsCgu9W</guid>
-    <description>Next week&apos;s book is empty and you can see it coming. Tell Slow Week Fixer your trade, your town, which days are open, and what work you most want to fill them with. It writes two texts, three posts and a referral ask, using only the openings, services and offers you gave it. It never sends, posts or schedules anything, and it doesn&apos;t promise the kit will fill the week.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Business &amp; Marketing</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:49 GMT</pubDate>
   </item>
 </channel>
 </rss>
