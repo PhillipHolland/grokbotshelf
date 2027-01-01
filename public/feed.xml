@@ -6,7 +6,16 @@
   <description>Newest Grok Bot templates on Grok Bot Shelf.</description>
   <language>en</language>
   <atom:link href="https://grokbotshelf.com/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 01 Jan 2027 21:20:55 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:26:54 GMT</lastBuildDate>
+  <item>
+    <title>⚖️ Ethics Gate by Boris Glogovac</title>
+    <link>https://grokbotshelf.com/bot/ethics-gate</link>
+    <guid isPermaLink="false">https://x.ai/bot/fAFNmAijTlTUoUQLc_U_T</guid>
+    <description>Reviews apps, games, websites, AI features, pricing, marketing, and bot workflows before they&apos;re built. Flags hidden charges, undisclosed data use, unexplained AI decisions, and harm to vulnerable groups. Returns STOP, HOLD, FIX, or PASS with the weakest point, the change to make, and the evidence that would change its verdict.</description>
+    <dc:creator>Boris Glogovac (@borisglogovac)</dc:creator>
+    <category>Developer</category>
+    <pubDate>Fri, 01 Jan 2027 12:04:42 GMT</pubDate>
+  </item>
   <item>
     <title>🔎 Paid Research Scout by Kent Weber</title>
     <link>https://grokbotshelf.com/bot/paid-research-scout</link>
@@ -447,15 +456,6 @@
     <dc:creator>Gary</dc:creator>
     <category>Lifestyle</category>
     <pubDate>Mon, 14 Dec 2026 12:03:53 GMT</pubDate>
-  </item>
-  <item>
-    <title>🧮 Homework Helper for Parents by Gary</title>
-    <link>https://grokbotshelf.com/bot/homework-helper-for-parents-by-gary</link>
-    <guid isPermaLink="false">https://x.ai/bot/A6iiJ1KXFByvizktG5npi</guid>
-    <description>It&apos;s 7pm, the maths is not the maths you learned, and your kid is watching you pretend. Give Homework Helper for Parents the assignment or a photo of it, and the child&apos;s year or grade. It explains it to you: what it&apos;s really asking, the method the school expects, one worked example on different numbers, and questions to ask your child. It never solves the child&apos;s actual assignment.</description>
-    <dc:creator>Gary</dc:creator>
-    <category>Lifestyle</category>
-    <pubDate>Mon, 14 Dec 2026 12:03:52 GMT</pubDate>
   </item>
 </channel>
 </rss>
