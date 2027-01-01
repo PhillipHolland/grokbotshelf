@@ -10490,6 +10490,20 @@
       "added": "2026-12-30",
       "approved_by": "Phillip Holland (standing SFW rule)",
       "source_post": "https://x.com/abrockenbush/status/2138440264293245109"
+    },
+    "form-1042": {
+      "date": "2027-01-01",
+      "status": "added",
+      "bot": "Special Memories Journal by Kevin",
+      "template_url": "https://x.ai/bot/Tk89JJVyZ297NuIGqlh98",
+      "author": "@kcmcdonald",
+      "author_handle": "@kcmcdonald",
+      "url": "https://grokbotshelf.com/bot/special-memories-journal-by-kevin",
+      "description": "A warm, private memory journal for the moments worth keeping forever: funny things kids say, milestones, family trips and time with loved ones. It saves exact quotes, reads back \"on this day\" memories, and makes printable keepsakes.",
+      "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is Special Memories Journal by Kevin; listed under that title (Kevin house style). Live template page checked: 200, title matches, SFW private journal for family moments, exact quotes, on this day memories and printable keepsakes. Separate template from Memory Book by Kevin. Official description used (232 characters). Category Lifestyle, emoji 📔. Reused existing /avatars/kcmcdonald.webp. Creator verified by the template sharer name Kevin McDonald and existing shelf listings. No source post; site form #1042. Other held items were left untouched.",
+      "added": "2027-01-01",
+      "approved_by": "Phillip Holland (standing SFW rule)",
+      "source_post": ""
     }
   },
   "x-2114766675119886755": {
@@ -16062,5 +16076,19 @@
     "added": "2026-12-30",
     "approved_by": "Phillip Holland (standing SFW rule)",
     "source_post": "https://x.com/abrockenbush/status/2138440264293245109"
+  },
+  "form-1042": {
+    "date": "2027-01-01",
+    "status": "added",
+    "bot": "Special Memories Journal by Kevin",
+    "template_url": "https://x.ai/bot/Tk89JJVyZ297NuIGqlh98",
+    "author": "@kcmcdonald",
+    "author_handle": "@kcmcdonald",
+    "url": "https://grokbotshelf.com/bot/special-memories-journal-by-kevin",
+    "description": "A warm, private memory journal for the moments worth keeping forever: funny things kids say, milestones, family trips and time with loved ones. It saves exact quotes, reads back \"on this day\" memories, and makes printable keepsakes.",
+    "note": "Added to shelf 2027-01-01 under standing SFW rule (Phillip, Oct 28: shelve all that are SFW). Official template title is Special Memories Journal by Kevin; listed under that title (Kevin house style). Live template page checked: 200, title matches, SFW private journal for family moments, exact quotes, on this day memories and printable keepsakes. Separate template from Memory Book by Kevin. Official description used (232 characters). Category Lifestyle, emoji 📔. Reused existing /avatars/kcmcdonald.webp. Creator verified by the template sharer name Kevin McDonald and existing shelf listings. No source post; site form #1042. Other held items were left untouched.",
+    "added": "2027-01-01",
+    "approved_by": "Phillip Holland (standing SFW rule)",
+    "source_post": ""
   }
 }
